@@ -1,0 +1,1117 @@
+[
+  {
+    "question": "1. Which data structure is used by recursion?",
+    "options": ["Stack", "Queue", "Heap", "Trie"],
+    "answer": 0
+  },
+  {
+    "question": "2. In a BST, which traversal yields sorted keys?",
+    "options": ["Preorder", "Inorder", "Postorder", "Level-order"],
+    "answer": 1
+  },
+  {
+    "question": "3. Max-heap property states the key at a node is ≥ keys of its?",
+    "options": ["Parent", "Children", "Siblings", "Leaves"],
+    "answer": 1
+  },
+  {
+    "question": "4. Which sorting is stable?",
+    "options": ["Quick", "Heap", "Merge", "Selection"],
+    "answer": 2
+  },
+  {
+    "question": "5. Average time of binary search on sorted array?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "6. BFS uses which structure?",
+    "options": ["Stack", "Deque", "Queue", "Array"],
+    "answer": 2
+  },
+  {
+    "question": "7. Dijkstra’s fails with?",
+    "options": [
+      "Undirected graphs",
+      "Negative edge weights",
+      "Positive weights",
+      "DAGs"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "8. Kruskal’s algorithm relies on which ADT?",
+    "options": [
+      "Priority queue only",
+      "Union-Find (DSU)",
+      "Segment tree",
+      "Fenwick tree"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "9. A DAG is required for?",
+    "options": ["MST", "Topological sort", "Floyd–Warshall", "Prim’s"],
+    "answer": 1
+  },
+  {
+    "question": "10. Key hallmark of Dynamic Programming?",
+    "options": [
+      "Greedy choice",
+      "Overlapping subproblems",
+      "Randomization",
+      "Divide-only"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "11. Big-Θ gives a?",
+    "options": ["Tight bound", "Upper bound", "Lower bound", "Expected bound"],
+    "answer": 0
+  },
+  {
+    "question": "12. Master theorem: T(n)=2T(n/2)+n ⇒",
+    "options": ["O(n)", "O(n log n)", "O(n^2)", "O(log n)"],
+    "answer": 1
+  },
+  {
+    "question": "13. Worst-case of Selection sort?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(n^2)"],
+    "answer": 3
+  },
+  {
+    "question": "14. Hash collision commonly resolved by?",
+    "options": ["DFS", "Chaining", "In-order", "Interleaving"],
+    "answer": 1
+  },
+  {
+    "question": "15. A Trie is most suitable for?",
+    "options": ["Range sums", "Prefix queries", "MST", "Shortest path"],
+    "answer": 1
+  },
+  {
+    "question": "16. Merge sort extra space (arrays implementation)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+    "answer": 2
+  },
+  {
+    "question": "17. Quick sort worst-case occurs when pivot is?",
+    "options": [
+      "Median",
+      "Random",
+      "Smallest/largest repeatedly",
+      "Any distinct value"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "18. Bottom-up heap construction runs in?",
+    "options": ["O(n)", "O(n log n)", "O(log n)", "O(n^2)"],
+    "answer": 0
+  },
+  {
+    "question": "19. KMP achieves linear time using?",
+    "options": [
+      "Random pivot",
+      "LPS prefix-function",
+      "Divide-merge",
+      "Hashing"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "20. Binary search requires?",
+    "options": ["Unsorted array", "Sorted array", "Hash table", "Heap"],
+    "answer": 1
+  },
+  {
+    "question": "21. Red-Black trees guarantee height = O(log n) via?",
+    "options": [
+      "Node colors & rules",
+      "Weight-balancing",
+      "Random rotations",
+      "BFS marking"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "22. AVL rebalancing uses?",
+    "options": ["Splaying", "Rotations", "Color flips", "Heapify"],
+    "answer": 1
+  },
+  {
+    "question": "23. B-Tree nodes are designed to?",
+    "options": [
+      "Minimize RAM",
+      "Match disk blocks",
+      "Avoid caching",
+      "Be binary only"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "24. Huffman codes are?",
+    "options": [
+      "Fixed-length",
+      "Prefix-free optimal",
+      "Unary",
+      "Arithmetic codes"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "25. Amortized O(1) push in dynamic array by?",
+    "options": [
+      "Never resizing",
+      "Halving often",
+      "Doubling on full",
+      "Linked blocks"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "26. Process moves to ‘waiting/blocked’ when?",
+    "options": [
+      "CPU slice ends",
+      "I/O request issued",
+      "Terminated",
+      "Preempted"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "27. Round-Robin is best suited for?",
+    "options": ["Batch", "Time-sharing", "Hard real-time", "Embedded"],
+    "answer": 1
+  },
+  {
+    "question": "28. Context switch saves/restores?",
+    "options": [
+      "Stack only",
+      "Registers/PC/State (PCB)",
+      "Disk cache",
+      "I/O queues"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "29. Starvation is a risk in?",
+    "options": ["FCFS", "SJF/High-priority", "RR", "EDF"],
+    "answer": 1
+  },
+  {
+    "question": "30. Semaphore ops are?",
+    "options": ["Test/Set", "Wait/Signal", "Lock/Join", "Send/Recv"],
+    "answer": 1
+  },
+  {
+    "question": "31. Coffman’s deadlock conditions include?",
+    "options": ["No preemption", "Infinite resources", "No I/O", "No threads"],
+    "answer": 0
+  },
+  {
+    "question": "32. Banker’s algorithm is for?",
+    "options": ["Prevention", "Avoidance", "Detection", "Recovery"],
+    "answer": 1
+  },
+  {
+    "question": "33. Thrashing indicates?",
+    "options": [
+      "CPU-bound use",
+      "Excessive paging",
+      "I/O device failure",
+      "High cache hits"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "34. Paging vs segmentation: segmentation is based on?",
+    "options": ["Fixed size", "Variable logical units", "Frames", "Clusters"],
+    "answer": 1
+  },
+  {
+    "question": "35. Internal fragmentation occurs in?",
+    "options": [
+      "Variable partitions",
+      "Paging (last frame partially used)",
+      "Segmentation only",
+      "No memory schemes"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "36. TLB improves?",
+    "options": [
+      "Disk latency",
+      "Address translation speed",
+      "CPU frequency",
+      "I/O bandwidth"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "37. Which replacement can suffer Belady’s anomaly?",
+    "options": ["LRU", "Optimal", "FIFO", "Clock"],
+    "answer": 2
+  },
+  {
+    "question": "38. Working set approximates?",
+    "options": ["CPU queue", "Pages actively used", "I/O set", "File cache"],
+    "answer": 1
+  },
+  {
+    "question": "39. Copy-on-write pages are initially?",
+    "options": ["Write-only", "Read-only shared", "Dirty", "Pinned"],
+    "answer": 1
+  },
+  {
+    "question": "40. Unix inode stores?",
+    "options": [
+      "File name",
+      "Metadata + block pointers",
+      "Only contents",
+      "Only owner name"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "41. SCAN disk scheduling is like?",
+    "options": ["FCFS", "SSTF", "Elevator movement", "Random"],
+    "answer": 2
+  },
+  {
+    "question": "42. RAID-1 provides?",
+    "options": ["Striping", "Mirroring", "Parity", "Erasure code"],
+    "answer": 1
+  },
+  {
+    "question": "43. Microkernel moves services to?",
+    "options": ["Kernel", "User space", "Firmware", "NIC"],
+    "answer": 1
+  },
+  {
+    "question": "44. User-level vs kernel threads: kernel threads can?",
+    "options": [
+      "Be scheduled by OS",
+      "Only yield cooperatively",
+      "Not block",
+      "Avoid context switch"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "45. Example of system call?",
+    "options": ["fork()", "printf()", "scanf()", "strlen()"],
+    "answer": 0
+  },
+  {
+    "question": "46. Virtual memory mapping done by?",
+    "options": ["ALU", "MMU", "DMA", "NIC"],
+    "answer": 1
+  },
+  {
+    "question": "47. Critical section requirements exclude?",
+    "options": [
+      "Mutual exclusion",
+      "Progress",
+      "Bounded waiting",
+      "Busy-wait always"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "48. 3-level DBMS architecture layers?",
+    "options": [
+      "User/Kernel/Device",
+      "External/Conceptual/Internal",
+      "UI/Logic/Data",
+      "Global/Local/Remote"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "49. In ER model, total participation means?",
+    "options": [
+      "Optional relationship",
+      "Every entity participates",
+      "Weak entities exist",
+      "Cardinality 1:1 only"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "50. Candidate key is?",
+    "options": [
+      "Any unique set (minimal)",
+      "Any superkey (not minimal)",
+      "Primary key only",
+      "Foreign key"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "51. 1NF removes?",
+    "options": [
+      "Partial dep.",
+      "Transitive dep.",
+      "Repeating groups (non-atomic)",
+      "MVDs"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "52. 3NF removes?",
+    "options": ["MVDs", "Transitive dep.", "Partial dep.", "Join dep."],
+    "answer": 1
+  },
+  {
+    "question": "53. BCNF requires every determinant be a?",
+    "options": [
+      "Foreign key",
+      "Superkey",
+      "Prime attribute",
+      "Non-prime attribute"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "54. 4NF addresses?",
+    "options": ["FDs", "MVDs", "JDs", "Keys"],
+    "answer": 1
+  },
+  {
+    "question": "55. Equi-join matches rows where?",
+    "options": [
+      "Inequality holds",
+      "Equality on join attrs",
+      "No condition",
+      "Window func used"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "56. HAVING filters?",
+    "options": [
+      "Rows before group",
+      "Groups after aggregate",
+      "Columns",
+      "Indexes"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "57. Clustered index determines?",
+    "options": [
+      "Physical row order",
+      "Only a bitmap",
+      "Hash buckets",
+      "Constraint types"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "58. B+ tree stores data pointers in?",
+    "options": ["Root", "Internal nodes", "Leaves", "All nodes equally"],
+    "answer": 2
+  },
+  {
+    "question": "59. Hash indexing is best for?",
+    "options": ["Range", "Equality search", "Sorting", "Joins"],
+    "answer": 1
+  },
+  {
+    "question": "60. ACID: Isolation ensures?",
+    "options": [
+      "Durability",
+      "No interference among concurrent txns (as-if serial)",
+      "Atomicity",
+      "Consistency rules"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "61. Strict 2PL guarantees?",
+    "options": [
+      "Serializability + strictness",
+      "Only recoverability",
+      "No deadlocks",
+      "No waits"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "62. Wait-die / wound-wait are for?",
+    "options": [
+      "Indexing",
+      "Deadlock handling in txns",
+      "Sharding",
+      "Replication"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "63. WAL logging writes?",
+    "options": [
+      "Data first",
+      "Log first then data",
+      "Only metadata",
+      "Only checkpoints"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "64. Strict schedules forbid?",
+    "options": [
+      "Reads",
+      "Writes to items written by uncommitted txns",
+      "Commits",
+      "Aborts"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "65. Phantom reads occur when?",
+    "options": [
+      "New rows match predicate across same txn",
+      "Dirty read",
+      "Lost update",
+      "Deadlock"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "66. A view is a?",
+    "options": [
+      "Stored table",
+      "Virtual table from a query",
+      "Physical file",
+      "Trigger"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "67. Stored procedure runs?",
+    "options": [
+      "On client",
+      "On server precompiled",
+      "Only once",
+      "As a trigger"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "68. OSI layer handling routing?",
+    "options": ["Data link", "Network", "Transport", "Session"],
+    "answer": 1
+  },
+  {
+    "question": "69. IPv4 address length?",
+    "options": ["16-bit", "32-bit", "64-bit", "128-bit"],
+    "answer": 1
+  },
+  {
+    "question": "70. TCP is?",
+    "options": [
+      "Conn.-oriented reliable",
+      "Conn.-less reliable",
+      "Conn.-less unreliable",
+      "Message bus"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "71. DNS maps?",
+    "options": ["MAC→IP", "Name→IP", "IP→MAC", "Port→Proc"],
+    "answer": 1
+  },
+  {
+    "question": "72. ARP resolves?",
+    "options": ["Name→IP", "IP→MAC", "MAC→IP", "Port→PID"],
+    "answer": 1
+  },
+  {
+    "question": "73. HTTP default port?",
+    "options": ["21", "25", "80", "443"],
+    "answer": 2
+  },
+  {
+    "question": "74. SMTP used for?",
+    "options": ["Web", "Email send", "File transfer", "Name service"],
+    "answer": 1
+  },
+  {
+    "question": "75. Switch works at?",
+    "options": ["L1", "L2", "L3", "L4"],
+    "answer": 1
+  },
+  {
+    "question": "76. Router operates at?",
+    "options": ["Physical", "Data link", "Network", "App"],
+    "answer": 2
+  },
+  {
+    "question": "77. 802.11 uses?",
+    "options": ["CSMA/CD", "Token ring", "CSMA/CA", "FDMA"],
+    "answer": 2
+  },
+  {
+    "question": "78. Slotted ALOHA max throughput ≈",
+    "options": ["1/2", "1/e", "1", "2/e"],
+    "answer": 1
+  },
+  {
+    "question": "79. RIP uses?",
+    "options": ["Hop count", "Delay", "Bandwidth", "Policy"],
+    "answer": 0
+  },
+  {
+    "question": "80. OSPF is?",
+    "options": ["Distance-vector", "Link-state", "Path vector", "Hybrid"],
+    "answer": 1
+  },
+  {
+    "question": "81. BGP is a?",
+    "options": [
+      "Link-state",
+      "Distance-vector",
+      "Path-vector",
+      "Circuit-switch"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "82. TCP congestion control uses?",
+    "options": ["AIMD", "MIMD", "SIMD", "None"],
+    "answer": 0
+  },
+  {
+    "question": "83. NAT translates?",
+    "options": ["Public↔Private IPs", "MAC↔IP", "IPv4↔IPv6", "TCP↔UDP"],
+    "answer": 0
+  },
+  {
+    "question": "84. CIDR notation 255.255.255.0 equals?",
+    "options": ["/16", "/24", "/25", "/32"],
+    "answer": 1
+  },
+  {
+    "question": "85. In software, Waterfall is?",
+    "options": ["Iterative", "Sequential", "Agile", "Prototype"],
+    "answer": 1
+  },
+  {
+    "question": "86. Spiral emphasizes?",
+    "options": ["Risk analysis", "No feedback", "Big-bang", "No docs"],
+    "answer": 0
+  },
+  {
+    "question": "87. Good SRS should be?",
+    "options": [
+      "Ambiguous",
+      "Unverifiable",
+      "Complete & unambiguous",
+      "Informal"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "88. Function Point measures?",
+    "options": ["Code lines", "User functionality size", "Bug count", "Tests"],
+    "answer": 1
+  },
+  {
+    "question": "89. COCOMO estimates?",
+    "options": ["Effort/Cost", "Defects", "Schedule risk only", "LOC exactly"],
+    "answer": 0
+  },
+  {
+    "question": "90. V&V means?",
+    "options": [
+      "Versioning",
+      "Verify & Validate",
+      "Visual & Vocal",
+      "Virtual & View"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "91. Unit testing validates?",
+    "options": [
+      "Whole system",
+      "Integrated subsystems",
+      "Individual modules",
+      "User acceptance"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "92. Black-box testing focuses on?",
+    "options": [
+      "Internal code",
+      "Functional behavior",
+      "Assembly",
+      "Compilation"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "93. White-box testing checks?",
+    "options": ["Behavior only", "Code paths/branches", "UI design", "Docs"],
+    "answer": 1
+  },
+  {
+    "question": "94. High cohesion & low coupling are?",
+    "options": ["Undesirable", "Design goals", "Only for UI", "Only for DB"],
+    "answer": 1
+  },
+  {
+    "question": "95. Regression testing ensures?",
+    "options": [
+      "New bugs not introduced by changes",
+      "Performance max",
+      "Security only",
+      "No docs needed"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "96. Design patterns provide?",
+    "options": [
+      "UI skins",
+      "Reusable design solutions",
+      "Libraries",
+      "Parsers"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "97. Git primarily offers?",
+    "options": [
+      "Issue tracking",
+      "Distributed version control",
+      "Build automation",
+      "CI server"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "98. CI/CD stands for?",
+    "options": [
+      "Code Index/Compile Docs",
+      "Continuous Integration/Continuous Delivery",
+      "Compute Instance/Cloud Deploy",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "99. Scrum sprint is?",
+    "options": [
+      "Long release",
+      "Fixed-length iteration",
+      "Bug fix list",
+      "Doc phase"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "100. Verification vs Validation means?",
+    "options": [
+      "Build right product vs build product right",
+      "Build product right vs build right product",
+      "Same task",
+      "Only testing"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "101. Moving from specific to general is called?",
+    "options": [
+      "Inductive method",
+      "Deductive method",
+      "Heuristic method",
+      "Analytic method"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "102. Diadactic teaching materials was introduced by",
+    "options": ["Pestalozzi", "Froebel", "Montessori", "Dewey"],
+    "answer": 2
+  },
+  {
+    "question": "103. The centre point of a lesson plan is",
+    "options": ["principal", "teacher", "student", "none of the above"],
+    "answer": 2
+  },
+  {
+    "question": "104. Which of the following is an effective method to enhance problem-solving skills in children?",
+    "options": [
+      "giving them opportunities to brainstorm and make intuitive guesses",
+      "discouraging independent thinking and focusing on declarative knowledge",
+      "encouraging them to avoid difficult problems",
+      "providing them with ready-made solutions to problems"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "105. Experiential learning stresses on:",
+    "options": [
+      "learning as a product rather than a process.",
+      "control of teacher on the learning of children.",
+      "the role of reinforcement in learning.",
+      "importance of critical reflection."
+    ],
+    "answer": 3
+  },
+  {
+    "question": "106. Assertion (A): Teachers should create a meaningful environment which seeks active participation and engagement of all children. Reason (R): All children are intrinsically motivated to learn and are capable of learning.",
+    "options": [
+      "(A) is true, but (R) is false.",
+      "both (A) and (R) are false.",
+      "both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "107. Which of the following is not a characteristic of a good achievement test?",
+    "options": ["Validity", "Ambiguity", "Reliability", "Objectivity"],
+    "answer": 1
+  },
+  {
+    "question": "108. “Spare the rod and spoil the child”, gives the message that",
+    "options": [
+      "children should be beaten with rods.",
+      "Corporal punishment is not acceptable.",
+      "undesirable behaviour must be punished.",
+      "Punishment in the class should be banned."
+    ],
+    "answer": 2
+  },
+  {
+    "question": "109. What is the use of text book in class?",
+    "options": [
+      "To explain ideas & thought",
+      "To achieve learning objectives",
+      "To delimit what is to be taught",
+      "None of these"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "110. Which of the following statement is not true?",
+    "options": [
+      "Through the text book, the memory power of the student is developed",
+      "Through the text book, reasoning power of the student is developed",
+      "Textbooks distract students from studies.",
+      "None of these"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "111. The criteria for teacher effectiveness are-",
+    "options": ["Ability", "Product", "Process", "All of the above"],
+    "answer": 3
+  },
+  {
+    "question": "112. The primary responsibility for the teacher's adjustment",
+    "options": [
+      "with the children",
+      "with the principal",
+      "the teacher himself",
+      "None of these"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "113. Characteristics of teacher centre method are-",
+    "options": [
+      "Formality",
+      "Teacher's sovereignty",
+      "Ignoring new technology",
+      "All of the above"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "114. A good evaluation does not have-",
+    "options": ["Validity", "Reliability", "Objectivity", "Subjectivity"],
+    "answer": 3
+  },
+  {
+    "question": "115. The Matriculation examination conducted by Bihar School Examination Board is of _________ type.",
+    "options": [
+      "External examination",
+      "Criterion referenced Evaluation",
+      "summative evaluation",
+      "All of the above"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "116. What type of evaluation is grading system?",
+    "options": [
+      "Absolute evaluation",
+      "Relative evaluation",
+      "Both of the above",
+      "None of the above"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "117. The outline of the content is-",
+    "options": ["Curriculum", "Syllabus", "Lesson", "Unit"],
+    "answer": 1
+  },
+  {
+    "question": "118. Transmission of values, norms and beliefs conveyed in the classroom atmosphere is-",
+    "options": [
+      "Core curriculum",
+      "Hidden curriculum",
+      "Content Curriculum",
+      "None of the above"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "119. The psychological factor influencing Learning is -",
+    "options": [
+      "The salary of a teacher",
+      "The nature of subject",
+      "Caste of students",
+      "The interest of students"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "120. Teaching Learning process is from",
+    "options": [
+      "simple to complex",
+      "concrete to Abstract",
+      "Known to unknown",
+      "All the above"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "121. Which of these is not a factor affecting teaching-learning",
+    "options": [
+      "Maturity",
+      "Readiness",
+      "level of aspiration",
+      "Geographical boundary"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "122. Mnemonics is-",
+    "options": [
+      "Theoretical Teaching aid",
+      "Visual teaching aid",
+      "Memory teaching aid",
+      "All of the above"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "123. Benefits of hands-on-learning are",
+    "options": [
+      "To learn new skills",
+      "Encourages interaction with nature",
+      "Both of the above",
+      "None of the above"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "124. Who were associated with the Indian league established in 1875 in Calcutta (now Kolkata) ?",
+    "options": [
+      "Sisir Kumar Ghosh and Arvindo Ghosh",
+      "Kali Mohan Das and Arvindo Ghosh",
+      "Sisir Kumar Ghosh and Sambhu Charan Mukherjee",
+      "None of these"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "125. Which is the only state in India producing muga silk ?",
+    "options": ["Assam", "Bihar", "Orissa", "West Bengal"],
+    "answer": 0
+  },
+  {
+    "question": "126. Which among the following is the effect of currency devaluation?",
+    "options": [
+      "Increase in imports",
+      "decrease in inflation",
+      "increase in exports",
+      "None of the above"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "127. Champaran Satyagraha: I. It was the first India’s Civil Disobedience movement launched by Mahatma Gandhi. II. It was a protest against the injustice meted out to tenant farmers in Champaran district of Bihar. Which of the above statement(s) is/are correct?",
+    "options": ["Only I", "Only II", "Both I and II", "Neither I nor II"],
+    "answer": 2
+  },
+  {
+    "question": "128. Which Union Ministry conducted the ‘Mother Tongue Survey of India (MTSI)’?",
+    "options": [
+      "Ministry of Education",
+      "Ministry of Home Affairs",
+      "Ministry of Culture",
+      "Ministry of External Affairs"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "129. Which of the following gasses are called Greenhouse gasses?",
+    "options": ["Methane", "Nitrogen", "Carbon dioxide", "Both a and c"],
+    "answer": 3
+  },
+  {
+    "question": "130. How many main components are there in integrated waste management?",
+    "options": ["Two", "Three", "Seven", "Eleven"],
+    "answer": 0
+  },
+  {
+    "question": "131. Which type of farming causes more deforestation?",
+    "options": [
+      "Subsistence farming",
+      "Commercial farming",
+      "Mixed farming",
+      "Dairy farming"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "132. The El-Nino Phenomenon occurs in",
+    "options": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "133. The Gangetic dolphin belongs to which of the following categories of fauna?",
+    "options": [
+      "Endangered species",
+      "Vulnerable species",
+      "Rare species",
+      "Extinct species"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "134. Of the 20 cycles sold by Ajay, average cost of 12 cycles is Rs. 18000. In total he earned Rs. 300000. What was the average cost of remaining cycles?",
+    "options": ["Rs. 10500", "Rs. 7500", "Rs. 9125", "Rs. 9750"],
+    "answer": 0
+  },
+  {
+    "question": "135. Calculate the compound interest on Rs. 4000 for 2 years at 20% per annum when compounded annually.",
+    "options": ["1856.4", "1756.4", "1846.4", "1746.4"],
+    "answer": 0
+  },
+  {
+    "question": "136. 11.71 – 0.86 + 1.78 – 9.20 = ?",
+    "options": ["2.43", "2.45", "3.13", "3.43"],
+    "answer": 3
+  },
+  {
+    "question": "137. The sum of two numbers is 156 and their HCF is 13. The numbers of such number pairs is",
+    "options": ["2", "5", "4", "3"],
+    "answer": 0
+  },
+  {
+    "question": "138. If the height of the building and distance from the building foot’s to a point is increased by 20%, then the angle of elevation on the top of the building:",
+    "options": ["Increases", "Decreases", "Do not change", "None of the above"],
+    "answer": 2
+  },
+  {
+    "question": "139. Umbrage : Offense :: Elation : ?",
+    "options": ["Decoration", "Penance", "Jubilance", "Meaning"],
+    "answer": 2
+  },
+  {
+    "question": "140. Choose the word which is least like the other words in the group",
+    "options": ["Fir", "Tail", "Trunk", "Feather"],
+    "answer": 0
+  },
+  {
+    "question": "141. 7,11,13,17, 19, __",
+    "options": ["21", "29", "23", "31"],
+    "answer": 2
+  },
+  {
+    "question": "142. If SPIDER is written as PSDIRE in a certain code, how would COMMON be written in that code?",
+    "options": ["OCMMON", "OCMOMN", "OCMMNO", "OCOMMO"],
+    "answer": 2
+  },
+  {
+    "question": "143. Introducing a man, a woman said, \"His wife is the only daughter of my father\". How is that man related to the woman?",
+    "options": ["Brother", "Father-in-law", "Maternal Uncle", "Husband"],
+    "answer": 3
+  },
+  {
+    "question": "144. The process of learning by doing is called:",
+    "options": [
+      "Rote learning",
+      "Experiential learning",
+      "Observational learning",
+      "None of these"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "145. The main aim of formative assessment is:",
+    "options": [
+      "Grading",
+      "Feedback for improvement",
+      "Certification",
+      "None of these"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "146. The best way to handle a disruptive student is:",
+    "options": [
+      "Ignore them",
+      "Punish them",
+      "Understand the cause and counsel",
+      "Send them out of class"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "147. The term 'curriculum' refers to:",
+    "options": [
+      "Only textbooks",
+      "All planned learning experiences",
+      "Only exams",
+      "None of these"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "148. The most effective way to develop values in students is:",
+    "options": [
+      "By preaching",
+      "By setting examples",
+      "By giving punishments",
+      "By giving rewards"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "149. Which of the following is a primary color?",
+    "options": ["Green", "Red", "Black", "Brown"],
+    "answer": 1
+  },
+  {
+    "question": "150. The capital of Australia is:",
+    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+    "answer": 2
+  }
+]

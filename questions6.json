@@ -1,0 +1,503 @@
+[
+  {
+    "question": "1. The binary equivalent of decimal number 45 is?",
+    "options": ["101101", "100101", "111001", "110101"],
+    "answer": 0
+  },
+  {
+    "question": "2. De Morgan’s second law states that (A·B)’ equals?",
+    "options": ["A’ + B’", "A’·B’", "A + B", "AB"],
+    "answer": 0
+  },
+  {
+    "question": "3. A 2×4 decoder requires how many output lines?",
+    "options": ["2", "4", "6", "8"],
+    "answer": 1
+  },
+  {
+    "question": "4. A full adder has how many inputs?",
+    "options": ["2", "3", "4", "1"],
+    "answer": 1
+  },
+  {
+    "question": "5. Which memory is volatile?",
+    "options": ["ROM", "EPROM", "RAM", "EEPROM"],
+    "answer": 2
+  },
+  {
+    "question": "6. The 8085 microprocessor has how many address lines?",
+    "options": ["8", "12", "16", "20"],
+    "answer": 2
+  },
+  {
+    "question": "7. Cache memory increases?",
+    "options": ["CPU speed", "Effective memory speed", "RAM size", "Bus width"],
+    "answer": 1
+  },
+  {
+    "question": "8. Which addressing mode uses constant operand in instruction?",
+    "options": ["Immediate", "Indirect", "Register", "Indexed"],
+    "answer": 0
+  },
+  {
+    "question": "9. The control unit of CPU is responsible for?",
+    "options": ["Data storage", "Timing and control of operations", "Arithmetic operations", "Memory addressing"],
+    "answer": 1
+  },
+  {
+    "question": "10. Gray code helps to?",
+    "options": ["Minimize errors in digital transmission", "Increase speed", "Enhance color depth", "Represent negative numbers"],
+    "answer": 0
+  },
+  {
+    "question": "11. In C programming, ++i and i++ differ in?",
+    "options": ["Data type", "Value stored", "Order of increment and evaluation", "Speed"],
+    "answer": 2
+  },
+  {
+    "question": "12. Recursion terminates when?",
+    "options": ["Stack overflow", "Base condition satisfied", "Flag set", "Iteration limit reached"],
+    "answer": 1
+  },
+  {
+    "question": "13. A stack can be used to convert?",
+    "options": ["Infix to postfix", "Postfix to prefix", "Binary to decimal", "Loop to recursion"],
+    "answer": 0
+  },
+  {
+    "question": "14. A queue is best described as?",
+    "options": ["LIFO", "FIFO", "Circular", "Sparse"],
+    "answer": 1
+  },
+  {
+    "question": "15. The time complexity of linear search in worst case is?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"],
+    "answer": 2
+  },
+  {
+    "question": "16. Bubble sort compares?",
+    "options": ["Adjacent elements", "Random elements", "Binary digits", "Strings only"],
+    "answer": 0
+  },
+  {
+    "question": "17. Merge sort follows which paradigm?",
+    "options": ["Greedy", "Divide and Conquer", "Dynamic Programming", "Backtracking"],
+    "answer": 1
+  },
+  {
+    "question": "18. The best data structure for implementing recursion is?",
+    "options": ["Queue", "Stack", "Array", "Linked list"],
+    "answer": 1
+  },
+  {
+    "question": "19. Inorder traversal of a BST prints elements in?",
+    "options": ["Descending order", "Random order", "Ascending order", "Level order"],
+    "answer": 2
+  },
+  {
+    "question": "20. Huffman coding is used for?",
+    "options": ["Encryption", "Compression", "Sorting", "Searching"],
+    "answer": 1
+  },
+  {
+    "question": "21. AVL tree maintains?",
+    "options": ["Binary heap property", "Height balance factor ≤1", "B-tree order", "Postorder sequence"],
+    "answer": 1
+  },
+  {
+    "question": "22. The complexity of binary search is?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "23. The best case complexity of Quick sort is?",
+    "options": ["O(n)", "O(n log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "24. Dijkstra’s algorithm does not work correctly if?",
+    "options": ["Graph is disconnected", "Edges have negative weights", "There is no path", "Edges unequal"],
+    "answer": 1
+  },
+  {
+    "question": "25. In dynamic programming, overlapping subproblems means?",
+    "options": ["Same subproblems solved multiple times", "Independent computation", "Recursive calls distinct", "None"],
+    "answer": 0
+  },
+  {
+    "question": "26. Paging eliminates?",
+    "options": ["External fragmentation", "Internal fragmentation", "Thrashing", "Swapping"],
+    "answer": 0
+  },
+  {
+    "question": "27. The process waiting for CPU is in?",
+    "options": ["Running state", "Ready queue", "Blocked state", "New state"],
+    "answer": 1
+  },
+  {
+    "question": "28. Which scheduling gives minimum average waiting time?",
+    "options": ["FCFS", "SJF", "Round Robin", "Priority"],
+    "answer": 1
+  },
+  {
+    "question": "29. Semaphores are used for?",
+    "options": ["Synchronization", "Scheduling", "Paging", "Segmentation"],
+    "answer": 0
+  },
+  {
+    "question": "30. Deadlock avoidance technique is based on?",
+    "options": ["Resource ordering", "Banker’s algorithm", "Mutual exclusion", "Preemption"],
+    "answer": 1
+  },
+  {
+    "question": "31. Thrashing occurs when?",
+    "options": ["CPU utilization high", "Excessive paging", "More CPU queue", "Process count low"],
+    "answer": 1
+  },
+  {
+    "question": "32. In file systems, FAT stands for?",
+    "options": ["File Access Table", "File Allocation Table", "Fixed Access Type", "Fast Allocation Tree"],
+    "answer": 1
+  },
+  {
+    "question": "33. Primary key ensures?",
+    "options": ["Uniqueness and non-null value", "Duplicate entries", "Foreign reference", "Optional constraint"],
+    "answer": 0
+  },
+  {
+    "question": "34. Relationship between entities is represented in ER diagram by?",
+    "options": ["Ellipse", "Rectangle", "Diamond", "Circle"],
+    "answer": 2
+  },
+  {
+    "question": "35. A relation is in 2NF if?",
+    "options": ["It has no partial dependency", "It has no transitive dependency", "It has single key", "It is atomic"],
+    "answer": 0
+  },
+  {
+    "question": "36. Atomicity property of transaction ensures?",
+    "options": ["Partial updates", "All or none execution", "Serial execution", "Concurrency"],
+    "answer": 1
+  },
+  {
+    "question": "37. SQL keyword used to remove duplicates is?",
+    "options": ["GROUP BY", "DISTINCT", "ORDER BY", "HAVING"],
+    "answer": 1
+  },
+  {
+    "question": "38. Data Link layer in OSI model handles?",
+    "options": ["Framing and error detection", "Routing", "Application dialogue", "Encryption"],
+    "answer": 0
+  },
+  {
+    "question": "39. Network layer function is?",
+    "options": ["Flow control", "Routing packets", "Bit transmission", "Encoding"],
+    "answer": 1
+  },
+  {
+    "question": "40. TCP uses?",
+    "options": ["Acknowledgment and retransmission", "No connection", "Unreliable datagrams", "ICMP"],
+    "answer": 0
+  },
+  {
+    "question": "41. IPv4 address has how many bits?",
+    "options": ["16", "32", "64", "128"],
+    "answer": 1
+  },
+  {
+    "question": "42. SMTP is primarily used for?",
+    "options": ["Sending emails", "Receiving emails", "FTP transfer", "DNS resolution"],
+    "answer": 0
+  },
+  {
+    "question": "43. Regular expressions describe?",
+    "options": ["Context-free languages", "Regular languages", "Context-sensitive languages", "Recursive enumerable"],
+    "answer": 1
+  },
+  {
+    "question": "44. PDA is a machine for which language class?",
+    "options": ["Regular", "Context-free", "Context-sensitive", "Unrestricted"],
+    "answer": 1
+  },
+  {
+    "question": "45. A Turing machine halts if?",
+    "options": ["No valid move exists", "Stack empty", "Tape ends", "None"],
+    "answer": 0
+  },
+  {
+    "question": "46. Waterfall model is?",
+    "options": ["Sequential design approach", "Iterative approach", "Agile method", "Spiral model"],
+    "answer": 0
+  },
+  {
+    "question": "47. SRS document stands for?",
+    "options": ["Software Requirement Specification", "System Resource Setup", "Software Review Standard", "Specification Requirement Sheet"],
+    "answer": 0
+  },
+  {
+    "question": "48. Unit testing is used to verify?",
+    "options": ["Individual module correctness", "Integration performance", "User acceptance", "System stability"],
+    "answer": 0
+  },
+  {
+    "question": "49. Polymorphism in OOP allows?",
+    "options": ["Same function behaving differently", "Data hiding", "Inheritance", "Abstraction only"],
+    "answer": 0
+  },
+  {
+    "question": "50. Encapsulation means?",
+    "options": ["Binding data and methods into one unit", "Hiding logic from users", "Inheritance hierarchy", "Dynamic typing"],
+    "answer": 0
+  },
+
+  {
+    "question": "51. The control unit of CPU coordinates operations by?",
+    "options": ["Decoding instructions", "Fetching from cache", "Executing ALU", "Performing I/O"],
+    "answer": 0
+  },
+  {
+    "question": "52. DMA transfers data between?",
+    "options": ["CPU and memory", "I/O device and memory", "I/O device and CPU", "Registers"],
+    "answer": 1
+  },
+  {
+    "question": "53. A 4-way set associative cache with 256 blocks has how many sets?",
+    "options": ["4", "64", "128", "256"],
+    "answer": 1
+  },
+  {
+    "question": "54. Von Neumann architecture has?",
+    "options": ["Separate instruction and data memory", "Common bus for data and instructions", "Parallel memory", "Only data memory"],
+    "answer": 1
+  },
+  {
+    "question": "55. Two’s complement 8‑bit number 11110110 represents?",
+    "options": ["-10", "-9", "-5", "-4"],
+    "answer": 0
+  },
+  {
+    "question": "56. The instruction cycle consists of?",
+    "options": ["Fetch, Decode, Execute", "Decode, Store, Exit", "Entry, Interrupt, Execute", "Write, Wait, Execute"],
+    "answer": 0
+  },
+  {
+    "question": "57. Operating systems that provide on‑the‑fly multitasking are?",
+    "options": ["Batch", "Real time", "Network", "Distributed"],
+    "answer": 1
+  },
+  {
+    "question": "58. A thread shares with other threads?",
+    "options": ["Stack", "Program counter", "Code and data section", "Registers"],
+    "answer": 2
+  },
+  {
+    "question": "59. Which scheduler selects processes from secondary memory?",
+    "options": ["Long‑term", "Medium‑term", "Short‑term", "CPU scheduler"],
+    "answer": 0
+  },
+  {
+    "question": "60. The ready queue stores processes that are?",
+    "options": ["Blocked", "Ready to run", "Suspended", "Terminated"],
+    "answer": 1
+  },
+  {
+    "question": "61. Demand paging uses?",
+    "options": ["Lazy swapping", "Preloading", "Fixed partitioning", "Contiguous allocation"],
+    "answer": 0
+  },
+  {
+    "question": "62. An inverted page table keeps?",
+    "options": ["One entry per process", "One entry per frame of main memory", "Two entries per page", "None"],
+    "answer": 1
+  },
+  {
+    "question": "63. In DBMS, data redundancy causes?",
+    "options": ["Inconsistency", "Faster access", "Integrity", "No change"],
+    "answer": 0
+  },
+  {
+    "question": "64. The 3NF removes which dependency?",
+    "options": ["Partial", "Transitive", "Trivial", "Join"],
+    "answer": 1
+  },
+  {
+    "question": "65. A foreign key references?",
+    "options": ["Primary key of another table", "Secondary index", "Self‑key", "Unique constraint"],
+    "answer": 0
+  },
+  {
+    "question": "66. ACID property 'Isolation' ensures?",
+    "options": ["Concurrent transactions don’t interfere", "Data durability", "Failure recovery", "User authentication"],
+    "answer": 0
+  },
+  {
+    "question": "67. SQL clause used with aggregate function is?",
+    "options": ["HAVING", "WHERE", "JOIN", "ORDER BY"],
+    "answer": 0
+  },
+  {
+    "question": "68. Primary index is built on?",
+    "options": ["Non‑key field", "Key field of table", "Random field", "Foreign key"],
+    "answer": 1
+  },
+  {
+    "question": "69. The entity–relationship model shows?",
+    "options": ["Data and relationships graphically", "Formal constraints only", "File storage", "Normalization stages"],
+    "answer": 0
+  },
+  {
+    "question": "70. ARP translates?",
+    "options": ["MAC to IP", "IP address to MAC address", "Port to process", "Protocol to socket"],
+    "answer": 1
+  },
+  {
+    "question": "71. DNS primarily maps?",
+    "options": ["Email IDs", "IP addresses to domain names", "MAC to IP", "Routers"],
+    "answer": 1
+  },
+  {
+    "question": "72. Transmission impairment that twists signals is?",
+    "options": ["Attenuation", "Distortion", "Noise", "Echo"],
+    "answer": 1
+  },
+  {
+    "question": "73. In OSI model, the Presentation layer is responsible for?",
+    "options": ["Routing", "Syntax translation and encryption", "Session control", "Flow control"],
+    "answer": 1
+  },
+  {
+    "question": "74. A minimum spanning tree contains?",
+    "options": ["All vertices with minimum edge sum and no cycle", "Few vertices duplicated", "Loops", "Disconnected paths"],
+    "answer": 0
+  },
+  {
+    "question": "75. The algorithm used for single‑source shortest path without negative edges is?",
+    "options": ["Bellman–Ford", "Dijkstra", "Prim", "Kruskal"],
+    "answer": 1
+  },
+  {
+    "question": "76. Quicksort’s partitioning is typically performed using?",
+    "options": ["Pivot element comparison", "Counting sort", "Merging", "Heap building"],
+    "answer": 0
+  },
+  {
+    "question": "77. A heap data structure is used to implement?",
+    "options": ["Priority queue", "Stack", "Queue", "Graph"],
+    "answer": 0
+  },
+  {
+    "question": "78. The average complexity of hash table lookup is?",
+    "options": ["O(n)", "O(1)", "O(log n)", "O(n log n)"],
+    "answer": 1
+  },
+  {
+    "question": "79. An NP‑complete problem is?",
+    "options": ["In NP and NP‑hard", "Only in P", "Only in NP", "Trivial"],
+    "answer": 0
+  },
+  {
+    "question": "80. A DFA differs from NFA as?",
+    "options": ["DFA has single transition for each symbol", "NFA slower always", "NFA deterministic", "DFA requires epsilon"],
+    "answer": 0
+  },
+  {
+    "question": "81. A language is regular if it is accepted by?",
+    "options": ["DFA", "Turing machine", "PDA", "CFG"],
+    "answer": 0
+  },
+  {
+    "question": "82. The halting problem is?",
+    "options": ["Undecidable", "Decidable", "Finite", "Recursive"],
+    "answer": 0
+  },
+  {
+    "question": "83. Machine learning differs from AI because it focuses on?",
+    "options": ["Learning from data", "Symbolic reasoning", "Search trees", "Knowledge representation only"],
+    "answer": 0
+  },
+  {
+    "question": "84. In A* algorithm, cost function f(n) equals?",
+    "options": ["g(n) + h(n)", "g(n) × h(n)", "h(n) – g(n)", "g(n) – h(n)"],
+    "answer": 0
+  },
+  {
+    "question": "85. In expert systems, inference engine performs?",
+    "options": ["Reasoning using knowledge base", "UI management", "Database indexing", "Hardware control"],
+    "answer": 0
+  },
+  {
+    "question": "86. Spiral model emphasizes?",
+    "options": ["Risk analysis and iterative refinement", "Sequential process", "Rapid prototyping only", "Testing last only"],
+    "answer": 0
+  },
+  {
+    "question": "87. Function Point analysis estimates?",
+    "options": ["Software size based on user functionality", "Effort in lines of code", "Algorithmic complexity", "Design structure"],
+    "answer": 0
+  },
+  {
+    "question": "88. Black‑box testing focuses on?",
+    "options": ["Functional behaviour without internal code", "Code logic", "Loop counting", "Compiler efficiency"],
+    "answer": 0
+  },
+  {
+    "question": "89. White‑box testing inspects?",
+    "options": ["Internal control structure", "External inputs", "Integration points", "Requirements document"],
+    "answer": 0
+  },
+  {
+    "question": "90. In OOP, constructor is automatically called when?",
+    "options": ["Object created", "Program ends", "Destructor called", "Class declared"],
+    "answer": 0
+  },
+  {
+    "question": "91. Overloading enables?",
+    "options": ["Same function with different parameters", "Two classes merge", "Private data sharing", "Inheritance only"],
+    "answer": 0
+  },
+  {
+    "question": "92. Abstraction in OOP provides?",
+    "options": ["Hidden implementation details", "Multiple inheritance", "Runtime polymorphism", "Code duplication"],
+    "answer": 0
+  },
+  {
+    "question": "93. HTML form data sent to server via?",
+    "options": ["POST or GET methods", "FTP", "SMTP", "SNMP"],
+    "answer": 0
+  },
+  {
+    "question": "94. CSS controls?",
+    "options": ["Presentation and styling", "Data exchange", "Programming logic", "Databases"],
+    "answer": 0
+  },
+  {
+    "question": "95. JavaScript executes on?",
+    "options": ["Web browser client side", "Database server", "Compiler", "Operating system kernel"],
+    "answer": 0
+  },
+  {
+    "question": "96. JSON is primarily used for?",
+    "options": ["Data interchange on web", "Image compression", "Encryption", "Binary execution"],
+    "answer": 0
+  },
+  {
+    "question": "97. IoT protocols such as MQTT are designed for?",
+    "options": ["Low‑bandwidth message transport", "High‑speed video", "File backup", "Database access"],
+    "answer": 0
+  },
+  {
+    "question": "98. RFID is used for?",
+    "options": ["Automatic identification using radio waves", "Sound communication", "Optical scanning", "Infra‑red transfer"],
+    "answer": 0
+  },
+  {
+    "question": "99. Cloud computing provides?",
+    "options": ["On‑demand resource scalability", "Local storage only", "Physical access control", "Manual provisioning"],
+    "answer": 0
+  },
+  {
+    "question": "100. Neural networks in AI learn by?",
+    "options": ["Adjusting connection weights from error feedback", "Hard‑coded rules", "Symbolic search", "Truth tables"],
+    "answer": 0
+  }
+]

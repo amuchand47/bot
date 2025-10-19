@@ -1,0 +1,1129 @@
+[
+  {
+    "question": "1. Why are binary numbers fundamental to digital computers?",
+    "options": [
+      "Electronic devices easily represent two stable states on and off",
+      "They simplify arithmetic operations",
+      "They are more accurate than decimal representation",
+      "They use fewer digits only for large numbers"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "2. What is the main advantage of Gray code over pure binary code?",
+    "options": [
+      "It supports negative numbers",
+      "It provides error correction",
+      "Only one bit changes between successive numbers, avoiding transition errors",
+      "It reduces storage requirement"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "3. Why is hexadecimal notation preferred in representing machine addresses?",
+    "options": [
+      "Because it is directly readable by ALU",
+      "Reduces the length of binary strings while maintaining easy conversion",
+      "It supports decimal fractions",
+      "It minimizes rounding errors"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "4. In BCD code, each decimal digit is encoded by?",
+    "options": [
+      "A 4‑bit binary representation of each digit separately",
+      "A 7‑bit ASCII code",
+      "A single binary number representing the whole value",
+      "An 8‑bit Gray code"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "5. What property makes ASCII different from EBCDIC?",
+    "options": [
+      "ASCII uses 7 bits while EBCDIC uses 8 bits and has different ordering",
+      "They are identical except parity bit",
+      "ASCII uses variable word length",
+      "ASCII is binary‑coded decimal"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "6. Which binary operation corresponds to logical addition in Boolean algebra?",
+    "options": ["AND", "NOT", "XOR", "OR"],
+    "answer": 3
+  },
+  {
+    "question": "7. The complement operation in Boolean logic represents?",
+    "options": [
+      "Addition of 1",
+      "Binary increment",
+      "Logical inversion of a variable’s state",
+      "Multiplication by –1"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "8. Venn diagrams are useful to?",
+    "options": [
+      "Draw logic circuits directly",
+      "Visualize set relationships and Boolean operations",
+      "Compute binary arithmetic",
+      "Represent DRAM storage"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "9. De Morgan’s law allows conversion between?",
+    "options": [
+      "K‑map groups and truth tables",
+      "Complemented sums and products logically equivalent",
+      "Addition and multiplication laws",
+      "Binary and decimal values"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "10. The universal nature of NAND and NOR gates implies?",
+    "options": [
+      "They can implement any Boolean function solely by combining that single gate type",
+      "They have higher voltage levels",
+      "They are fastest gates only",
+      "They require exclusive hardware"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "11. A K‑map groups 1s in cells in powers of two because?",
+    "options": [
+      "It helps identify prime implicants by eliminating variables progressively",
+      "It counts binary numbers faster",
+      "It ensures minimal binary digit sum",
+      "It simplifies parity checking"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "12. Why does an XOR gate act as a parity checker?",
+    "options": [
+      "It outputs 1 when the number of 1s is odd",
+      "It outputs 0 for odd parity",
+      "It outputs 1 for even parity",
+      "It outputs 1 only when both inputs 1"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "13. The advantage of using a full adder over half adder is?",
+    "options": [
+      "It uses XOR exclusively",
+      "It has lower propagation delay",
+      "Full adder handles input carry producing correct sum chain for multi‑bit addition",
+      "It consumes less power"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "14. In a combinational circuit, output depends on?",
+    "options": ["Current input only", "Clock pulse", "Previous inputs", "Stored data"],
+    "answer": 0
+  },
+  {
+    "question": "15. Sequential circuits differ from combinational because?",
+    "options": [
+      "They possess memory and past inputs affect output",
+      "They never use flip‑flops",
+      "They have fewer gates",
+      "They are purely combinational"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "16. In SR flip‑flop both inputs high cause?",
+    "options": ["Set state", "Toggle", "Indeterminate or invalid state", "Reset state"],
+    "answer": 2
+  },
+  {
+    "question": "17. JK flip‑flop removes SR invalid condition by?",
+    "options": ["Using feedback from outputs to inputs", "Clock disabling", "Force reset mechanism", "Adding another latch"],
+    "answer": 0
+  },
+  {
+    "question": "18. D flip‑flop is mainly used for?",
+    "options": ["Error correction", "Synchronization and data storage on clock edge", "Arithmetic logic", "Generating parity bits"],
+    "answer": 1
+  },
+  {
+    "question": "19. Counters are built by cascading?",
+    "options": ["Registers", "Flip‑flops", "Multiplexers", "Adders"],
+    "answer": 1
+  },
+  {
+    "question": "20. Why is DRAM cheaper but slower than SRAM?",
+    "options": [
+      "It stores each bit as charge on a capacitor needing refresh cycles",
+      "It uses complex transistors",
+      "It operates synchronously",
+      "It has more address lines"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "21. EPROM can be reused by?",
+    "options": ["UV light exposure erasing stored charge", "Electrical erase", "Replacing chip", "Heating the chip"],
+    "answer": 0
+  },
+  {
+    "question": "22. CMOS logic family is widely used because?",
+    "options": [
+      "It offers low static power consumption and high noise immunity",
+      "It uses bipolar transistors",
+      "It requires high supply voltage",
+      "It is analog only"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "23. A parity bit is primarily used to?",
+    "options": [
+      "Correct single‑bit errors",
+      "Encrypt message",
+      "Detect single‑bit transmission errors",
+      "Describe data order"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "24. Hamming (7,4) code means?",
+    "options": [
+      "Four data bits and three parity bits giving 7 total",
+      "7 errors corrected",
+      "Odd parity code",
+      "Eight‑bit symbol"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "25. CPU uses ALU for?",
+    "options": [
+      "Performing arithmetic and logic operations on data",
+      "Storing data permanently",
+      "Bus control",
+      "Interrupt handling"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "26. Immediate addressing provides which benefit?",
+    "options": [
+      "Operand available instantly in instruction reducing fetch time",
+      "Operand fetched via pointer",
+      "Result stored in cache",
+      "Reduced clock rate"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "27. Status flags in CPU are used to?",
+    "options": [
+      "Indicate outcomes of arithmetic or logical operations",
+      "Point to next instruction",
+      "Control DMA",
+      "Count I/O devices"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "28. Recursion uses system stack because?",
+    "options": [
+      "Each call requires storage of local variables and return address",
+      "Recursion runs in O(1) space",
+      "It is implemented iteratively",
+      "Each function is inline"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "29. Linked list is preferred over arrays for insertion because?",
+    "options": [
+      "No need to shift elements; only pointers are updated",
+      "Access time constant",
+      "Occupies less memory always",
+      "Automatically sorted"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "30. Postfix expression evaluation uses which steps?",
+    "options": [
+      "Push operands and apply operators when encountered",
+      "Pop operands twice on every number",
+      "Store operands in queue",
+      "Skip operators"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "31. Circular queue solves which limitation of linear queue?",
+    "options": [
+      "Overflow condition",
+      "Wasted space after deletions",
+      "Fixed size array usage",
+      "Duplicate elements"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "32. Hashing offers average search complexity of?",
+    "options": ["O(log n)", "O(1)", "O(n)", "O(n log n)"],
+    "answer": 1
+  },
+  {
+    "question": "33. Insertion sort is efficient for?",
+    "options": ["Large unsorted data", "Linked lists", "Small or nearly sorted data", "Parallel processors"],
+    "answer": 2
+  },
+  {
+    "question": "34. Conceptually Merge sort works by?",
+    "options": [
+      "Selecting minimum elements iteratively",
+      "Breaking input into halves, sorting recursively, and merging results",
+      "Randomizing order before sorting",
+      "Comparing ends only"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "35. AVL tree keeps balance by?",
+    "options": [
+      "Performing rotation when height difference > 1 between subtrees",
+      "Using sibling counts",
+      "Re‑building whole tree each time",
+      "Replacing root nodes periodically"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "36. Huffman coding achieves compression by?",
+    "options": [
+      "Adding parity bits",
+      "Assigning shorter codes to frequent symbols",
+      "Using fixed‑length codes",
+      "Reversing bits order"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "37. For a sparse graph, efficient representation is?",
+    "options": ["Adjacency matrix", "Incidence matrix", "Adjacency list", "Trie structure"],
+    "answer": 2
+  },
+  {
+    "question": "38. DFS (Depth First Search) uses which data structure?",
+    "options": ["Queue", "Tree", "Stack (explicit or recursion)", "Heap"],
+    "answer": 2
+  },
+  {
+    "question": "39. BFS explores graph by?",
+    "options": [
+      "Visiting all vertices level by level using queue",
+      "Using recursion stack",
+      "Following one path till a leaf",
+      "Sorting vertex list before traversal"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "40. Big‑O notation represents?",
+    "options": [
+      "Asymptotic upper bound for growth rate of an algorithm",
+      "Average time only",
+      "Exact running time",
+      "Lower bound for algorithm"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "41. Binary search on 1024 elements needs about?",
+    "options": ["32 comparisons", "10 comparisons", "5 comparisons", "100 comparisons"],
+    "answer": 1
+  },
+  {
+    "question": "42. Recurrence T(n)=2T(n/2)+n represents which algorithm?",
+    "options": ["Merge Sort", "Quick Sort worst case", "Linear Search", "Binary Search"],
+    "answer": 0
+  },
+  {
+    "question": "43. Dynamic programming principle of optimality states?",
+    "options": [
+      "Recursion depth constant in all cases",
+      "Optimal solution composed of optimal solutions to subproblems",
+      "Every local optimum is global",
+      "Greedy approach yields exact results"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "44. Divide‑and‑Conquer differs from Dynamic Programming because?",
+    "options": [
+      "It solves independent subproblems without storing intermediate results",
+      "It solves dependent subproblems repeatedly",
+      "It memorizes all subsolutions",
+      "It is never recursive"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "45. Heap sort time complexity is?",
+    "options": ["O(n²)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": 2
+  },
+  {
+    "question": "46. Recursive Fibonacci uses excess space because?",
+    "options": [
+      "Repeats overlapping subproblems without memoization",
+      "Uses dynamic arrays",
+      "It is iterative",
+      "Compiler tail elimination"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "47. NP‑complete problem means?",
+    "options": [
+      "It's in NP and at least as hard as any problem in NP",
+      "Polynomially solvable in constant time",
+      "Linear solution known",
+      "Undecidable always"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "48. Binary heap property ensures?",
+    "options": [
+      "Parent node ≤ or ≥ child nodes forming priority order",
+      "All leaves equal",
+      "Tree strictly balanced height 1",
+      "Sorted preorder traversal always"
+    ],
+    "answer": 0
+  },
+  {
+    "question": "49. Complexity of BFS and DFS on graph with V vertices and E edges is?",
+    "options": ["O(V+E)", "O(VE)", "O(V²)", "O(E²)"],
+    "answer": 0
+  },
+  {
+    "question": "50. Algorithm efficiency depends primarily on?",
+    "options": [
+      "Programming language syntax",
+      "Operating system design",
+      "Processor architecture",
+      "Time and space resources with respect to input size"
+    ],
+    "answer": 3
+  },
+
+  {
+    "question": "51. Why is the two’s complement form preferred for signed integer representation?",
+    "options": [
+      "It simplifies subtraction and distinguishes two zeros",
+      "It simplifies addition and uses only one representation for zero",
+      "It uses fewer bits than sign‑magnitude form",
+      "It allows faster shifting"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "52. The main advantage of hexadecimal for programmers is?",
+    "options": [
+      "Fast arithmetic in hardware",
+      "Compatibility with decimal I/O",
+      "Improved accuracy in floating values",
+      "Compact representation mapping exactly four binary bits to a single digit"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "53. ASCII and Unicode differ mainly in that?",
+    "options": [
+      "Unicode uses binary while ASCII uses text",
+      "ASCII is faster to transmit",
+      "Unicode expands character space beyond 7‑bit ASCII to represent world languages",
+      "Unicode encodes only numerals"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "54. Converting binary 0.101 to decimal gives?",
+    "options": ["0.625", "0.5", "0.25", "0.75"],
+    "answer": 0
+  },
+  {
+    "question": "55. Boolean algebra’s duality principle implies?",
+    "options": [
+      "Swapping variables produces same equation",
+      "Changing AND↔OR and 0↔1 still yields a valid identity",
+      "Complementing acts idempotently",
+      "No simplification occurs"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "56. The canonical product‑of‑sums (POS) expression groups cells with?",
+    "options": [
+      "1s in K‑map",
+      "Don't‑care conditions only",
+      "0s in K‑map",
+      "Prime implicants"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "57. In logic design, propagation delay refers to?",
+    "options": [
+      "Instruction latency",
+      "Memory access time",
+      "Signal amplification period",
+      "Time for input change to affect output"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "58. XOR and XNOR functions are called?",
+    "options": ["Inversion and conjunction", "Equality and difference functions", "Universal gates", "Arithmetic adders"],
+    "answer": 1
+  },
+  {
+    "question": "59. The advantage of Gray code in analog‑to‑digital conversion is?",
+    "options": [
+      "Increases conversion speed",
+      "Adds redundancy",
+      "Allows negative numbers",
+      "Reduces error when multiple bits change simultaneously"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "60. What distinguishes sequential circuits from combinational ones?",
+    "options": [
+      "Use of Boolean algebra",
+      "Dependence on previous input history through storage elements",
+      "Fixed truth tables only",
+      "Absence of clock"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "61. The function of a universal shift register is to?",
+    "options": [
+      "Add two binary numbers",
+      "Represent characters",
+      "Shift data left, right or load in parallel as required",
+      "Count pulses"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "62. Which flip‑flop is master–slave configuration designed to remove?",
+    "options": ["Metastability", "Propagation delay", "Edge triggering", "Race‑around effect"],
+    "answer": 3
+  },
+  {
+    "question": "63. An n‑bit ring counter will have how many unique states?",
+    "options": ["2ⁿ", "n", "n–1", "2ⁿ–1"],
+    "answer": 1
+  },
+  {
+    "question": "64. The speed of an ADC is primarily limited by?",
+    "options": [
+      "Resolution bits only",
+      "Digital display refresh rate",
+      "Conversion technique and clock frequency",
+      "Temperature"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "65. CMOS has advantage over TTL because?",
+    "options": [
+      "Smaller fan‑out",
+      "Low static power dissipation due to negligible leakage current",
+      "Higher voltage requirement",
+      "Less noise immunity"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "66. Checksum technique identifies errors by?",
+    "options": [
+      "Adding parity bit",
+      "Repeating bits twice",
+      "CRC polynomial division",
+      "Summing word values and transmitting complement of total"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "67. In CPU architecture, addressing modes provide?",
+    "options": [
+      "Exception handling",
+      "Pipeline hazard removal",
+      "Different ways to specify operands for flexibility and efficiency",
+      "Logic micro‑operations"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "68. Microcontroller differs from microprocessor because it?",
+    "options": [
+      "Requires external bus always",
+      "Combines CPU, memory and I/O ports on the same chip",
+      "Performs only arithmetic",
+      "Lacks interrupt vectors"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "69. In recursion, base case is significant because?",
+    "options": [
+      "It stores stack frame",
+      "It provides memoization",
+      "It doubles execution speed",
+      "It terminates recursive calls preventing infinite loop"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "70. Sparse matrices are used to?",
+    "options": [
+      "Sort array elements quickly",
+      "Avoid divide‑by‑zero errors",
+      "Save memory by storing only non‑zero elements with location indices",
+      "Provide redundancy"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "71. The main purpose of hashing is?",
+    "options": [
+      "Sequential disk storage",
+      "Sorting linked lists",
+      "Memory compression",
+      "Direct access of data through computed address"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "72. Stack is suitable for expression evaluation because?",
+    "options": [
+      "It reduces recursion",
+      "It stores variables permanently",
+      "It follows LIFO matching operand–operator order",
+      "It executes faster arithmetic only"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "73. Circular queue prevents wastage of space by?",
+    "options": [
+      "Doubling array size",
+      "Reusing dequeued positions via wrap‑around indexing",
+      "Linking with stack",
+      "Using recursion"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "74. Binary search cannot be applied on?",
+    "options": [
+      "Ordered linked lists",
+      "Sorted arrays",
+      "Static lists",
+      "Unsorted data"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "75. Bubble sort repeatedly compares?",
+    "options": [
+      "First and last elements only",
+      "Elements differing by index 2",
+      "Adjacent elements and swaps if out of order",
+      "Fixed pivot always"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "76. Heap property in max‑heap says?",
+    "options": [
+      "Tree perfectly balanced",
+      "Every parent node is greater than or equal to its children",
+      "Elements sorted postorder",
+      "Children greater than parent"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "77. AVL tree rotation restores?",
+    "options": [
+      "Traversal order",
+      "Heap ordering",
+      "Balance constraint violated by insertion or deletion",
+      "Node coloring"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "78. B‑Tree is preferred in databases because?",
+    "options": [
+      "Stores one key per node",
+      "Simplifies recursion",
+      "Uses binary comparisons only",
+      "Reduces disk access by keeping nodes with many keys"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "79. Huffman coding ensures?",
+    "options": [
+      "Fixed‑length codes",
+      "Encryption",
+      "No codeword is prefix of another and achieves minimal weighted length",
+      "Error detection"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "80. Graph adjacency matrix requires?",
+    "options": [
+      "O(V+E) space",
+      "O(E)",
+      "Linked representation",
+      "O(V²) space independent of edges"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "81. DFS and BFS produce same result when?",
+    "options": [
+      "Graph cyclic",
+      "Disconnected graph traversed partly",
+      "Graph is a tree and traversal records vertices uniquely",
+      "Weighted graph used"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "82. The Big‑Theta notation represents?",
+    "options": [
+      "Average behavior only",
+      "Tight bound giving both upper and lower asymptotic limits",
+      "Worst‑case bound",
+      "Constant time"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "83. The recurrence T(n)=T(n/2)+O(1) corresponds conceptually to?",
+    "options": ["Dynamic programming", "Quick sort", "Merge sort", "Binary search algorithm"],
+    "answer": 3
+  },
+  {
+    "question": "84. Merge sort time grows as?",
+    "options": [
+      "Quadratic function n²",
+      "n log n combining divide and merge cost",
+      "Exponential 2ⁿ",
+      "Linear O(n)"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "85. QuickSort average performance equals MergeSort because?",
+    "options": [
+      "Pivot always smallest",
+      "It merges arrays in place",
+      "Expected partitioning balanced on random input leading to O(n log n)",
+      "It avoids recursion"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "86. Dynamic programming avoids recomputation through?",
+    "options": [
+      "Randomization",
+      "Greedy selection",
+      "Recursion depth limit",
+      "Memoization or table building"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "87. Greedy approach differs from DP because?",
+    "options": [
+      "Uses recursion with memoization",
+      "Always provides exact global optimum",
+      "Makes local optimal choice without revisiting subproblems",
+      "Is slower"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "88. Dijkstra’s algorithm fails for?",
+    "options": ["Directed graphs", "Graphs with negative edge weights", "Undirected graphs", "Connected graphs"],
+    "answer": 1
+  },
+  {
+    "question": "89. Bellman–Ford compared with Dijkstra?",
+    "options": [
+      "Faster on dense graphs",
+      "Uses heap always",
+      "Cannot detect negative cycles",
+      "Handles negative weights and performs |V|–1 iterations"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "90. Kruskal’s and Prim’s algorithms both construct?",
+    "options": ["Max flow network", "Minimum spanning tree", "Shortest path tree", "Partitioned graphs"],
+    "answer": 1
+  },
+  {
+    "question": "91. NP‑completeness implies?",
+    "options": [
+      "NP problems are unsolvable",
+      "Deterministic linear time",
+      "If one NP‑complete problem solved in polynomial time, all NP problems are",
+      "All problems exponential"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "92. The space complexity measures?",
+    "options": ["Instruction count", "Execution time", "Memory required in terms of input size", "Cache latency"],
+    "answer": 2
+  },
+  {
+    "question": "93. Amortized analysis looks at?",
+    "options": [
+      "Instant worst‑case behavior",
+      "Average cost per operation over sequence rather than single worst case",
+      "Best case only",
+      "Randomized cost"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "94. Graph traversal complexity O(V+E) means?",
+    "options": [
+      "Quadratic cost on vertices",
+      "Independent of edges",
+      "Time proportional to number of vertices plus edges processed once",
+      "Logarithmic dependence"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "95. Balanced search trees are crucial because?",
+    "options": [
+      "Reduce memory overhead",
+      "Simplify coding",
+      "Guarantee sequential order",
+      "Maintain O(log n) operations by limiting height growth"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "96. A Huffman tree built for n symbols has how many leaf nodes?",
+    "options": ["2n–1", "n–1", "Depends on frequencies", "n"],
+    "answer": 3
+  },
+  {
+    "question": "97. Graph algorithm BFS helps in finding?",
+    "options": [
+      "All cycles",
+      "Shortest path in unweighted graph",
+      "Minimum spanning tree",
+      "Negative weight path"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "98. Time complexity of heap construction is?",
+    "options": ["O(n²)", "O(n log n)", "Linear O(n)", "O(log n)"],
+    "answer": 2
+  },
+  {
+    "question": "99. Dynamic programming solution to Knapsack problem differs from greedy because?",
+    "options": [
+      "Chooses highest value/weight ratio greedily",
+      "Ignores subproblem overlap",
+      "Faster always",
+      "Considers all combinations to ensure optimal result even for fractional restrictions"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "100. Big‑Ω notation represents?",
+    "options": [
+      "Upper bound only",
+      "Asymptotic lower bound of algorithm growth rate",
+      "Tight bound",
+      "Average running time bound"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "101. Convert decimal fraction 0.375 to binary.",
+    "options": ["0.101", "0.001", "0.011", "0.110"],
+    "answer": 2
+  },
+  {
+    "question": "102. The smallest commonly addressable unit in main memory is?",
+    "options": ["Bit", "Byte", "Word", "Nibble"],
+    "answer": 1
+  },
+  {
+    "question": "103. In BCD addition, when the 4-bit sum exceeds 9 or a carry is generated, you must?",
+    "options": ["Subtract 6 and set carry", "Add 10 and reset carry", "Add 6 and adjust carry", "Subtract 10 and clear carry"],
+    "answer": 2
+  },
+  {
+    "question": "104. Which principle explains wrap-around adjacency in K-maps?",
+    "options": ["Consensus", "Involution", "Cyclic adjacency (torus mapping)", "Idempotence"],
+    "answer": 2
+  },
+  {
+    "question": "105. What is the main purpose of a priority encoder?",
+    "options": ["Select one input from many outputs", "Encode only the lowest-order active input", "Encode the highest-order active input", "Decode inputs to one-hot outputs"],
+    "answer": 2
+  },
+  {
+    "question": "106. Two’s complement overflow occurs when adding two numbers of the same sign and the result has?",
+    "options": ["The same sign", "A different sign", "All zeros", "Carry out of MSB only"],
+    "answer": 1
+  },
+  {
+    "question": "107. The minimum Hamming distance required for single-error correction and double-error detection (SECDED) is?",
+    "options": ["2", "3", "4", "5"],
+    "answer": 2
+  },
+  {
+    "question": "108. A PLA is more flexible than a ROM for implementing logic because?",
+    "options": ["ROM supports only SOP", "PLA has programmable AND and OR planes", "PLA is faster than any ROM", "PLA uses fewer fuses always"],
+    "answer": 1
+  },
+  {
+    "question": "109. The main trade-off when increasing ADC resolution (bits) is?",
+    "options": ["Lower quantization levels", "Higher quantization noise", "More quantization levels but potentially lower sampling rate for same speed", "Reduced dynamic range"],
+    "answer": 2
+  },
+  {
+    "question": "110. In TTL vs CMOS, a key advantage of CMOS is?",
+    "options": ["Higher static power", "Lower noise immunity", "Lower static power dissipation", "Less ESD robustness"],
+    "answer": 2
+  },
+  {
+    "question": "111. Which addressing mode uses a base register plus an index register and displacement?",
+    "options": ["Immediate", "Direct", "Base+Index (with displacement)", "Register indirect"],
+    "answer": 2
+  },
+  {
+    "question": "112. DRAM requires periodic refresh because it stores data as?",
+    "options": ["Latch states", "Magnetic domains", "Charge on capacitors that leak over time", "EPROM cells"],
+    "answer": 2
+  },
+  {
+    "question": "113. A master–slave D flip-flop is used primarily to?",
+    "options": ["Increase propagation delay", "Avoid race-through by sampling only on clock edge", "Reduce setup time to zero", "Eliminate metastability"],
+    "answer": 1
+  },
+  {
+    "question": "114. A 4:1 MUX can implement any function of how many variables directly?",
+    "options": ["1 variable", "2 variables", "3 variables", "4 variables"],
+    "answer": 1
+  },
+  {
+    "question": "115. In a ripple counter, the limiting factor for maximum frequency is?",
+    "options": ["Input rise time", "Fan-in", "Cumulative propagation delay through flip-flops", "Clock duty cycle"],
+    "answer": 2
+  },
+  {
+    "question": "116. The ECL logic family achieves high speed mainly because transistors are?",
+    "options": ["Saturated quickly", "Used in linear (unsaturated) region", "Bipolar with large capacitors", "CMOS pairs with high R"],
+    "answer": 1
+  },
+  {
+    "question": "117. Successive Approximation (SAR) ADC is preferred because it offers?",
+    "options": ["Highest speed among all ADCs", "Low resolution only", "Good speed with moderate hardware complexity", "Pure parallel conversion"],
+    "answer": 2
+  },
+  {
+    "question": "118. A decoder with n inputs has how many outputs?",
+    "options": ["n", "2n", "2^n", "n!"],
+    "answer": 2
+  },
+  {
+    "question": "119. The fan-out of a logic gate refers to?",
+    "options": ["Number of inputs it has", "Number of gates it can drive within acceptable levels", "Its propagation delay", "The supply current"],
+    "answer": 1
+  },
+  {
+    "question": "120. The main function of an ALU status flag 'Overflow' is to indicate?",
+    "options": ["Unsigned carry out", "Signed arithmetic overflow", "Divide-by-zero", "Parity of result"],
+    "answer": 1
+  },
+  {
+    "question": "121. Little-endian representation stores the least significant byte at?",
+    "options": ["Highest address", "Lowest address", "Random address", "Aligned address only"],
+    "answer": 1
+  },
+  {
+    "question": "122. Arithmetic right shift differs from logical right shift because it?",
+    "options": ["Shifts in zeros", "Shifts in ones always", "Preserves the sign bit by replicating MSB", "Clears the MSB"],
+    "answer": 2
+  },
+  {
+    "question": "123. In IEEE-754 single precision, the exponent field is stored with a bias of?",
+    "options": ["63", "127", "255", "1023"],
+    "answer": 1
+  },
+  {
+    "question": "124. Which one is NOT a common pipeline hazard?",
+    "options": ["Structural", "Data", "Control", "Thermal"],
+    "answer": 3
+  },
+  {
+    "question": "125. Binary search on a singly linked list is inefficient because?",
+    "options": ["No random access; mid access is O(n)", "It changes list order", "Pointers cannot be compared", "It needs extra memory"],
+    "answer": 0
+  },
+  {
+    "question": "126. The main advantage of CSR (Compressed Sparse Row) format for sparse matrices is?",
+    "options": ["Faster random access by column", "Space efficiency and efficient row-wise operations", "No need to store indices", "It is only for dense matrices"],
+    "answer": 1
+  },
+  {
+    "question": "127. Polynomial addition using linked lists is efficient because?",
+    "options": ["Exponents are ignored", "Terms can be merged by matching exponents as lists are traversed", "Only arrays support exponents", "It sorts automatically"],
+    "answer": 1
+  },
+  {
+    "question": "128. A deque (double-ended queue) supports?",
+    "options": ["Insert/delete at both ends", "Insert at front only", "Delete at rear only", "Priority operations"],
+    "answer": 0
+  },
+  {
+    "question": "129. Open addressing resolves hash collisions by?",
+    "options": ["Separate chaining", "Probingly finding another empty slot in the table", "Rehashing keys to a new table only", "Discarding collided keys"],
+    "answer": 1
+  },
+  {
+    "question": "130. Load factor (α) in hashing is defined as?",
+    "options": ["Table size / number of keys", "Number of keys / table size", "Collisions / table size", "Probes / load"],
+    "answer": 1
+  },
+  {
+    "question": "131. Counting sort is efficient when?",
+    "options": ["Keys are strings", "Key range is small relative to n", "Keys are floating points", "Data is in linked lists"],
+    "answer": 1
+  },
+  {
+    "question": "132. Stability in sorting means that?",
+    "options": ["Equal keys maintain their relative input order", "The algorithm uses no extra space", "It runs in O(n log n)", "It is in-place always"],
+    "answer": 0
+  },
+  {
+    "question": "133. Topological sorting is defined only for?",
+    "options": ["Graphs with cycles", "Undirected graphs", "DAGs (Directed Acyclic Graphs)", "Weighted graphs"],
+    "answer": 2
+  },
+  {
+    "question": "134. In DFS, classifying edges helps detect cycles using which edge type?",
+    "options": ["Tree edge", "Forward edge", "Back edge", "Cross edge"],
+    "answer": 2
+  },
+  {
+    "question": "135. Kruskal’s algorithm uses which data structure to avoid cycles?",
+    "options": ["AVL tree", "Union-Find (Disjoint Set)", "Priority queue only", "Stack"],
+    "answer": 1
+  },
+  {
+    "question": "136. Prim’s algorithm grows the MST by always choosing?",
+    "options": ["Globally minimum edge anywhere", "Next smallest edge crossing the cut from the current tree", "Longest available edge", "Random edge"],
+    "answer": 1
+  },
+  {
+    "question": "137. Master Theorem Case 1 applies when?",
+    "options": ["f(n) = O(n^{log_b a - ε})", "f(n) = Θ(n^{log_b a})", "f(n) = Ω(n^{log_b a + ε}) and regularity holds", "f(n) = o(1)"],
+    "answer": 0
+  },
+  {
+    "question": "138. The substitution method for recurrences involves?",
+    "options": ["Using generating functions", "Guessing a bound and proving by induction", "Transforming into integrals", "Markov chains"],
+    "answer": 1
+  },
+  {
+    "question": "139. Amortized O(1) push in a dynamic array is achieved by?",
+    "options": ["Never resizing", "Doubling the capacity when full", "Halving capacity on each push", "Allocating linked blocks each time"],
+    "answer": 1
+  },
+  {
+    "question": "140. A problem is in NP if solutions can be?",
+    "options": ["Verified in polynomial time by a deterministic TM", "Found only by brute force", "Not verifiable", "Only exponential"],
+    "answer": 0
+  },
+  {
+    "question": "141. The complement of a regular language is regular because regular languages are closed under?",
+    "options": ["Concatenation only", "Kleene star only", "Complement", "Homomorphism"],
+    "answer": 2
+  },
+  {
+    "question": "142. Gray to binary conversion is performed by?",
+    "options": ["Bitwise NOT", "Prefix XOR of Gray bits", "Suffix AND of Gray bits", "Adding 1 repeatedly"],
+    "answer": 1
+  },
+  {
+    "question": "143. The comparator output typically presents which signals?",
+    "options": ["A<B, A=B, A>B", "Sum and carry", "Zero and overflow", "Enable and latch"],
+    "answer": 0
+  },
+  {
+    "question": "144. In a K-map, using don’t-care entries allows you to?",
+    "options": ["Ignore them always", "Treat them as 1 or 0 to maximize group size for simplification", "Count them as errors", "Convert to POS only"],
+    "answer": 1
+  },
+  {
+    "question": "145. A decoder differs from a multiplexer because a decoder?",
+    "options": ["Selects one input", "Encodes inputs", "Maps n input bits to 2^n one-hot outputs", "Adds two inputs"],
+    "answer": 2
+  },
+  {
+    "question": "146. PROM, EPROM, and EEPROM mainly differ in their?",
+    "options": ["Volatility", "Erase/program methods", "Word size", "Address bus width"],
+    "answer": 1
+  },
+  {
+    "question": "147. A flash (parallel) ADC is very fast because it?",
+    "options": ["Uses one comparator", "Uses a bank of comparators in parallel", "Uses successive approximation", "Uses a single ramp"],
+    "answer": 1
+  },
+  {
+    "question": "148. Cache hit ratio increases performance because average memory access time becomes?",
+    "options": ["Weighted by hits to be close to main memory time", "Weighted by hits to be close to cache time", "Independent of cache", "Equal to TLB time only"],
+    "answer": 1
+  },
+  {
+    "question": "149. The Overflow flag differs from Carry because Overflow is relevant to?",
+    "options": ["Unsigned arithmetic", "Signed arithmetic exceeding representable range", "I/O operations", "Memory paging"],
+    "answer": 1
+  },
+  {
+    "question": "150. A base-16 digit corresponds to how many binary bits?",
+    "options": ["2", "3", "4", "5"],
+    "answer": 2
+  }
+
+]

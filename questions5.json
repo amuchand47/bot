@@ -1,0 +1,505 @@
+[
+  {
+    "question": "1. When using Booth’s algorithm for multiplying two signed 8‑bit numbers in 2’s complement, how many partial products are generated in the worst case?",
+    "options": ["4", "8", "16", "256"],
+    "answer": 1
+  },
+  {
+    "question": "2. For a pipeline with n stages, each having delay τ and latch overhead δ, the ideal speedup compared with non‑pipelined execution is?",
+    "options": ["n", "nτ / (τ+δ)", "n(τ+δ)/τ", "1/n"],
+    "answer": 1
+  },
+  {
+    "question": "3. In a cache memory system, associativity 4 means?",
+    "options": ["4 caches per word", "A block can map to any of 4 lines in a set", "Each block stored four times", "4 levels of cache hierarchy"],
+    "answer": 1
+  },
+  {
+    "question": "4. Two’s complement representation has advantage over one’s complement because?",
+    "options": ["It has two zeros", "Addition and subtraction handled uniformly", "It uses more bits", "Easier decimal conversion"],
+    "answer": 1
+  },
+  {
+    "question": "5. A microinstruction control unit uses a 64×20 control store. How many bits are needed for microaddress field if each location is uniquely addressable?",
+    "options": ["6", "10", "20", "32"],
+    "answer": 0
+  },
+  {
+    "question": "6. The number of prime implicants for a Boolean function of four variables can be at most?",
+    "options": ["4", "8", "10", "16"],
+    "answer": 3
+  },
+  {
+    "question": "7. A JK flip‑flop operating at 20 MHz toggles on every clock when J=K=1. The frequency of Q output is?",
+    "options": ["10 MHz", "5 MHz", "2 MHz", "1 MHz"],
+    "answer": 0
+  },
+  {
+    "question": "8. In a 5‑stage instruction pipeline, structural hazard occurs when?",
+    "options": ["Two stages require the same resource simultaneously", "Branch is mispredicted", "Clock skew occurs", "Interrupt generated"],
+    "answer": 0
+  },
+  {
+    "question": "9. A disk has 10 surfaces, 200 cylinders and 20 sectors per track. Each sector stores 512 bytes. The total storage capacity of disk is?",
+    "options": ["19.53 MB", "20.48 MB", "25.6 MB", "32 MB"],
+    "answer": 1
+  },
+  {
+    "question": "10. In OS, if the average I/O time is Ti and average CPU burst is Tc, the CPU utilization under multiprogramming level n is approximately?",
+    "options": ["1 − (Ti / (Ti+Tc))^n", "Ti/(Ti+Tc)", "(Tc/Ti)^n", "1 − (Tc/(Ti+Tc))^n"],
+    "answer": 0
+  },
+  {
+    "question": "11. The Banker's algorithm defines a safe state as one in which?",
+    "options": ["No process is blocked", "There exists a safe sequence of all processes", "Deadlock already occurs", "All resources free"],
+    "answer": 1
+  },
+  {
+    "question": "12. A 32‑bit virtual address system with 4 KB pages and 4 bytes per page table entry will have maximum page‑table size?",
+    "options": ["4 MB", "8 MB", "16 MB", "32 MB"],
+    "answer": 0
+  },
+  {
+    "question": "13. A transaction T1 writes before T2 reads the same item; T2 commits before T1 commits. The schedule violates which property?",
+    "options": ["Conflict‑serializability", "Cascadelessness", "Recoverability", "None"],
+    "answer": 2
+  },
+  {
+    "question": "14. For BCNF, a relation R(X,Y,Z) with dependency X→Y and Y→X satisfies?",
+    "options": ["1NF only", "BCNF", "3NF not BCNF", "UNF"],
+    "answer": 1
+  },
+  {
+    "question": "15. In TCP, the congestion window is reduced to half when?",
+    "options": ["ACK received", "Timeout occurs", "Connection starts", "Window full"],
+    "answer": 1
+  },
+  {
+    "question": "16. The minimum number of states in DFA equivalent to an NFA with epsilon transitions is?",
+    "options": ["Equal", "Less", "Greater or equal", "Cannot be determined"],
+    "answer": 2
+  },
+  {
+    "question": "17. A language L is recursive iff?",
+    "options": ["Its complement is recursively enumerable", "Both L and complement are recursively enumerable", "It is accepted by DFA", "None"],
+    "answer": 1
+  },
+  {
+    "question": "18. The time complexity of building a heap for n elements is?",
+    "options": ["O(n log n)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": 1
+  },
+  {
+    "question": "19. The expected comparison count for Quick sort on random input of size n is?",
+    "options": ["O(n)", "≈ 2n ln n", "n²/2", "n log₂ n"],
+    "answer": 1
+  },
+  {
+    "question": "20. The Bellman‑Ford algorithm can handle?",
+    "options": ["Only positive weights", "Negative weights but no negative cycle", "Negative cycles easily", "Directed acyclic graphs only"],
+    "answer": 1
+  },
+  {
+    "question": "21. Floyd–Warshall algorithm requires order of operations?",
+    "options": ["O(n)", "O(n²)", "O(n³)", "O(n log n)"],
+    "answer": 2
+  },
+  {
+    "question": "22. In dynamic programming, overlapping subproblems occur when?",
+    "options": ["Each subproblem independent", "Computed subproblems reused", "Recursive tree non‑intersecting", "Linear chain recursion"],
+    "answer": 1
+  },
+  {
+    "question": "23. The time required to insert an element in a hash table with load factor 1 and chaining is?",
+    "options": ["O(1) average", "O(n)", "O(log n)", "O(n log n)"],
+    "answer": 0
+  },
+  {
+    "question": "24. In a Red‑Black tree of n nodes, height is bounded by?",
+    "options": ["2 log₂(n+1)", "log n", "√n", "n"],
+    "answer": 0
+  },
+  {
+    "question": "25. NP‑hard problems differ from NP‑complete because?",
+    "options": ["NP‑hard may not be in NP", "All NP‑hard are solvable", "NP‑hard subset of NP", "None"],
+    "answer": 0
+  },
+
+  {
+    "question": "26. A CPU executes 10⁸ instructions per second. If a program requires 10⁶ instructions, what is its CPU execution time ignoring I/O?",
+    "options": ["0.01 s", "0.1 s", "0.001 s", "1 s"],
+    "answer": 1
+  },
+  {
+    "question": "27. In a paging system with 4 KB page size, a process of 50 KB will require how many pages and how many bytes are wasted approximately?",
+    "options": ["12 pages, 0 bytes", "13 pages, 2 KB waste", "12 pages, 2 KB waste", "13 pages, 0 bytes"],
+    "answer": 1
+  },
+  {
+    "question": "28. Optimal Page Replacement algorithm requires knowledge of?",
+    "options": ["Past references", "Future references", "Average references", "Reference bits"],
+    "answer": 1
+  },
+  {
+    "question": "29. Dirty pages in demand paging are?",
+    "options": ["Pages not referenced", "Pages modified in memory", "Pages in cache", "Unreachable pages"],
+    "answer": 1
+  },
+  {
+    "question": "30. RAID‑5 provides fault tolerance through?",
+    "options": ["Mirroring", "Striping with parity", "Dedicated backup disk", "ECC memory"],
+    "answer": 1
+  },
+  {
+    "question": "31. Two‑phase commit protocol in DBMS ensures?",
+    "options": ["Concurrency control", "Atomicity in distributed transactions", "Durability only", "Cascading rollback"],
+    "answer": 1
+  },
+  {
+    "question": "32. Phantom phenomenon occurs under which SQL isolation level?",
+    "options": ["Read committed", "Repeatable read", "Serializable", "Read uncommitted"],
+    "answer": 1
+  },
+  {
+    "question": "33. The dependency preserving decomposition guarantees?",
+    "options": ["No loss of information", "Lossless join but not dependencies", "All functional dependencies preserved", "Transitive closure"],
+    "answer": 2
+  },
+  {
+    "question": "34. Minimum number of data bits required for 32 parity bits in single‑error‑correcting Hamming code is approximately?",
+    "options": ["2³²", "2³¹−32−1", "2³¹", "Impossible"],
+    "answer": 1
+  },
+  {
+    "question": "35. 8086 microprocessor has how many address lines for 1 MB memory addressing?",
+    "options": ["16", "18", "20", "24"],
+    "answer": 2
+  },
+  {
+    "question": "36. Instruction pipelining improves?",
+    "options": ["Instruction latency", "Instruction throughput", "Branch penalty", "Bus width"],
+    "answer": 1
+  },
+  {
+    "question": "37. Cache hit ratio is 0.9 and access times: cache = 10 ns, main = 100 ns. Average memory access time is?",
+    "options": ["19 ns", "20 ns", "25 ns", "90 ns"],
+    "answer": 1
+  },
+  {
+    "question": "38. In Flynn’s taxonomy, SIMD means?",
+    "options": ["Single Instruction Multiple Data", "Single Instruction Multi‑Device", "Simple Instruction Multiple Decode", "System Instruction Multi‑Data"],
+    "answer": 0
+  },
+  {
+    "question": "39. The vertical fragmentation of a relation divides?",
+    "options": ["Rows", "Columns", "Relations", "Attributes and tuples both"],
+    "answer": 1
+  },
+  {
+    "question": "40. Cost of shortest path in an unweighted graph using BFS is measured in terms of?",
+    "options": ["Edge count", "Path sum", "Node weight", "Degree sum"],
+    "answer": 0
+  },
+  {
+    "question": "41. The height of a red‑black tree storing n keys cannot exceed?",
+    "options": ["2 log₂ (n+1)", "log₂ n", "3 log₂ n", "√n"],
+    "answer": 0
+  },
+  {
+    "question": "42. Prim’s algorithm selects the next edge with?",
+    "options": ["Maximum weight", "Minimum weight connecting tree to new vertex", "Random vertex", "Lowest degree"],
+    "answer": 1
+  },
+  {
+    "question": "43. In 0/1 knapsack problem, the greedy algorithm fails because?",
+    "options": ["Items are divisible", "Value/weight ratio not preserved", "NP‑hard property", "Dynamic results conflict"],
+    "answer": 1
+  },
+  {
+    "question": "44. Complexity of matrix chain multiplication via DP is?",
+    "options": ["O(n³)", "O(n²)", "O(n)", "O(2ⁿ)"],
+    "answer": 0
+  },
+  {
+    "question": "45. In theory of computation, a PDA with two stacks is equivalent to?",
+    "options": ["DFA", "NFA", "Turing Machine", "Regular Grammar"],
+    "answer": 2
+  },
+  {
+    "question": "46. Regular expression (a|b)*abb describes?",
+    "options": ["Strings ending with abb", "Strings starting with abb", "All strings with abb substring", "Exactly abb"],
+    "answer": 0
+  },
+  {
+    "question": "47. Context‑Free Grammar G is ambiguous if?",
+    "options": ["Two equivalent grammars exist", "A string has more than one leftmost derivation", "No start symbol", "Null derivation possible"],
+    "answer": 1
+  },
+  {
+    "question": "48. The Halting problem is?",
+    "options": ["Decidable", "Undecidable", "Regular", "Tractable"],
+    "answer": 1
+  },
+  {
+    "question": "49. In TCP New‑Reno, Fast Recovery is triggered by?",
+    "options": ["Duplicate ACKs", "Timeout", "ACK of new data", "Window size"],
+    "answer": 0
+  },
+  {
+    "question": "50. RSA encryption uses modulus n = pq. If φ(n)=40, what could be p and q?",
+    "options": ["5 & 13", "3 & 17", "7 & 13", "9 & 11"],
+    "answer": 1
+  },
+
+  {
+    "question": "51. In 2’s‑complement arithmetic, overflow occurs when?",
+    "options": ["Both operands have different sign and result has sign of positive operand", "Both operands have same sign but result has opposite sign", "Carry generates from MSB", "Any bit set to 1"],
+    "answer": 1
+  },
+  {
+    "question": "52. Determine the number of minterms in Boolean function of n variables.",
+    "options": ["n", "2n", "n²", "2ⁿ"],
+    "answer": 3
+  },
+  {
+    "question": "53. The minimal SOP expression for (A+B)(A+C) is?",
+    "options": ["A+BC", "AB + AC", "A+B+C", "(A+B)C"],
+    "answer": 0
+  },
+  {
+    "question": "54. A 1024×4 memory requires how many 128×4 RAM chips?",
+    "options": ["2", "4", "8", "16"],
+    "answer": 2
+  },
+  {
+    "question": "55. A parity bit can detect how many errors?",
+    "options": ["Single‑bit", "Double‑bit", "Multiple", "All"],
+    "answer": 0
+  },
+  {
+    "question": "56. Hamming code with r parity bits can protect data bits up to?",
+    "options": ["2ʳ‑1‑r", "2ʳ‑r", "2ʳ", "r"],
+    "answer": 0
+  },
+  {
+    "question": "57. Approximate decimal value of binary 0.1011₂?",
+    "options": ["0.6875", "0.5625", "0.625", "0.5"],
+    "answer": 0
+  },
+  {
+    "question": "58. A 4‑bit ripple counter has propagation delay of 10 ns per flip‑flop. Maximum operating frequency is?",
+    "options": ["25 MHz", "50 MHz", "100 MHz", "10 MHz"],
+    "answer": 0
+  },
+  {
+    "question": "59. In a 6‑bit Johnson counter, the sequence length is?",
+    "options": ["6", "10", "12", "20"],
+    "answer": 2
+  },
+  {
+    "question": "60. PLA differs from ROM because?",
+    "options": ["ROM cannot be reconfigured; PLA can", "PLA stores fixed data", "ROM implements only OR plane", "PLA faster always"],
+    "answer": 0
+  },
+  {
+    "question": "61. A CPU with 20‑bit address bus can access directly how many bytes?",
+    "options": ["512 KB", "1 MB", "2 MB", "4 MB"],
+    "answer": 1
+  },
+  {
+    "question": "62. The instruction 'MOV AX,[BX+SI]' in 8086 uses which addressing mode?",
+    "options": ["Immediate", "Register indirect", "Indexed register indirect", "Base‑indexed"],
+    "answer": 3
+  },
+  {
+    "question": "63. CPI of 1.2 with 2 GHz clock implies average instruction time = ?",
+    "options": ["0.6 ns", "0.6 µs", "120 ps", "10 ns"],
+    "answer": 0
+  },
+  {
+    "question": "64. A branch penalty of 3 cycles and branch frequency 20 % reduces ideal 1 IPC pipeline throughput to?",
+    "options": ["0.4 IPC", "0.8 IPC", "0.94 IPC", "1 IPC"],
+    "answer": 2
+  },
+  {
+    "question": "65. If 4‑way set associative cache has 512 lines total, total number of sets is?",
+    "options": ["128", "64", "256", "512"],
+    "answer": 0
+  },
+  {
+    "question": "66. Banker's algorithm uses how many matrices?",
+    "options": ["2", "3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "question": "67. In copy‑on‑write mechanism, pages are marked as?",
+    "options": ["Read only until modified", "Write only", "Free", "Dirty"],
+    "answer": 0
+  },
+  {
+    "question": "68. Safe sequence of processes ensures?",
+    "options": ["No starvation", "Deadlock‑free execution order", "Pareto efficiency", "Synchronization"],
+    "answer": 1
+  },
+  {
+    "question": "69. Normalized floating‑point number means?",
+    "options": ["Mantissa has leading 0", "Exponent anything", "Most significant bit of mantissa is 1", "Always positive"],
+    "answer": 2
+  },
+  {
+    "question": "70. In SQL, SELECT DISTINCT eliminates?",
+    "options": ["NULLs", "Duplicate rows", "Columns", "Constraints"],
+    "answer": 1
+  },
+  {
+    "question": "71. The closure of attribute set X wrt FDs F is used to?",
+    "options": ["Compute keys", "Find candidate keys", "Determine normal form", "All of these"],
+    "answer": 3
+  },
+  {
+    "question": "72. A relation schema R(A,B,C,D) with FDs A→B, B→C ensures dependency chain implies?",
+    "options": ["A→C (Transitive)", "B→A", "C→B", "None"],
+    "answer": 0
+  },
+  {
+    "question": "73. Concurrency control by timestamp ordering ensures?",
+    "options": ["Conflicting operations execute in timestamp order", "Deadlock avoidance", "Both", "None"],
+    "answer": 2
+  },
+  {
+    "question": "74. Optical fiber communication offers?",
+    "options": ["High bandwidth & low noise", "Low bandwidth", "High attenuation", "No immunity"],
+    "answer": 0
+  },
+  {
+    "question": "75. IPv6 address size is?",
+    "options": ["32 bits", "64 bits", "128 bits", "256 bits"],
+    "answer": 2
+  },
+  
+  {
+    "question": "76. In TCP, the slow‑start threshold (ssthresh) is adjusted to?",
+    "options": ["Half of last congestion window on packet loss", "Double window size when idle", "Zero on timeout", "Fixed by user"],
+    "answer": 0
+  },
+  {
+    "question": "77. To avoid count‑to‑infinity problem, distance‑vector routing uses?",
+    "options": ["Hold‑down timers", "Split horizon and poison reverse", "Flooding updates", "Shortest path tree"],
+    "answer": 1
+  },
+  {
+    "question": "78. Shannon capacity C = B log₂(1+S/N) doubles when?",
+    "options": ["Bandwidth doubles with same S/N", "S/N doubles with same B", "Both double", "None"],
+    "answer": 0
+  },
+  {
+    "question": "79. CRC polynomial x⁵+x²+1 detects all burst errors up to length?",
+    "options": ["5", "6", "4", "7"],
+    "answer": 0
+  },
+  {
+    "question": "80. The propagation delay of 3000 km fiber link (speed ≈ 2×10⁸ m/s) is about?",
+    "options": ["5 µs", "15 µs", "15 ms", "0.5 s"],
+    "answer": 2
+  },
+  {
+    "question": "81. The Beer‑Lambert law relates in optical fiber between?",
+    "options": ["Attenuation and distance", "Power and noise", "Refraction and reflection", "Core and cladding"],
+    "answer": 0
+  },
+  {
+    "question": "82. RSA with primes p=11, q=13 and e=7 gives n and φ(n) as?",
+    "options": ["n=143, φ=120", "n=120, φ=132", "n=131, φ=110", "n=143, φ=132"],
+    "answer": 0
+  },
+  {
+    "question": "83. Substitution cipher replaces?",
+    "options": ["Plain character by cipher character", "Block by shift count", "Bits by inversion", "Bytes by XOR only"],
+    "answer": 0
+  },
+  {
+    "question": "84. Digital signature ensures?",
+    "options": ["Integrity and authentication", "Confidentiality only", "Speed", "Compression"],
+    "answer": 0
+  },
+  {
+    "question": "85. In AI, A* search’s evaluation function f(n)=?",
+    "options": ["g(n)+h(n)", "g(n)−h(n)", "h(n)−1", "max(g,h)"],
+    "answer": 0
+  },
+  {
+    "question": "86. Heuristic h(n) is admissible if?",
+    "options": ["Never overestimates actual cost", "Overestimates path length", "Always smaller than g(n)", "Depends on branching factor"],
+    "answer": 0
+  },
+  {
+    "question": "87. In minimax algorithm, alpha–beta pruning eliminates?",
+    "options": ["Subtrees that cannot affect final decision", "Duplicate nodes only", "Leaf nodes", "The entire tree"],
+    "answer": 0
+  },
+  {
+    "question": "88. Naïve Bayes classifier assumes?",
+    "options": ["Attributes independent given class", "Attributes highly correlated", "Linear separability", "Exponential likelihood"],
+    "answer": 0
+  },
+  {
+    "question": "89. Back‑propagation in neural networks adjusts weights proportional to?",
+    "options": ["Gradient of error function", "Learning rate only", "Output activation", "Random noise"],
+    "answer": 0
+  },
+  {
+    "question": "90. In reinforcement learning, Q‑learning updates follow?",
+    "options": ["Bellman optimality equation", "Markov decision prediction", "Random walk", "Monte‑Carlo integration only"],
+    "answer": 0
+  },
+  {
+    "question": "91. A star topology network uses?",
+    "options": ["Central hub/switch", "Ring connectors", "Bus backbone", "Mesh cabling only"],
+    "answer": 0
+  },
+  {
+    "question": "92. The channel utilization of Slotted ALOHA at maximum is?",
+    "options": ["0.18", "0.27", "0.37", "1.0"],
+    "answer": 2
+  },
+  {
+    "question": "93. For a relation R(A,B,C) with FDs A→B and B→C, minimal key is?",
+    "options": ["A", "B", "C", "A,B"],
+    "answer": 0
+  },
+  {
+    "question": "94. In 3NF every non‑prime attribute is?",
+    "options": ["Functionally dependent on superkey", "Partially dependent", "Transitively dependent", "Independent"],
+    "answer": 0
+  },
+  {
+    "question": "95. A distributed database with horizontal fragmentation stores?",
+    "options": ["Subsets of tuples of relation at different sites", "Subsets of attributes", "Indexes only", "Redundant copies"],
+    "answer": 0
+  },
+  {
+    "question": "96. PDA with one stack recognizes?",
+    "options": ["Regular languages", "Context‑free languages", "Recursive languages", "Context‑sensitive languages"],
+    "answer": 1
+  },
+  {
+    "question": "97. A Universal Turing Machine simulates?",
+    "options": ["Any specific Turing machine", "Only deterministic TM", "Finite Automata", "DFA and PDA"],
+    "answer": 0
+  },
+  {
+    "question": "98. Cook‑Levin theorem established?",
+    "options": ["SAT problem is NP‑complete", "P=NP", "Traveling salesman NP‑hard", "All regular languages deterministic"],
+    "answer": 0
+  },
+  {
+    "question": "99. Time complexity of matrix multiplication using Strassen algorithm is?",
+    "options": ["O(n³)", "O(n²)", "O(n^2.81)", "O(n log n)"],
+    "answer": 2
+  },
+  {
+    "question": "100. When problems solvable by deterministic polynomial‑time algorithm equal those solvable by nondeterministic polynomial‑time algorithm, then?",
+    "options": ["P = NP", "P ≠ NP", "P‑complete proven", "Undecidable"],
+    "answer": 0
+  }
+]

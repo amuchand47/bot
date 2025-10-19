@@ -1,0 +1,753 @@
+[
+  {
+    "question": "1. The base of binary number system is?",
+    "options": ["2", "8", "10", "16"],
+    "answer": 0
+  },
+  {
+    "question": "2. Binary 1110 equals to decimal?",
+    "options": ["15", "14", "13", "12"],
+    "answer": 1
+  },
+  {
+    "question": "3. Octal 17 equals to decimal?",
+    "options": ["15", "16", "14", "13"],
+    "answer": 1
+  },
+  {
+    "question": "4. Hexadecimal A equals decimal?",
+    "options": ["9", "10", "11", "12"],
+    "answer": 1
+  },
+  {
+    "question": "5. The complement of 1010 in one's complement form is?",
+    "options": ["0101", "1010", "1111", "0000"],
+    "answer": 0
+  },
+  {
+    "question": "6. The maximum value representable by 8 bits unsigned number is?",
+    "options": ["128", "255", "256", "511"],
+    "answer": 1
+  },
+  {
+    "question": "7. Gray code ensures that consecutive numbers differ by?",
+    "options": ["1 bit", "2 bits", "3 bits", "4 bits"],
+    "answer": 0
+  },
+  {
+    "question": "8. ASCII code is used to represent?",
+    "options": ["Images", "Characters", "Numbers only", "Signals"],
+    "answer": 1
+  },
+  {
+    "question": "9. EBCDIC stands for?",
+    "options": ["Extended Binary Coded Decimal Interchange Code", "Enhanced BCD Internal Code", "Encoded Binary Decimal Integrated Code", "Electronic Byte Code"],
+    "answer": 0
+  },
+  {
+    "question": "10. The base of hexadecimal number system is?",
+    "options": ["8", "10", "12", "16"],
+    "answer": 3
+  },
+  {
+    "question": "11. Boolean algebra was introduced by?",
+    "options": ["George Boole", "Claude Shannon", "Alan Turing", "Charles Babbage"],
+    "answer": 0
+  },
+  {
+    "question": "12. According to De Morgan's law, (AB)' = ?",
+    "options": ["A' + B'", "A'B'", "A + B", "A + B'"],
+    "answer": 0
+  },
+  {
+    "question": "13. The dual of the Boolean equation A + 0 = A is?",
+    "options": ["A·1 = A", "A·0 = A", "A + 1 = A", "A = A"],
+    "answer": 0
+  },
+  {
+    "question": "14. NAND and NOR gates are known as?",
+    "options": ["Universal gates", "Exclusive gates", "Basic gates", "Digital codes"],
+    "answer": 0
+  },
+  {
+    "question": "15. XOR gate output is true if?",
+    "options": ["Both inputs same", "Both inputs 1", "Inputs are different", "All inputs 0"],
+    "answer": 2
+  },
+  {
+    "question": "16. Number of cells in a 3-variable K-map is?",
+    "options": ["4", "6", "8", "16"],
+    "answer": 2
+  },
+  {
+    "question": "17. Which logic expression represents NAND gate?",
+    "options": ["(AB)'", "(A + B)'", "A' + B", "A'B'"],
+    "answer": 0
+  },
+  {
+    "question": "18. Simplify A + AB.",
+    "options": ["A", "B", "AB", "A + B"],
+    "answer": 0
+  },
+  {
+    "question": "19. Half adder performs?",
+    "options": ["Addition of two bits", "Addition of three bits", "Subtraction", "Comparison"],
+    "answer": 0
+  },
+  {
+    "question": "20. Full adder adds how many bits input?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 2
+  },
+  {
+    "question": "21. Encoder converts?",
+    "options": ["Binary to decimal", "Decimal to binary code", "Analog to digital", "Digital to analog"],
+    "answer": 1
+  },
+  {
+    "question": "22. Decoder converts?",
+    "options": ["Binary code to selected line", "Decimal to binary", "Binary to decimal", "Analog to digital"],
+    "answer": 0
+  },
+  {
+    "question": "23. Multiplexer selects?",
+    "options": ["Many outputs", "One input from many inputs", "Many inputs to many outputs", "None"],
+    "answer": 1
+  },
+  {
+    "question": "24. Comparator compares?",
+    "options": ["Two binary numbers", "Two decimal numbers", "Registers", "Memory contents"],
+    "answer": 0
+  },
+  {
+    "question": "25. Which logic family has highest speed?",
+    "options": ["TTL", "ECL", "MOS", "CMOS"],
+    "answer": 1
+  },
+  {
+    "question": "26. SRAM uses?",
+    "options": ["Flip-flops", "Capacitors", "EEPROM cells", "Disk blocks"],
+    "answer": 0
+  },
+  {
+    "question": "27. DRAM stores data as?",
+    "options": ["Voltage levels in flip-flops", "Charge on capacitors", "Binary on magnetic disk", "Register contents"],
+    "answer": 1
+  },
+  {
+    "question": "28. In sequential circuits, output depends on?",
+    "options": ["Current input only", "Past and current inputs", "Future inputs", "None"],
+    "answer": 1
+  },
+  {
+    "question": "29. JK flip-flop avoids?",
+    "options": ["Race around condition", "Metastability", "Propagation delay", "Setup violation"],
+    "answer": 0
+  },
+  {
+    "question": "30. A T flip-flop toggles when?",
+    "options": ["T=1", "T=0", "Triggered high", "Asynchronous input active"],
+    "answer": 0
+  },
+  {
+    "question": "31. A register stores?",
+    "options": ["A single bit", "Group of bits", "Character string", "Decimal numbers only"],
+    "answer": 1
+  },
+  {
+    "question": "32. A MOD-10 counter counts from?",
+    "options": ["0–9", "1–10", "0–8", "0–15"],
+    "answer": 0
+  },
+  {
+    "question": "33. ADC converts?",
+    "options": ["Analog to Digital", "Digital to Analog", "Binary to Decimal", "Decimal to Binary"],
+    "answer": 0
+  },
+  {
+    "question": "34. DAC converts?",
+    "options": ["Digital to Analog", "Analog to Digital", "Binary to Octal", "Decimal to Binary"],
+    "answer": 0
+  },
+  {
+    "question": "35. Address lines in a 4K memory chip are?",
+    "options": ["8", "10", "12", "16"],
+    "answer": 2
+  },
+  {
+    "question": "36. Checksum is used for?",
+    "options": ["Error detection", "Address translation", "Encryption", "Stack operation"],
+    "answer": 0
+  },
+  {
+    "question": "37. Cache improves?",
+    "options": ["Throughput", "Memory speed", "Cost", "Power usage"],
+    "answer": 1
+  },
+  {
+    "question": "38. Microcontroller differs from microprocessor because?",
+    "options": ["Microcontroller has built-in RAM/ROM and I/O", "Requires external memory", "Faster clock", "More registers"],
+    "answer": 0
+  },
+  {
+    "question": "39. Addressing mode where operand is part of the instruction is?",
+    "options": ["Immediate", "Direct", "Indirect", "Indexed"],
+    "answer": 0
+  },
+  {
+    "question": "40. ALU stands for?",
+    "options": ["Arithmetic Logic Unit", "Array Logic Unit", "Algorithm Logic Unit", "Address Lookup Unit"],
+    "answer": 0
+  },
+  {
+    "question": "41. The stack follows?",
+    "options": ["LIFO", "FIFO", "Priority", "Circular"],
+    "answer": 0
+  },
+  {
+    "question": "42. Queue follows?",
+    "options": ["LIFO", "FIFO", "Random", "Circular only"],
+    "answer": 1
+  },
+  {
+    "question": "43. Recursion internally uses?",
+    "options": ["Heap", "Stack", "Queue", "Array"],
+    "answer": 1
+  },
+  {
+    "question": "44. Linked list nodes contain?",
+    "options": ["Only data", "Data and pointer", "Pointer only", "Index value"],
+    "answer": 1
+  },
+  {
+    "question": "45. Which traversal of a BST gives sorted order?",
+    "options": ["Preorder", "Inorder", "Postorder", "Level order"],
+    "answer": 1
+  },
+  {
+    "question": "46. Bubble sort complexity in worst case is?",
+    "options": ["O(n)", "O(n²)", "O(n log n)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "47. Merge sort uses?",
+    "options": ["Divide and Conquer", "Dynamic programming", "Backtracking", "Greedy method"],
+    "answer": 0
+  },
+  {
+    "question": "48. Quick sort is worst when?",
+    "options": ["Pivot smallest or largest", "Pivot middle", "Random pivot", "Sorted input"],
+    "answer": 0
+  },
+  {
+    "question": "49. Binary search requires the array to be?",
+    "options": ["Sorted", "Unsorted", "Dynamic", "Random"],
+    "answer": 0
+  },
+  {
+    "question": "50. Time complexity of binary search is?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "51. The worst-case time complexity of linear search is?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": 1
+  },
+  {
+    "question": "52. Stack underflow happens when?",
+    "options": ["Stack empty and pop operation performed", "Stack full and push done", "Queue full", "Queue empty"],
+    "answer": 0
+  },
+  {
+    "question": "53. Queue overflow happens when?",
+    "options": ["Queue full and enqueue performed", "Queue empty", "Dequeue performed", "Stack overflow"],
+    "answer": 0
+  },
+  {
+    "question": "54. Binary tree with ‘n’ nodes has how many edges?",
+    "options": ["n", "n-1", "n+1", "2n"],
+    "answer": 1
+  },
+  {
+    "question": "55. Height of a balanced binary tree in terms of n nodes is?",
+    "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "56. In linked list, which traversal is not possible?",
+    "options": ["Forward in single list", "Backward in single list", "Random access", "None"],
+    "answer": 2
+  },
+  {
+    "question": "57. Minimum number of nodes in AVL tree of height h?",
+    "options": ["2^h", "h+1", "F(h+2)-1", "h*2"],
+    "answer": 2
+  },
+  {
+    "question": "58. Graph traversal using queue is?",
+    "options": ["DFS", "BFS", "Topological sort", "Dijkstra"],
+    "answer": 1
+  },
+  {
+    "question": "59. Stack is used for?",
+    "options": ["Function call control", "BFS", "Sorting networks", "Priority queue"],
+    "answer": 0
+  },
+  {
+    "question": "60. Which data structure used in priority scheduling?",
+    "options": ["Queue", "Stack", "Heap", "Array"],
+    "answer": 2
+  },
+  {
+    "question": "61. Hash collision can be resolved using?",
+    "options": ["Indexing", "Chaining", "Merging", "Sorting"],
+    "answer": 1
+  },
+  {
+    "question": "62. B-tree is used in?",
+    "options": ["File systems and databases", "CPU scheduling", "OS paging", "Assembly code"],
+    "answer": 0
+  },
+  {
+    "question": "63. Huffman coding is a method of?",
+    "options": ["Encryption", "Compression", "Sorting", "Searching"],
+    "answer": 1
+  },
+  {
+    "question": "64. Dynamic programming works by?",
+    "options": ["Overlapping subproblems", "Independent subproblems", "Recursion tree", "Random trials"],
+    "answer": 0
+  },
+  {
+    "question": "65. Kruskal’s algorithm is used for?",
+    "options": ["Shortest path", "Minimum spanning tree", "Maximum flow", "Cycle detection"],
+    "answer": 1
+  },
+  {
+    "question": "66. Dijkstra’s algorithm solves?",
+    "options": ["Single-source shortest path", "Minimum spanning tree", "Sorting", "NP-hard problem"],
+    "answer": 0
+  },
+  {
+    "question": "67. Merge sort’s time complexity is?",
+    "options": ["O(n)", "O(n log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "68. A greedy algorithm always?",
+    "options": ["Finds global optimum", "Finds local optimum", "Backtracks", "Uses dynamic tables"],
+    "answer": 1
+  },
+  {
+    "question": "69. Binary search requires?",
+    "options": ["Sorted input", "Unsorted input", "Stack", "Heap"],
+    "answer": 0
+  },
+  {
+    "question": "70. The efficiency of algorithm is measured by?",
+    "options": ["Lines of code", "Time & space complexity", "Language", "Compiler"],
+    "answer": 1
+  },
+  {
+    "question": "71. CPU scheduling aims to?",
+    "options": ["Increase CPU utilization and throughput", "Reduce throughput", "Slow processing", "Increase I/O time"],
+    "answer": 0
+  },
+  {
+    "question": "72. Round robin scheduling uses?",
+    "options": ["Priority", "Quantum time slice", "Queue size", "No sharing"],
+    "answer": 1
+  },
+  {
+    "question": "73. Deadlock occurs when?",
+    "options": ["Two processes waiting for each other", "One process only", "CPU overload", "Disk full"],
+    "answer": 0
+  },
+  {
+    "question": "74. Semaphores are used for?",
+    "options": ["Synchronization", "Paging", "Scheduling", "Caching"],
+    "answer": 0
+  },
+  {
+    "question": "75. Virtual memory allows?",
+    "options": ["Execution of larger programs", "Faster CPU speed", "Permanent storage", "Cache replacement"],
+    "answer": 0
+  },
+  {
+    "question": "76. Context switch saves?",
+    "options": ["Only registers", "Process state information", "Disk data", "Main memory"],
+    "answer": 1
+  },
+  {
+    "question": "77. Page replacement algorithm with least recently used page is?",
+    "options": ["FIFO", "LRU", "Optimal", "Clock"],
+    "answer": 1
+  },
+  {
+    "question": "78. File allocation methods include?",
+    "options": ["Contiguous, linked, indexed", "Random, fixed, variable", "Hash, tree, binary", "Static, dynamic"],
+    "answer": 0
+  },
+  {
+    "question": "79. SQL stands for?",
+    "options": ["Structured Query Language", "Sequential Query Link", "Standard Quick Language", "Sequential Queue Logic"],
+    "answer": 0
+  },
+  {
+    "question": "80. DBMS ensures data?",
+    "options": ["Redundancy increase", "Independence and integrity", "Inefficiency", "Loss"],
+    "answer": 1
+  },
+  {
+    "question": "81. Primary key must be?",
+    "options": ["Unique and not null", "Duplicate", "Null allowed", "Optional"],
+    "answer": 0
+  },
+  {
+    "question": "82. 3-level architecture of DBMS includes?",
+    "options": ["External, Conceptual, Internal", "Physical, Logical, Virtual", "User, Kernel, Device", "Primary, Secondary, Cache"],
+    "answer": 0
+  },
+  {
+    "question": "83. Normalization reduces?",
+    "options": ["Redundancy", "Performance", "Integrity", "Speed"],
+    "answer": 0
+  },
+  {
+    "question": "84. Transaction failure recovers using?",
+    "options": ["Rollback", "Cache clear", "Page swap", "Reset"],
+    "answer": 0
+  },
+  {
+    "question": "85. Two-phase locking ensures?",
+    "options": ["Serializability", "Deadlock prevention", "Parallelism", "Redundancy"],
+    "answer": 0
+  },
+  {
+    "question": "86. HTTP operates on which port by default?",
+    "options": ["20", "21", "80", "443"],
+    "answer": 2
+  },
+  {
+    "question": "87. TCP is?",
+    "options": ["Connection-oriented reliable protocol", "Connectionless unreliable protocol", "Datagram service", "Transport of files"],
+    "answer": 0
+  },
+  {
+    "question": "88. IP address version 4 has?",
+    "options": ["8 bits", "16 bits", "32 bits", "64 bits"],
+    "answer": 2
+  },
+  {
+    "question": "89. OSI model has how many layers?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "question": "90. Data link layer provides?",
+    "options": ["Framing and error control", "Routing", "Encryption", "Session management"],
+    "answer": 0
+  },
+  {
+    "question": "91. SMTP is used for?",
+    "options": ["Sending emails", "Receiving emails", "Web access", "File transfer"],
+    "answer": 0
+  },
+  {
+    "question": "92. DNS maps?",
+    "options": ["Domain names to IP addresses", "MAC to IP", "Sockets", "Routers to hubs"],
+    "answer": 0
+  },
+  {
+    "question": "93. UDP is a?",
+    "options": ["Reliable connection", "Unreliable connectionless protocol", "Virtual circuit", "File sharing protocol"],
+    "answer": 1
+  },
+  {
+    "question": "94. OSI physical layer deals with?",
+    "options": ["Bits and transmission media", "Frames", "Packets", "Sessions"],
+    "answer": 0
+  },
+  {
+    "question": "95. IoT stands for?",
+    "options": ["Internet of Things", "Interconnection of Tools", "Internal Online Transport", "Integrated Object Technology"],
+    "answer": 0
+  },
+  {
+    "question": "96. MQTT protocol is designed for?",
+    "options": ["Message Queue Telemetry Transport", "Memory Queue Transfer Table", "Machine Query Transfer Type", "Metadata Query Transport"],
+    "answer": 0
+  },
+  {
+    "question": "97. Zigbee is used in IoT for?",
+    "options": ["Long-range communication", "Short range, low-power wireless communication", "File transfer", "Video streaming"],
+    "answer": 1
+  },
+  {
+    "question": "98. RFID uses?",
+    "options": ["Radio waves for identification", "Infrared", "Ultrasound", "Wired link"],
+    "answer": 0
+  },
+  {
+    "question": "99. Cloud computing provides IoT devices with?",
+    "options": ["Storage & scalability on demand", "Local-only processing", "Manual reset", "Static configuration"],
+    "answer": 0
+  },
+  {
+    "question": "100. Bayesian network in AI is used for?",
+    "options": ["Probabilistic reasoning", "Deterministic search", "Frame design", "Code compilation"],
+    "answer": 0
+  }
+  ,
+   {
+    "question": "101. The decimal value of binary 110101₂ is?",
+    "options": ["53", "54", "55", "52"],
+    "answer": 0
+  },
+  {
+    "question": "102. Octal 77 equals binary?",
+    "options": ["111111", "101010", "110110", "111001"],
+    "answer": 0
+  },
+  {
+    "question": "103. Hexadecimal A5 equals decimal?",
+    "options": ["161", "165", "150", "175"],
+    "answer": 1
+  },
+  {
+    "question": "104. In BCD, each decimal digit is represented by?",
+    "options": ["3 bits", "4 bits", "5 bits", "6 bits"],
+    "answer": 1
+  },
+  {
+    "question": "105. Even parity means total number of 1s is?",
+    "options": ["Odd", "Even", "Zero", "One"],
+    "answer": 1
+  },
+  {
+    "question": "106. Gray code for decimal 7 is?",
+    "options": ["0110", "0101", "0100", "0111"],
+    "answer": 0
+  },
+  {
+    "question": "107. Boolean expression (A + B)(A + C) simplifies to?",
+    "options": ["A + BC", "AB + AC", "A + B + C", "None"],
+    "answer": 0
+  },
+  {
+    "question": "108. A NAND gate is equivalent to?",
+    "options": ["(AB)'", "(A + B)'", "A'B", "A + B'"],
+    "answer": 0
+  },
+  {
+    "question": "109. The complement of A + BC is?",
+    "options": ["A' + B'C'", "A'B'C'", "A'B'C", "A'B'C'"],
+    "answer": 3
+  },
+  {
+    "question": "110. A full subtractor has how many inputs and outputs?",
+    "options": ["3 inputs, 2 outputs", "2 inputs, 1 output", "3 inputs, 1 output", "2 inputs, 2 outputs"],
+    "answer": 0
+  },
+  {
+    "question": "111. Decoder performs?",
+    "options": ["1-to-n conversion", "n-to-1 conversion", "Arithmetic", "Parity check"],
+    "answer": 0
+  },
+  {
+    "question": "112. A 4×1 multiplexer has how many select lines?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "question": "113. A 4-bit synchronous counter counts?",
+    "options": ["0–15", "1–10", "0–7", "0–8"],
+    "answer": 0
+  },
+  {
+    "question": "114. SR flip‑flop output is undefined when?",
+    "options": ["S=0, R=1", "S=1, R=0", "S=R=1", "S=R=0"],
+    "answer": 2
+  },
+  {
+    "question": "115. The clock pulse in sequential circuits is used to?",
+    "options": ["Synchronize state changes", "Increase speed", "Generate delay", "Reset counter"],
+    "answer": 0
+  },
+  {
+    "question": "116. ROM is classified as?",
+    "options": ["Sequential", "Combinational", "Volatile memory", "Permanent memory"],
+    "answer": 3
+  },
+  {
+    "question": "117. EEPROM differs from EPROM because it can be?",
+    "options": ["Electrically erased and programmed", "Only once programmed", "Erased by UV light", "Magnetically erased"],
+    "answer": 0
+  },
+  {
+    "question": "118. PLA stands for?",
+    "options": ["Programmable Logic Array", "Primary Logic Adapter", "Program Logic Access", "Physical Logic Arrangement"],
+    "answer": 0
+  },
+  {
+    "question": "119. A ring counter is a type of?",
+    "options": ["Shift register", "Decoder", "Multiplexer", "Latch"],
+    "answer": 0
+  },
+  {
+    "question": "120. The purpose of refresh in DRAM is to?",
+    "options": ["Reduce power", "Retain stored charge", "Change voltage", "Erase data"],
+    "answer": 1
+  },
+  {
+    "question": "121. Address bus of 20 bits can address how many locations?",
+    "options": ["1M", "512K", "2M", "64K"],
+    "answer": 0
+  },
+  {
+    "question": "122. The ISA of a processor specifies?",
+    "options": ["Instruction set and registers", "Cache hierarchy", "Bus width", "ALU design only"],
+    "answer": 0
+  },
+  {
+    "question": "123. In microprocessor, the instruction that copies content of accumulator to register B is?",
+    "options": ["MOV B,A", "MOV A,B", "ADD B", "INR B"],
+    "answer": 0
+  },
+  {
+    "question": "124. Machine cycles consist of?",
+    "options": ["Fetch, decode, execute", "Load and store", "I/O and DMA", "Only execute"],
+    "answer": 0
+  },
+  {
+    "question": "125. In algorithms, recurrence T(n)=2T(n/2)+n implies?",
+    "options": ["O(n)", "O(n log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "126. The best case time of Quick sort is?",
+    "options": ["O(n²)", "O(n)", "O(n log n)", "O(log n)"],
+    "answer": 2
+  },
+  {
+    "question": "127. Heap sort repeatedly removes?",
+    "options": ["Maximum element from heap", "Minimum index", "Random node", "Root of tree only once"],
+    "answer": 0
+  },
+  {
+    "question": "128. Counting sort assumes?",
+    "options": ["Known small range of keys", "Sorted input", "Linked list input", "No integers"],
+    "answer": 0
+  },
+  {
+    "question": "129. DFS traversal of graph can be implemented using?",
+    "options": ["Queue", "Stack", "Heap", "Array"],
+    "answer": 1
+  },
+  {
+    "question": "130. BFS traversal ensures?",
+    "options": ["Random order", "Level wise visiting of vertices", "Depth wise", "Priority by weight"],
+    "answer": 1
+  },
+  {
+    "question": "131. In binary tree, level order traversal can be achieved using?",
+    "options": ["Stack", "Queue", "Recursion", "Sorting"],
+    "answer": 1
+  },
+  {
+    "question": "132. Minimum spanning tree problem is solved by?",
+    "options": ["Prims or Kruskal algorithm", "Dijkstra algorithm", "A* algorithm", "Bellman-Ford"],
+    "answer": 0
+  },
+  {
+    "question": "133. Greedy method constructs solution by?",
+    "options": ["Considering local optimal choice", "Trying all possibilities", "Backtracking", "Dynamic steps"],
+    "answer": 0
+  },
+  {
+    "question": "134. Dynamic programming stores?",
+    "options": ["Solutions of subproblems", "All inputs", "Code segments", "Recursion stack"],
+    "answer": 0
+  },
+  {
+    "question": "135. Binary search tree average search complexity?",
+    "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"],
+    "answer": 1
+  },
+  {
+    "question": "136. Height of complete binary tree with n nodes is?",
+    "options": ["log₂(n+1)", "n", "n/2", "√n"],
+    "answer": 0
+  },
+  {
+    "question": "137. Circular linked list is useful in?",
+    "options": ["Stacks", "Round robin scheduling", "Trees", "Queues only"],
+    "answer": 1
+  },
+  {
+    "question": "138. Polynomial addition using linked list requires?",
+    "options": ["Traversing both lists", "Hashing", "Queues", "Arrays only"],
+    "answer": 0
+  },
+  {
+    "question": "139. The postfix form of (A+B)*C is?",
+    "options": ["AB+C*", "A+B*C", "A*B+C", "A+B*C*"],
+    "answer": 0
+  },
+  {
+    "question": "140. Priority queue can be built using which tree?",
+    "options": ["AVL tree", "Binary heap", "B-Tree", "Trie"],
+    "answer": 1
+  },
+  {
+    "question": "141. The Big‑Theta notation gives?",
+    "options": ["Exact average", "Tight bound on growth", "Upper bound", "Lower bound only"],
+    "answer": 1
+  },
+  {
+    "question": "142. A stable sort maintains?",
+    "options": ["Relative order of equal keys", "Strict numerical order", "Heap property", "Randomness"],
+    "answer": 0
+  },
+  {
+    "question": "143. Memory hierarchy from fastest to slowest is?",
+    "options": ["Register → Cache → RAM → Disk", "Cache → Register → RAM → Disk", "RAM → Cache → Register → Disk", "Disk → RAM → Cache → Register"],
+    "answer": 0
+  },
+  {
+    "question": "144. Von Neumann bottleneck refers to?",
+    "options": ["Speed mismatch between memory and CPU", "Low ALU performance", "Network delay", "I/O fault"],
+    "answer": 0
+  },
+  {
+    "question": "145. The fetch‑decode‑execute cycle is part of?",
+    "options": ["Instruction execution process", "Memory management", "Interrupt handling", "DMA transfer"],
+    "answer": 0
+  },
+  {
+    "question": "146. Interrupt vector table stores?",
+    "options": ["Addresses of interrupt service routines", "Register contents", "Stack frames", "Cache lines"],
+    "answer": 0
+  },
+  {
+    "question": "147. Program counter holds?",
+    "options": ["Opcode", "Address of next instruction", "Operand", "Stack top"],
+    "answer": 1
+  },
+  {
+    "question": "148. Microcontroller typically includes?",
+    "options": ["CPU, memory, and I/O ports on single chip", "Only CPU", "Only memory", "External bus only"],
+    "answer": 0
+  },
+  {
+    "question": "149. The function of ALU in processor is?",
+    "options": ["Arithmetic and logic operation execution", "Address mapping", "Peripheral control", "Interrupt routing"],
+    "answer": 0
+  },
+  {
+    "question": "150. NP‑hard problems are?",
+    "options": ["At least as hard as NP‑complete", "Easier than NP", "Polynomial", "Linear"],
+    "answer": 0
+  }
+]

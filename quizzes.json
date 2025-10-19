@@ -1,0 +1,1737 @@
+{
+  "quizzes": [
+    {
+      "id": "dsa_basics",
+      "title": "DSA Basics",
+      "description": "A short quiz about DSA fundamentals.",
+      "questions": [
+        {
+          "question": "1. Which of the following data structures uses LIFO order?",
+          "options": ["Queue", "Stack", "Array", "Tree"],
+          "correct_option_id": 1,
+          "explanation": "Stack uses Last-In-First-Out (LIFO) order."
+        },
+        {
+          "question": "2. What is the time complexity to search an element in a binary search tree (average case)?",
+          "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+          "correct_option_id": 1,
+          "explanation": "Average case search time for BST is O(log n)."
+        },
+        {
+          "question": "3. Which of the following is a linear data structure?",
+          "options": ["Graph", "Tree", "Array", "Hash Table"],
+          "correct_option_id": 2,
+          "explanation": "Arrays are linear data structures."
+        },
+        {
+          "question": "4. Which operation is performed in O(1) time in a stack?",
+          "options": ["Search", "Delete", "Push", "Traverse"],
+          "correct_option_id": 2,
+          "explanation": "Push in a stack is constant time O(1)."
+        },
+        {
+          "question": "5. Which of these is not a stable sorting algorithm?",
+          "options": [
+            "Merge Sort",
+            "Bubble Sort",
+            "Insertion Sort",
+            "Selection Sort"
+          ],
+          "correct_option_id": 3,
+          "explanation": "Selection sort is not stable."
+        },
+        {
+          "question": "6. What is the best case time complexity of Bubble Sort?",
+          "options": ["O(n²)", "O(n)", "O(n log n)", "O(1)"],
+          "correct_option_id": 1,
+          "explanation": "Best case when already sorted is O(n)."
+        },
+        {
+          "question": "7. Which data structure is used to implement recursion?",
+          "options": ["Queue", "Tree", "Stack", "Set"],
+          "correct_option_id": 2,
+          "explanation": "Recursion uses the call stack internally."
+        },
+        {
+          "question": "8. In a queue, elements are inserted at the ___ and removed from the ___.",
+          "options": [
+            "Front, Back",
+            "Back, Front",
+            "Middle, End",
+            "Front, Front"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Queue uses First-In, First-Out approach."
+        },
+        {
+          "question": "9. Which tree is used in binary heaps?",
+          "options": [
+            "Binary Search Tree",
+            "Complete Binary Tree",
+            "AVL Tree",
+            "Red-Black Tree"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Binary heaps are implemented using a complete binary tree."
+        },
+        {
+          "question": "10. What is the maximum number of children in a binary tree node?",
+          "options": ["2", "3", "1", "Unlimited"],
+          "correct_option_id": 0,
+          "explanation": "Binary tree nodes have at most 2 children."
+        },
+        {
+          "question": "11. What is the height of a complete binary tree with `n` nodes?",
+          "options": ["log₂n", "n", "n log n", "√n"],
+          "correct_option_id": 0,
+          "explanation": "Height of a complete binary tree is log₂(n)."
+        },
+        {
+          "question": "12. Which algorithm is used for finding shortest path in a graph?",
+          "options": ["BFS", "DFS", "Dijkstra's Algorithm", "Prim's Algorithm"],
+          "correct_option_id": 2,
+          "explanation": "Dijkstra’s algorithm finds the shortest path from a source."
+        },
+        {
+          "question": "13. Which data structure allows insertion and deletion from both ends?",
+          "options": ["Queue", "Stack", "Deque", "Tree"],
+          "correct_option_id": 2,
+          "explanation": "Deque stands for Double-Ended Queue."
+        },
+        {
+          "question": "14. What is the worst-case time complexity of Quick Sort?",
+          "options": ["O(n log n)", "O(n²)", "O(log n)", "O(n)"],
+          "correct_option_id": 1,
+          "explanation": "Worst case occurs when pivot creates unbalanced partitions."
+        },
+        {
+          "question": "15. Which one is not a characteristic of arrays?",
+          "options": [
+            "Fixed Size",
+            "Random Access",
+            "Dynamic Memory",
+            "Contiguous Memory"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Arrays have a fixed size and static memory allocation."
+        },
+        {
+          "question": "16. Hashing is used to implement which data structure efficiently?",
+          "options": ["Stack", "Queue", "Hash Table", "Tree"],
+          "correct_option_id": 2,
+          "explanation": "Hash tables rely on hashing for quick lookups."
+        },
+        {
+          "question": "17. Which of the following uses FIFO order?",
+          "options": ["Stack", "Array", "Queue", "Tree"],
+          "correct_option_id": 2,
+          "explanation": "Queue follows First-In-First-Out order."
+        },
+        {
+          "question": "18. Which traversal gives nodes in sorted order in a BST?",
+          "options": ["Preorder", "Postorder", "Inorder", "Level Order"],
+          "correct_option_id": 2,
+          "explanation": "Inorder traversal of a BST gives sorted order."
+        },
+        {
+          "question": "19. Which data structure is best for implementing priority queues?",
+          "options": ["Stack", "Linked List", "Heap", "Queue"],
+          "correct_option_id": 2,
+          "explanation": "Heaps support efficient priority queue operations."
+        },
+        {
+          "question": "20. What is the purpose of a sentinel in a linked list?",
+          "options": [
+            "To mark the end",
+            "To reverse the list",
+            "To accelerate traversal",
+            "To convert to a stack"
+          ],
+          "correct_option_id": 0,
+          "explanation": "The sentinel node simplifies boundary conditions."
+        },
+        {
+          "question": "21. Which algorithm uses divide and conquer strategy?",
+          "options": [
+            "Bubble Sort",
+            "Merge Sort",
+            "Linear Search",
+            "Insertion Sort"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Merge Sort divides and conquers by recursively splitting the array."
+        },
+        {
+          "question": "22. Which of the following has the fastest average case for searching?",
+          "options": ["Array", "Linked List", "Hash Table", "Binary Tree"],
+          "correct_option_id": 2,
+          "explanation": "Hash Tables provide O(1) average time complexity."
+        },
+        {
+          "question": "23. What is the height of a single-node tree?",
+          "options": ["0", "1", "-1", "Depends on implementation"],
+          "correct_option_id": 0,
+          "explanation": "A tree with one node has a height of 0."
+        },
+        {
+          "question": "24. Which data structure is used in BFS?",
+          "options": ["Stack", "Queue", "Array", "Hash Table"],
+          "correct_option_id": 1,
+          "explanation": "Breadth First Search uses a queue."
+        },
+        {
+          "question": "25. In DFS, which data structure is used?",
+          "options": ["Queue", "Stack", "Linked List", "Array"],
+          "correct_option_id": 1,
+          "explanation": "Depth First Search uses a stack."
+        },
+        {
+          "question": "26. The number of edges in a complete graph with `n` vertices is:",
+          "options": ["n", "n - 1", "n(n - 1)", "n(n - 1)/2"],
+          "correct_option_id": 3,
+          "explanation": "A complete undirected graph has n(n-1)/2 edges."
+        },
+        {
+          "question": "27. Which of the following operations is not allowed in a stack?",
+          "options": ["Push", "Pop", "Top", "Insert at Bottom"],
+          "correct_option_id": 3,
+          "explanation": "Stacks allow only one end operations."
+        },
+        {
+          "question": "28. Which notation represents the worst-case time complexity?",
+          "options": ["Big-O", "Big-Ω", "Big-θ", "Small-o"],
+          "correct_option_id": 0,
+          "explanation": "Big-O represents the upper bound (worst case)."
+        },
+        {
+          "question": "29. How many pointers are needed in a doubly linked list per node?",
+          "options": ["1", "2", "3", "None"],
+          "correct_option_id": 1,
+          "explanation": "Doubly linked list has two pointers: next & prev."
+        },
+        {
+          "question": "30. Which structure is most suitable for undo operation?",
+          "options": ["Queue", "Stack", "Array", "List"],
+          "correct_option_id": 1,
+          "explanation": "A stack is ideal for undo due to LIFO behavior."
+        },
+        {
+          "question": "31. What is the auxiliary space complexity of Merge Sort?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+          "correct_option_id": 2,
+          "explanation": "Merge Sort requires O(n) extra space during merging."
+        },
+        {
+          "question": "32. Which traversal visits root before its subtrees?",
+          "options": ["Inorder", "Preorder", "Postorder", "Level Order"],
+          "correct_option_id": 1,
+          "explanation": "Preorder visits: root → left → right."
+        },
+        {
+          "question": "33. Sentinel search is related to:",
+          "options": ["Linked List", "Array", "Tree", "Heap"],
+          "correct_option_id": 1,
+          "explanation": "Sentinel search optimizes search in arrays by adding a guard value."
+        },
+        {
+          "question": "34. Which statement is true about linked lists?",
+          "options": [
+            "Random access is possible",
+            "Insertion is O(n)",
+            "Memory is fixed",
+            "Insertion is O(1) at head"
+          ],
+          "correct_option_id": 3,
+          "explanation": "Insertion at the head of a linked list is O(1)."
+        },
+        {
+          "question": "35. AVL tree is a type of:",
+          "options": ["Heap", "Self-balancing BST", "Linked List", "Graph"],
+          "correct_option_id": 1,
+          "explanation": "AVL is a self-balancing Binary Search Tree."
+        },
+        {
+          "question": "36. Which of these sorting algorithms is in-place?",
+          "options": ["Merge Sort", "Heap Sort", "Counting Sort", "Radix Sort"],
+          "correct_option_id": 1,
+          "explanation": "Heap Sort is an in-place sorting algorithm."
+        },
+        {
+          "question": "37. Which algorithm is used for cycle detection in graphs?",
+          "options": ["DFS", "BFS", "Dijkstra", "Kruskal"],
+          "correct_option_id": 0,
+          "explanation": "DFS can detect cycles in both directed and undirected graphs."
+        },
+        {
+          "question": "38. The best case of linear search is:",
+          "options": ["O(n)", "O(log n)", "O(1)", "O(n²)"],
+          "correct_option_id": 2,
+          "explanation": "Best case is when the target is at the first position."
+        },
+        {
+          "question": "39. Which is not a type of linked list?",
+          "options": ["Single", "Multiple", "Double", "Circular"],
+          "correct_option_id": 1,
+          "explanation": "Multiple is not a valid type of linked list."
+        },
+        {
+          "question": "40. Which sorting algorithm is best for nearly sorted data?",
+          "options": [
+            "Selection Sort",
+            "Insertion Sort",
+            "Merge Sort",
+            "Heap Sort"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Insertion sort performs well on nearly sorted data."
+        },
+        {
+          "question": "41. What does BFS stand for?",
+          "options": [
+            "Bread First Search",
+            "Binary First Search",
+            "Breadth First Search",
+            "Backward First Search"
+          ],
+          "correct_option_id": 2,
+          "explanation": "BFS refers to Breadth First Search."
+        },
+        {
+          "question": "42. Which data structure is used to implement a graph?",
+          "options": ["Array", "Linked List", "Adjacency Matrix", "Stack"],
+          "correct_option_id": 2,
+          "explanation": "Adjacency Matrix or List can be used to implement graphs."
+        },
+        {
+          "question": "43. A binary tree with `n` nodes has how many edges?",
+          "options": ["n", "n+1", "n-1", "2n"],
+          "correct_option_id": 2,
+          "explanation": "A tree with n nodes has n-1 edges."
+        },
+        {
+          "question": "44. Which of these has logarithmic time complexity in the average case?",
+          "options": [
+            "Binary Search",
+            "Linear Search",
+            "Bubble Sort",
+            "Insertion Sort"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Binary search has average and worst case O(log n)."
+        },
+        {
+          "question": "45. Which sorting algorithm is not comparison-based?",
+          "options": ["Quick Sort", "Heap Sort", "Merge Sort", "Counting Sort"],
+          "correct_option_id": 3,
+          "explanation": "Counting Sort uses keys instead of comparisons."
+        },
+        {
+          "question": "46. Which of the following is true about graphs?",
+          "options": [
+            "Can contain cycles",
+            "Are always connected",
+            "Can't be directed",
+            "All nodes must be visited only once"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Graphs may or may not have cycles."
+        },
+        {
+          "question": "47. Tree is a type of:",
+          "options": ["Linear DS", "Hierarchical DS", "Hash DS", "Array"],
+          "correct_option_id": 1,
+          "explanation": "Trees are hierarchical data structures."
+        },
+        {
+          "question": "48. Which data structure prevents duplication of elements?",
+          "options": ["Stack", "Queue", "Set", "List"],
+          "correct_option_id": 2,
+          "explanation": "Sets store unique values."
+        },
+        {
+          "question": "49. Kruskal’s algorithm is used to find:",
+          "options": ["Shortest Path", "Spanning Tree", "DFS Tree", "Cycle"],
+          "correct_option_id": 1,
+          "explanation": "Kruskal’s algorithm finds Minimum Spanning Tree."
+        },
+        {
+          "question": "50. In binary tree, maximum number of nodes at level `l` is:",
+          "options": ["2^l", "l", "2l", "l²"],
+          "correct_option_id": 0,
+          "explanation": "Level `l` can have at most 2^l nodes."
+        },
+        {
+          "question": "51. Which data structure is used to evaluate expressions like postfix notation?",
+          "options": ["Queue", "Stack", "Tree", "Heap"],
+          "correct_option_id": 1,
+          "explanation": "Postfix expressions are evaluated using stacks."
+        },
+        {
+          "question": "52. Which sorting algorithm works by selecting the smallest element and swapping it with the first?",
+          "options": [
+            "Insertion Sort",
+            "Quick Sort",
+            "Merge Sort",
+            "Selection Sort"
+          ],
+          "correct_option_id": 3,
+          "explanation": "Selection Sort selects the smallest and places it in order."
+        },
+        {
+          "question": "53. In which data structure can we efficiently perform insertion and deletion at any position?",
+          "options": ["Array", "Linked List", "Stack", "Queue"],
+          "correct_option_id": 1,
+          "explanation": "Linked list supports efficient insertion and removal at any location."
+        },
+        {
+          "question": "54. What is the time complexity of inserting an element at the beginning of a singly linked list?",
+          "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+          "correct_option_id": 0,
+          "explanation": "Insertion at the beginning of a singly linked list takes constant time."
+        },
+        {
+          "question": "55. Which traversal method is used to copy the tree structure?",
+          "options": ["Inorder", "Postorder", "Preorder", "Level Order"],
+          "correct_option_id": 2,
+          "explanation": "Use preorder traversal to copy a tree."
+        },
+        {
+          "question": "56. Which one is a non-linear data structure?",
+          "options": ["Queue", "Tree", "Array", "Stack"],
+          "correct_option_id": 1,
+          "explanation": "Trees and graphs are non-linear data structures."
+        },
+        {
+          "question": "57. What is the key difference between a binary tree and a binary search tree?",
+          "options": [
+            "Number of nodes",
+            "Node structure",
+            "Sorted node arrangement",
+            "Uses"
+          ],
+          "correct_option_id": 2,
+          "explanation": "BST nodes are arranged in sorted order."
+        },
+        {
+          "question": "58. Which is the most suitable data structure for storing hierarchical data?",
+          "options": ["Stack", "Queue", "Tree", "Array"],
+          "correct_option_id": 2,
+          "explanation": "Trees are ideal for hierarchical relationships."
+        },
+        {
+          "question": "59. Which solution is effective for “undo” functionality in text editors?",
+          "options": ["Queue", "Heap", "Stack", "BST"],
+          "correct_option_id": 2,
+          "explanation": "Undo uses LIFO behavior → Stack."
+        },
+        {
+          "question": "60. What is the null pointer used for in linked lists?",
+          "options": [
+            "To start the list",
+            "To store the data",
+            "To indicate end of list",
+            "To store pointer array"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Null pointer marks the end of a linked list."
+        }
+      ]
+    },
+    {
+      "id": "os",
+      "title": "Operating System",
+      "description": "Just a few quick questions.",
+      "questions": [
+        {
+          "question": "1. Which of the following is an example of a system call?",
+          "options": ["fork()", "while loop", "for loop", "if statement"],
+          "correct_option_id": 0,
+          "explanation": "fork() is a system call to create a process."
+        },
+        {
+          "question": "2. Which system call is used to create a new process?",
+          "options": ["exec()", "fork()", "wait()", "exit()"],
+          "correct_option_id": 1,
+          "explanation": "fork() creates a new process."
+        },
+        {
+          "question": "3. Which system call replaces the current process image with a new one?",
+          "options": ["fork()", "wait()", "exec()", "exit()"],
+          "correct_option_id": 2,
+          "explanation": "exec() replaces a process image with a new program."
+        },
+        {
+          "question": "4. Which system call terminates a process?",
+          "options": ["wait()", "exec()", "exit()", "kill"],
+          "correct_option_id": 2,
+          "explanation": "exit() is used to terminate a process normally."
+        },
+        {
+          "question": "5. Which system call allows a parent process to wait for a child?",
+          "options": ["exit()", "wait()", "kill()", "signal()"],
+          "correct_option_id": 1,
+          "explanation": "wait() allows a parent process to wait for a child process."
+        },
+        {
+          "question": "6. Which of the following is NOT part of a process?",
+          "options": [
+            "Text segment",
+            "Program counter",
+            "Stack",
+            "Cache memory"
+          ],
+          "correct_option_id": 3,
+          "explanation": "Cache is hardware; process components include text, stack, heap."
+        },
+        {
+          "question": "7. Which state means a process is waiting for an event?",
+          "options": ["Running", "Ready", "Blocked", "New"],
+          "correct_option_id": 2,
+          "explanation": "Blocked state means waiting for I/O or an event."
+        },
+        {
+          "question": "8. Which process scheduling is non-preemptive?",
+          "options": [
+            "Round Robin",
+            "Shortest Job Next",
+            "Priority Scheduling (preemptive)",
+            "Multilevel Queue"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Shortest Job Next (SJF) can be non-preemptive."
+        },
+        {
+          "question": "9. Which scheduling algorithm may lead to starvation?",
+          "options": ["FIFO", "SJF", "RR", "FCFS"],
+          "correct_option_id": 1,
+          "explanation": "SJF may lead to starvation if short jobs keep arriving."
+        },
+        {
+          "question": "10. Which of these is NOT a CPU scheduling algorithm?",
+          "options": ["FCFS", "SJF", "LRU", "Round Robin"],
+          "correct_option_id": 2,
+          "explanation": "LRU is a page replacement algorithm, not CPU scheduling."
+        },
+        {
+          "question": "11. Which thread is managed by the kernel?",
+          "options": [
+            "User-level thread",
+            "Kernel thread",
+            "Lightweight process",
+            "Daemon thread"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Kernel threads are managed by the OS kernel."
+        },
+        {
+          "question": "12. Which is faster to create?",
+          "options": [
+            "Kernel threads",
+            "User threads",
+            "Processes",
+            "Microkernels"
+          ],
+          "correct_option_id": 1,
+          "explanation": "User threads are faster to create as they don't need kernel support."
+        },
+        {
+          "question": "13. Which is true about threads?",
+          "options": [
+            "Threads share code and data",
+            "Threads have separate code",
+            "Each thread has own OS",
+            "None"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Threads of a process share code/data but have own stack/PC."
+        },
+        {
+          "question": "14. Which is not a communication model in IPC?",
+          "options": ["Message Passing", "Shared Memory", "RPC", "DMA"],
+          "correct_option_id": 3,
+          "explanation": "Direct Memory Access is not an IPC mechanism."
+        },
+        {
+          "question": "15. Which synchronization tool is used to enforce mutual exclusion?",
+          "options": ["Semaphore", "Monitor", "Mutex", "All of the above"],
+          "correct_option_id": 3,
+          "explanation": "Semaphores, monitors, and mutexes all enforce mutual exclusion."
+        },
+        {
+          "question": "16. Which of the following can cause deadlock?",
+          "options": [
+            "Mutual Exclusion",
+            "Hold and Wait",
+            "No Preemption",
+            "All"
+          ],
+          "correct_option_id": 3,
+          "explanation": "All four Coffman conditions (Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait) are necessary for deadlock."
+        },
+        {
+          "question": "17. What strategy prevents deadlock?",
+          "options": [
+            "Hold and Wait",
+            "Circular Wait",
+            "Resource Ordering",
+            "None"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Resource ordering can prevent circular waits."
+        },
+        {
+          "question": "18. Banker's algorithm is used for:",
+          "options": [
+            "Memory allocation",
+            "Deadlock avoidance",
+            "CPU scheduling",
+            "Disk scheduling"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Banker's algorithm avoids deadlocks by checking safe states."
+        },
+        {
+          "question": "19. Which CPU scheduling criteria looks at average time per process?",
+          "options": [
+            "Throughput",
+            "Turnaround time",
+            "Response time",
+            "CPU utilization"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Turnaround time measures average job completion time."
+        },
+        {
+          "question": "20. Which of these boosts overall system usage?",
+          "options": [
+            "CPU Scheduling",
+            "Synchronization",
+            "Deadlock avoidance",
+            "Paging"
+          ],
+          "correct_option_id": 0,
+          "explanation": "CPU Scheduling improves overall utilization and throughput."
+        },
+        {
+          "question": "21. Which concept allows execution of multiple processes concurrently?",
+          "options": [
+            "Batch processing",
+            "Virtualization",
+            "Multiprogramming",
+            "Spooling"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Multiprogramming enables concurrent execution."
+        },
+        {
+          "question": "22. Which system call is used for interprocess communication via signals?",
+          "options": ["signal()", "wait()", "exec()", "open()"],
+          "correct_option_id": 0,
+          "explanation": "signal() allows IPC through signaling."
+        },
+        {
+          "question": "23. Which concurrency issue occurs when output depends on sequence?",
+          "options": [
+            "Critical Section",
+            "Race Condition",
+            "Deadlock",
+            "Starvation"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Race conditions occur when output depends on process interleaving."
+        },
+        {
+          "question": "24. Which mechanism solves bounded-buffer problem?",
+          "options": ["Semaphores", "Deadlocks", "Starvation", "Paging"],
+          "correct_option_id": 0,
+          "explanation": "Semaphores are used for producer-consumer problems."
+        },
+        {
+          "question": "25. In Peterson’s solution, what is achieved?",
+          "options": [
+            "Deadlock",
+            "Starvation",
+            "Mutual exclusion",
+            "Page replacement"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Peterson’s algorithm enforces mutual exclusion."
+        },
+        {
+          "question": "26. CPU burst followed by I/O burst is characteristic of:",
+          "options": [
+            "Batch jobs",
+            "Interactive jobs",
+            "CPU bound jobs",
+            "I/O bound jobs"
+          ],
+          "correct_option_id": 3,
+          "explanation": "I/O bound jobs alternate between CPU and I/O bursts."
+        },
+        {
+          "question": "27. Which algorithm avoids starvation using aging?",
+          "options": [
+            "Round Robin",
+            "Priority Scheduling",
+            "FCFS",
+            "Multilevel Queue"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Aging raises the priority of waiting processes to prevent starvation."
+        },
+        {
+          "question": "28. Which disk scheduling gives minimum average seek time?",
+          "options": ["FCFS", "SSTF", "SCAN", "CSCAN"],
+          "correct_option_id": 1,
+          "explanation": "Shortest Seek Time First minimizes seek time."
+        },
+        {
+          "question": "29. Virtual memory is:",
+          "options": [
+            "Physical memory",
+            "Larger logical memory than physical",
+            "Cache memory",
+            "Secondary storage"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Virtual memory provides larger logical address space than physical."
+        },
+        {
+          "question": "30. Which mechanism translates virtual address to physical?",
+          "options": ["TLB", "MMU", "Cache", "FIFO"],
+          "correct_option_id": 1,
+          "explanation": "Memory Management Unit translates addresses."
+        },
+        {
+          "question": "31. Which page replacement algorithm may suffer from Belady’s anomaly?",
+          "options": ["FIFO", "LRU", "Optimal", "Clock"],
+          "correct_option_id": 0,
+          "explanation": "FIFO can give more page faults with more frames (Belady's anomaly)."
+        },
+        {
+          "question": "32. Which is optimal but not practical page replacement?",
+          "options": ["FIFO", "LRU", "Optimal", "Clock"],
+          "correct_option_id": 2,
+          "explanation": "Optimal replacement requires future knowledge."
+        },
+        {
+          "question": "33. Thrashing occurs when:",
+          "options": [
+            "CPU queue is empty",
+            "Processes do excessive page swapping",
+            "I/O devices fail",
+            "Cache overflows"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Thrashing occurs when processes spend more time swapping pages than executing."
+        },
+        {
+          "question": "34. Which replacement uses most recently used page first?",
+          "options": ["FIFO", "LRU", "MRU", "Optimal"],
+          "correct_option_id": 2,
+          "explanation": "MRU replaces the page that was most recently used."
+        },
+        {
+          "question": "35. UNIX uses which inode structure?",
+          "options": [
+            "File descriptor array",
+            "Index node structure",
+            "File allocation table",
+            "Linked list"
+          ],
+          "correct_option_id": 1,
+          "explanation": "UNIX uses inode to store file metadata."
+        },
+        {
+          "question": "36. FAT stands for?",
+          "options": [
+            "File Allocation Table",
+            "Fixed Array Table",
+            "Fast Access Table",
+            "File Access Type"
+          ],
+          "correct_option_id": 0,
+          "explanation": "FAT stands for File Allocation Table."
+        },
+        {
+          "question": "37. In contiguous file allocation, MAIN drawback is:",
+          "options": [
+            "External fragmentation",
+            "Internal fragmentation",
+            "Slow access",
+            "No fragmentation"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Contiguous allocation suffers from external fragmentation."
+        },
+        {
+          "question": "38. Which file allocation uses linked list of disk blocks?",
+          "options": [
+            "Contiguous allocation",
+            "Linked allocation",
+            "Indexed allocation",
+            "Hash allocation"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Linked allocation uses a linked list of blocks."
+        },
+        {
+          "question": "39. Which is used in UNIX for efficient random file access?",
+          "options": [
+            "Contiguous allocation",
+            "Linked allocation",
+            "Indexed allocation",
+            "FIFO"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Indexed allocation through inodes provides efficient access."
+        },
+        {
+          "question": "40. Which file access supports direct, sequential, and indexed?",
+          "options": ["FAT32", "NTFS", "ext3", "All of these"],
+          "correct_option_id": 3,
+          "explanation": "Modern file systems support all forms of access."
+        },
+        {
+          "question": "41. Which system call is used to read a file?",
+          "options": ["open()", "read()", "write()", "close()"],
+          "correct_option_id": 1,
+          "explanation": "read() is used to read content from a file."
+        },
+        {
+          "question": "42. Which system call allocates resources to a process?",
+          "options": ["wait()", "fork()", "exec()", "exit()"],
+          "correct_option_id": 1,
+          "explanation": "fork() allocates new resources and creates a process."
+        },
+        {
+          "question": "43. Which OS structure allows direct file name to disk mapping?",
+          "options": ["Hierarchical FS", "Flat FS", "Hashed FS", "Indexed FS"],
+          "correct_option_id": 3,
+          "explanation": "Indexed FS allows direct mapping from name to disk blocks."
+        },
+        {
+          "question": "44. Which IPC mechanism is bidirectional?",
+          "options": ["Pipes", "Message queues", "Sockets", "All"],
+          "correct_option_id": 3,
+          "explanation": "Pipes, message queues, and sockets can all be bidirectional."
+        },
+        {
+          "question": "45. Semaphore initialized to 1 works as:",
+          "options": [
+            "Binary semaphore",
+            "Counting semaphore",
+            "Monitor",
+            "Deadlock"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Semaphore with value 1 works as binary semaphore (mutex)."
+        },
+        {
+          "question": "46. Which deadlock strategy lets deadlock occur then recovers?",
+          "options": [
+            "Prevention",
+            "Avoidance",
+            "Detection and recovery",
+            "None"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Detection and recovery allows deadlock and then resolves it."
+        },
+        {
+          "question": "47. In round robin scheduling, time slice is also called:",
+          "options": [
+            "Time quantum",
+            "Execution burst",
+            "Response time",
+            "Throughput"
+          ],
+          "correct_option_id": 0,
+          "explanation": "The fixed time per process is called time quantum."
+        },
+        {
+          "question": "48. Which replacement policy removes least recently used page?",
+          "options": ["LRU", "FIFO", "Optimal", "MRU"],
+          "correct_option_id": 0,
+          "explanation": "LRU replaces the least recently used page."
+        },
+        {
+          "question": "49. What is working set in virtual memory?",
+          "options": [
+            "Set of pages a process accesses recently",
+            "All pages in disk",
+            "All frames loaded",
+            "All active processes"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Working set: set of recently used pages by a process."
+        },
+        {
+          "question": "50. Which scheduling is preferred for time-sharing systems?",
+          "options": ["FCFS", "SJF", "Round Robin", "Priority"],
+          "correct_option_id": 2,
+          "explanation": "Round Robin suits time-sharing systems for fairness."
+        }
+      ]
+    },
+    {
+      "id": "DL",
+      "title": "Digial Logic",
+      "description": "Just a few quick questions.",
+      "questions": [
+        {
+          "question": "1. Boolean algebra was introduced by?",
+          "options": [
+            "George Boole",
+            "Claude Shannon",
+            "Alan Turing",
+            "Charles Babbage"
+          ],
+          "correct_option_id": 0,
+          "explanation": "George Boole is the founder of Boolean algebra."
+        },
+        {
+          "question": "2. The complement of (A + B)' is?",
+          "options": ["A + B", "A'B'", "AB", "A' + B'"],
+          "correct_option_id": 2,
+          "explanation": "By De Morgan’s law, (A + B)' = A'B'. Its complement is (A + B)'' = A + B."
+        },
+        {
+          "question": "3. The dual of A + 0 = A is?",
+          "options": ["A ⋅ 1 = A", "A ⋅ 0 = A", "A + 1 = 1", "A = A"],
+          "correct_option_id": 0,
+          "explanation": "Dual: OR ↔ AND, 0 ↔ 1. So dual result is A ⋅ 1 = A."
+        },
+        {
+          "question": "4. Which Boolean identity states A + A' = 1?",
+          "options": [
+            "Idempotent law",
+            "Law of complement",
+            "Absorption",
+            "Distributive"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Complement law: a variable OR its complement = 1."
+        },
+        {
+          "question": "5. What is the simplest form of A + AB?",
+          "options": ["AB", "A", "B", "A + B"],
+          "correct_option_id": 1,
+          "explanation": "By absorption law, A + AB = A."
+        },
+        {
+          "question": "6. Which Boolean law states (A + B)(A + C) = A + BC?",
+          "options": ["Distributive", "Absorption", "Consensus", "Demorgan"],
+          "correct_option_id": 2,
+          "explanation": "Consensus theorem: (A + B)(A + C) = A + BC."
+        },
+        {
+          "question": "7. Which gate is known as universal gate?",
+          "options": ["AND", "OR", "NAND", "XOR"],
+          "correct_option_id": 2,
+          "explanation": "NAND and NOR are universal gates."
+        },
+        {
+          "question": "8. XOR outputs 1 when?",
+          "options": [
+            "Both inputs are 1",
+            "Both inputs are 0",
+            "Inputs are equal",
+            "Inputs are different"
+          ],
+          "correct_option_id": 3,
+          "explanation": "XOR returns true when inputs differ."
+        },
+        {
+          "question": "9. A combination of logic gates that performs addition is?",
+          "options": ["Decoder", "Multiplexer", "Half adder", "Counter"],
+          "correct_option_id": 2,
+          "explanation": "Half adder uses XOR and AND gates to add two bits."
+        },
+        {
+          "question": "10. A full adder adds?",
+          "options": [
+            "Two input bits only",
+            "Three bits (two inputs and carry)",
+            "Four inputs",
+            "None"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Full adder adds A, B and carry-in."
+        },
+        {
+          "question": "11. A multiplexer (MUX) selects?",
+          "options": [
+            "Multiple outputs",
+            "One input out of many",
+            "Multiple registers",
+            "Flip flops only"
+          ],
+          "correct_option_id": 1,
+          "explanation": "MUX chooses one input line based on select signals."
+        },
+        {
+          "question": "12. Decoder converts?",
+          "options": [
+            "Binary code to unique output line",
+            "Decimal to binary",
+            "Hex to binary",
+            "None"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Decoder activates exactly one output line for a binary input pattern."
+        },
+        {
+          "question": "13. A D flip‑flop stores?",
+          "options": ["2 bits", "1 bit", "4 bits", "Byte"],
+          "correct_option_id": 1,
+          "explanation": "Each flip-flop stores 1 bit."
+        },
+        {
+          "question": "14. Which flip flop has toggle action?",
+          "options": ["D flip flop", "JK flip flop", "SR flip flop", "Latch"],
+          "correct_option_id": 1,
+          "explanation": "JK with J=K=1 toggles its output."
+        },
+        {
+          "question": "15. The master‑slave flip flop removes?",
+          "options": [
+            "Combinational hazard",
+            "Race around condition",
+            "Static hazard",
+            "None"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Master-slave FF avoids race around condition."
+        },
+        {
+          "question": "16. A sequential circuit depends on?",
+          "options": [
+            "Current input only",
+            "Past and current inputs",
+            "No inputs",
+            "Outputs only"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Sequential circuits depend on history (memory)."
+        },
+        {
+          "question": "17. Simplify using K-map: A'A + AB.",
+          "options": ["B", "A", "A + B", "1"],
+          "correct_option_id": 2,
+          "explanation": "Simplify: A'A + AB = B + A."
+        },
+        {
+          "question": "18. What is the number of cells in 3‑variable K-map?",
+          "options": ["4", "6", "8", "12"],
+          "correct_option_id": 2,
+          "explanation": "K-map has 2^n cells. For 3 variables, 8 cells."
+        },
+        {
+          "question": "19. Gray code differs by?",
+          "options": ["2 bits", "3 bits", "1 bit", "All bits"],
+          "correct_option_id": 2,
+          "explanation": "Gray code is designed so successive numbers differ by 1 bit."
+        },
+        {
+          "question": "20. 2’s complement of 1010 (binary) is?",
+          "options": ["0101", "1010", "0110", "0110 with carry"],
+          "correct_option_id": 2,
+          "explanation": "Invert 1010 → 0101, add 1 = 0110."
+        },
+        {
+          "question": "21. Range of 8‑bit signed numbers in 2’s complement is?",
+          "options": ["0 to 255", "-127 to 127", "-128 to 127", "-255 to 255"],
+          "correct_option_id": 2,
+          "explanation": "With n bits, range = -2^(n-1) to 2^(n-1)-1. For 8 bits: -128 to 127."
+        },
+        {
+          "question": "22. Which representation avoids two zeros?",
+          "options": [
+            "Sign magnitude",
+            "1’s complement",
+            "2’s complement",
+            "Octal"
+          ],
+          "correct_option_id": 2,
+          "explanation": "2’s complement has unique zero representation."
+        },
+        {
+          "question": "23. Decimal 13 in binary is?",
+          "options": ["1101", "1011", "1110", "1001"],
+          "correct_option_id": 0,
+          "explanation": "13/2 conversions give 1101."
+        },
+        {
+          "question": "24. Binary 101011 in Octal is?",
+          "options": ["66", "53", "55", "83"],
+          "correct_option_id": 2,
+          "explanation": "Group into 3 bits: 101 011 → 5 3 → 53 octal."
+        },
+        {
+          "question": "25. Floating point representation stores?",
+          "options": [
+            "Only integers",
+            "Real numbers with fractions",
+            "Boolean values",
+            "Octal only"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Floating point allows fractional values."
+        },
+        {
+          "question": "26. IEEE 754 single precision has bits as?",
+          "options": [
+            "1 sign, 5 exponent, 26 mantissa",
+            "1 sign, 8 exponent, 23 mantissa",
+            "1 sign, 11 exponent, 52 mantissa",
+            "8 sign, 23 exponent"
+          ],
+          "correct_option_id": 1,
+          "explanation": "IEEE‑754 single precision = 32 bits: 1+8+23."
+        },
+        {
+          "question": "27. In floating point, exponent is stored in?",
+          "options": [
+            "2’s complement",
+            "Excess (bias) format",
+            "Sign magnitude",
+            "Octal"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Exponent stored using biased representation."
+        },
+        {
+          "question": "28. Overflow occurs when?",
+          "options": [
+            "Result too large for given bits",
+            "Result too small",
+            "Incorrect rounding",
+            "None"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Overflow happens when arithmetic exceeds representable range."
+        },
+        {
+          "question": "29. Which adder is faster?",
+          "options": [
+            "Ripple carry",
+            "Carry look ahead",
+            "Half adder",
+            "Full adder"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Carry look-ahead adder reduces carry propagation delay."
+        },
+        {
+          "question": "30. Which circuit stores state?",
+          "options": ["Combinational", "Sequential", "Encoder", "Decoder"],
+          "correct_option_id": 1,
+          "explanation": "Sequential circuits have memory elements storing state."
+        },
+        {
+          "question": "31. Which universal gate is also minimal in transistor count?",
+          "options": ["AND", "NOR", "NAND", "XOR"],
+          "correct_option_id": 2,
+          "explanation": "NAND gate is universal and efficient."
+        },
+        {
+          "question": "32. The expression (A+B)(A+C) minimized is?",
+          "options": ["A + BC", "AB + AC", "A + B + C", "None"],
+          "correct_option_id": 0,
+          "explanation": "Consensus theorem reduces it to A + BC."
+        },
+        {
+          "question": "33. Decimal number -7 in 4-bit 2’s complement form is?",
+          "options": ["1001", "0111", "1111", "1001"],
+          "correct_option_id": 0,
+          "explanation": "-7 → binary 0111 → invert 1000 → add 1 = 1001."
+        },
+        {
+          "question": "34. What is the excess-3 code for decimal 5?",
+          "options": ["0101", "1000", "1101", "0110"],
+          "correct_option_id": 1,
+          "explanation": "Decimal 5+3=8 → 1000."
+        },
+        {
+          "question": "35. JK flip flop is invalid when?",
+          "options": ["J=1, K=1", "J=K=0", "J=1, K=0", "J=0, K=1"],
+          "correct_option_id": 1,
+          "explanation": "JK flip flop has no invalid state unlike SR; JK works for all inputs."
+        },
+        {
+          "question": "36. Which circuit detects if two bits are equal?",
+          "options": ["XOR", "XNOR", "OR", "AND"],
+          "correct_option_id": 1,
+          "explanation": "XNOR outputs 1 when inputs are equal."
+        },
+        {
+          "question": "37. Which circuit is use of multiple adders?",
+          "options": ["Ripple carry adder", "Counter", "Decoder", "Latch"],
+          "correct_option_id": 0,
+          "explanation": "Ripple-carry adder chains multiple full adders."
+        },
+        {
+          "question": "38. Decimal 0.625 in binary is?",
+          "options": ["0.101", "0.110", "0.011", "0.111"],
+          "correct_option_id": 0,
+          "explanation": "0.625=0.5+0.125=0.101 binary."
+        },
+        {
+          "question": "39. What is bias for single precision float exponent?",
+          "options": ["127", "128", "1023", "15"],
+          "correct_option_id": 0,
+          "explanation": "Bias = 127 for single precision exponent."
+        },
+        {
+          "question": "40. Two’s complement multiplication is handled using?",
+          "options": [
+            "Booth’s algorithm",
+            "Array multiplier",
+            "Ripple carry",
+            "Restoring division"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Booth’s algorithm is used for signed multiplication."
+        },
+        {
+          "question": "41. Which minimizes hazards in combinational circuits?",
+          "options": [
+            "K-map simplification",
+            "Consensus terms",
+            "Using multiplexers",
+            "Number system"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Adding consensus terms removes hazards."
+        },
+        {
+          "question": "42. The OR gate output is 0 when?",
+          "options": [
+            "Anyone input 1",
+            "All inputs 0",
+            "All inputs 1",
+            "Inputs differ"
+          ],
+          "correct_option_id": 1,
+          "explanation": "OR outputs 0 only if all inputs are 0."
+        },
+        {
+          "question": "43. Primary memory is made using?",
+          "options": ["NAND cells", "SR latch", "Flip flops", "Registers"],
+          "correct_option_id": 2,
+          "explanation": "Memory cells are built from flip flops or SRAM cells."
+        },
+        {
+          "question": "44. Which numbering system is base-16?",
+          "options": ["Decimal", "Hexadecimal", "Octal", "Binary"],
+          "correct_option_id": 1,
+          "explanation": "Hexadecimal system has base 16."
+        },
+        {
+          "question": "45. BCD representation uses how many bits per digit?",
+          "options": ["2", "3", "4", "5"],
+          "correct_option_id": 2,
+          "explanation": "BCD uses 4 bits to represent a decimal digit."
+        },
+        {
+          "question": "46. Which arithmetic operation is difficult in floating point?",
+          "options": ["Addition", "Multiplication", "Division", "All equal"],
+          "correct_option_id": 0,
+          "explanation": "Addition requires alignment of exponents; it's the trickiest."
+        },
+        {
+          "question": "47. Which form simplifies Boolean expression fastest?",
+          "options": [
+            "Algebraic method",
+            "K-map",
+            "Quine McCluskey",
+            "Truth table"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Karnaugh map quickly provides minimized expression for up to 6 variables."
+        },
+        {
+          "question": "48. What is the decimal value of binary 1110?",
+          "options": ["14", "12", "16", "10"],
+          "correct_option_id": 0,
+          "explanation": "1110 binary = 14 decimal."
+        },
+        {
+          "question": "49. In sequential circuits, clock is used to?",
+          "options": [
+            "Control speed",
+            "Synchronize state changes",
+            "Add inputs",
+            "None"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Clock signal synchronizes flip flop transitions."
+        },
+        {
+          "question": "50. Which circuit divides clock frequency by 2?",
+          "options": [
+            "D flip flop with toggle",
+            "JK flip flop",
+            "Counter",
+            "Decoder"
+          ],
+          "correct_option_id": 0,
+          "explanation": "D flip‑flop with feedback toggles output, dividing frequency by 2."
+        }
+      ]
+    },
+    {
+      "id": "DBMS",
+      "title": "Database Management System",
+      "description": "Just a few quick questions.",
+      "questions": [
+        {
+          "question": "1. In an ER model, what does a diamond shape represent?",
+          "options": ["Entity", "Attribute", "Relationship", "Tuple"],
+          "correct_option_id": 2,
+          "explanation": "Diamonds in ER diagrams denote relationships among entities."
+        },
+        {
+          "question": "2. In an ER model, primary key attributes are usually shown as?",
+          "options": ["Oval", "Underline", "Dashed", "Double oval"],
+          "correct_option_id": 1,
+          "explanation": "Primary key attributes are underlined in ER diagrams."
+        },
+        {
+          "question": "3. Which is a weak entity?",
+          "options": [
+            "Entity without sufficient attributes to form a key",
+            "Entity with composite key",
+            "Entity with primary key",
+            "Entity with redundant data"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Weak entities are identified by relationships and lack a full primary key."
+        },
+        {
+          "question": "4. In relational algebra, which operation corresponds to SQL SELECT condition?",
+          "options": ["Projection", "Selection", "Join", "Rename"],
+          "correct_option_id": 1,
+          "explanation": "Selection in relational algebra corresponds to WHERE filtering condition."
+        },
+        {
+          "question": "5. In relational algebra, π represents?",
+          "options": ["Selection", "Projection", "Cartesian Product", "Union"],
+          "correct_option_id": 1,
+          "explanation": "π is projection operator, selecting attributes (columns)."
+        },
+        {
+          "question": "6. Which operator in relational algebra combines tuples from two relations?",
+          "options": ["Join", "Projection", "Selection", "Rename"],
+          "correct_option_id": 0,
+          "explanation": "Join combines related tuples from two relations."
+        },
+        {
+          "question": "7. Tuple relational calculus is?",
+          "options": ["Procedural", "Declarative", "Functional", "Physical"],
+          "correct_option_id": 1,
+          "explanation": "Tuple calculus is declarative, specifying what to retrieve not how."
+        },
+        {
+          "question": "8. Which of the following is not part of SQL DML?",
+          "options": ["SELECT", "INSERT", "UPDATE", "CREATE"],
+          "correct_option_id": 3,
+          "explanation": "CREATE is DDL not DML."
+        },
+        {
+          "question": "9. What does SQL DISTINCT keyword do?",
+          "options": [
+            "Eliminates duplicate rows",
+            "Eliminates nulls",
+            "Sorts rows",
+            "None"
+          ],
+          "correct_option_id": 0,
+          "explanation": "DISTINCT removes duplicates in query results."
+        },
+        {
+          "question": "10. Which SQL clause is used to group rows sharing a property?",
+          "options": ["HAVING", "GROUP BY", "ORDER BY", "DISTINCT"],
+          "correct_option_id": 1,
+          "explanation": "GROUP BY groups rows based on attribute values."
+        },
+        {
+          "question": "11. HAVING clause in SQL is used with?",
+          "options": [
+            "Aggregate functions",
+            "Single rows",
+            "DDL",
+            "Constraints"
+          ],
+          "correct_option_id": 0,
+          "explanation": "HAVING filters groups created by GROUP BY with aggregate functions."
+        },
+        {
+          "question": "12. Referential integrity ensures?",
+          "options": [
+            "Primary key is unique",
+            "Foreign key matches primary key",
+            "Attributes not null",
+            "Data normalization"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Foreign key values must exist in referenced primary key."
+        },
+        {
+          "question": "13. Which is not an integrity constraint?",
+          "options": [
+            "Entity integrity",
+            "Referential integrity",
+            "Domain constraint",
+            "Spanning constraint"
+          ],
+          "correct_option_id": 3,
+          "explanation": "Entity, referential, and domain are standard integrity constraints."
+        },
+        {
+          "question": "14. Which normal form removes repeating groups?",
+          "options": ["1NF", "2NF", "3NF", "BCNF"],
+          "correct_option_id": 0,
+          "explanation": "First Normal Form eliminates multi-valued attributes/repeating groups."
+        },
+        {
+          "question": "15. Which normal form removes partial dependency?",
+          "options": ["1NF", "2NF", "3NF", "BCNF"],
+          "correct_option_id": 1,
+          "explanation": "Second Normal Form removes partial dependency on candidate key."
+        },
+        {
+          "question": "16. Which normal form removes transitive dependency?",
+          "options": ["1NF", "2NF", "3NF", "BCNF"],
+          "correct_option_id": 2,
+          "explanation": "Third Normal Form eliminates transitive dependencies."
+        },
+        {
+          "question": "17. Which is stricter than 3NF?",
+          "options": ["2NF", "BCNF", "1NF", "4NF"],
+          "correct_option_id": 1,
+          "explanation": "Boyce–Codd Normal Form is stricter than 3NF."
+        },
+        {
+          "question": "18. Which normal form handles multi-valued dependencies?",
+          "options": ["1NF", "4NF", "3NF", "BCNF"],
+          "correct_option_id": 1,
+          "explanation": "Fourth Normal Form removes multi-valued dependencies."
+        },
+        {
+          "question": "19. Which file organization method stores records in sequential order on key?",
+          "options": ["Sequential", "Heap", "Hashed", "Clustered index"],
+          "correct_option_id": 0,
+          "explanation": "Sequential files are ordered by key."
+        },
+        {
+          "question": "20. Heap file organization means?",
+          "options": [
+            "Sorted order",
+            "Unordered records",
+            "Hashed organization",
+            "Clustered"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Heap stores records in arbitrary order."
+        },
+        {
+          "question": "21. Which index type is balanced and supports range queries efficiently?",
+          "options": ["Hash index", "Binary tree", "B+ tree", "Linked list"],
+          "correct_option_id": 2,
+          "explanation": "B+ tree indexes are balanced and good for range scans."
+        },
+        {
+          "question": "22. In B+ tree, actual records are stored in?",
+          "options": ["Internal nodes", "Root", "Leaf nodes", "Index blocks"],
+          "correct_option_id": 2,
+          "explanation": "B+ tree stores data pointers in leaf nodes."
+        },
+        {
+          "question": "23. B+ tree differs from B tree because?",
+          "options": [
+            "B+ tree stores keys only in leaves",
+            "B+ tree has no root",
+            "B+ tree disallows duplicates",
+            "B+ tree is unbalanced"
+          ],
+          "correct_option_id": 0,
+          "explanation": "B+ tree stores all keys in leaf nodes with linked leaves."
+        },
+        {
+          "question": "24. Hash indexing is efficient for?",
+          "options": ["Range search", "Equality search", "Sorting", "Joins"],
+          "correct_option_id": 1,
+          "explanation": "Hash index is efficient for equality lookups not range queries."
+        },
+        {
+          "question": "25. What does SQL CREATE INDEX do?",
+          "options": [
+            "Creates a table",
+            "Creates an index structure",
+            "Creates a view",
+            "Creates a trigger"
+          ],
+          "correct_option_id": 1,
+          "explanation": "CREATE INDEX command builds an index to speed up search."
+        },
+        {
+          "question": "26. In transaction properties, 'Atomicity' means?",
+          "options": [
+            "All or nothing execution",
+            "Consistency maintained",
+            "Isolation from others",
+            "Durable after commit"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Atomicity ensures either entire transaction occurs or none."
+        },
+        {
+          "question": "27. 'Consistency' property ensures?",
+          "options": [
+            "Constraints preserved",
+            "Transactions atomic",
+            "Changes durable",
+            "Isolation enforced"
+          ],
+          "correct_option_id": 0,
+          "explanation": "DB moves from one valid state to another."
+        },
+        {
+          "question": "28. Isolation in ACID enforces?",
+          "options": [
+            "Concurrent transactions do not interfere",
+            "Changes save permanently",
+            "Rollback happens",
+            "None"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Isolation ensures transactions appear serialized."
+        },
+        {
+          "question": "29. Durability in ACID ensures?",
+          "options": [
+            "No concurrency issues",
+            "Committed changes persist",
+            "Data integrity maintained",
+            "Rollback possible"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Durability ensures committed data survives failures."
+        },
+        {
+          "question": "30. Transaction logging is used for?",
+          "options": [
+            "Performance",
+            "Recoverability",
+            "Indexing",
+            "Query optimization"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Logs allow recovery after failures."
+        },
+        {
+          "question": "31. Dirty read occurs when?",
+          "options": [
+            "Transaction reads uncommitted data",
+            "Multiple transactions read",
+            "Repeatable reads happen",
+            "Data lost"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Dirty read means transaction reads another's uncommitted write."
+        },
+        {
+          "question": "32. Lost update problem occurs when?",
+          "options": [
+            "Two transactions overwrite each other's results",
+            "Deadlock",
+            "Rollback fails",
+            "Phantom rows returned"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Two concurrent updates overwrite leaving one lost."
+        },
+        {
+          "question": "33. Which concurrency control avoids lost updates?",
+          "options": [
+            "Two-phase locking",
+            "Timestamp ordering",
+            "Optimistic concurrency",
+            "All of these"
+          ],
+          "correct_option_id": 3,
+          "explanation": "All standard concurrency controls prevent lost updates."
+        },
+        {
+          "question": "34. Two-phase locking ensures?",
+          "options": [
+            "Deadlock free",
+            "Serializability",
+            "Faster performance",
+            "No logging needed"
+          ],
+          "correct_option_id": 1,
+          "explanation": "2PL guarantees serializability but may cause deadlocks."
+        },
+        {
+          "question": "35. Which is not a SQL isolation level?",
+          "options": [
+            "Read Uncommitted",
+            "Read Committed",
+            "Repeatable Read",
+            "Read Unlimited"
+          ],
+          "correct_option_id": 3,
+          "explanation": "SQL defines Read Uncommitted, Committed, Repeatable Read, Serializable."
+        },
+        {
+          "question": "36. Phantom problem occurs when?",
+          "options": [
+            "New rows appear in repeatable query",
+            "Dirty reads happen",
+            "Update lost",
+            "Deadlock occurs"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Phantoms occur when new rows satisfy predicate in repeatable queries."
+        },
+        {
+          "question": "37. Which schedule is conflict-serializable?",
+          "options": [
+            "Equivalent to some serial schedule",
+            "Deadlock free",
+            "All operations interleaved",
+            "Non-serializable"
+          ],
+          "correct_option_id": 0,
+          "explanation": "A conflict-serializable schedule is equivalent to some serial order."
+        },
+        {
+          "question": "38. A schedule that may not preserve transaction order but final state is correct is?",
+          "options": [
+            "View serializable",
+            "Conflict serializable",
+            "Deadlock free",
+            "Lost update"
+          ],
+          "correct_option_id": 0,
+          "explanation": "View serializable schedule gives same result even if different order."
+        },
+        {
+          "question": "39. Shadow paging is a technique for?",
+          "options": ["Concurrency", "Recovery", "Indexing", "Normalization"],
+          "correct_option_id": 1,
+          "explanation": "Shadow paging is for recovery without logs."
+        },
+        {
+          "question": "40. Which locking may cause deadlock?",
+          "options": [
+            "Exclusive only",
+            "Shared and exclusive",
+            "Read only",
+            "None"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Shared + Exclusive locks may deadlock if not ordered."
+        },
+        {
+          "question": "41. Deadlock in transactions can be resolved by?",
+          "options": [
+            "Wait-die scheme",
+            "Wound-wait scheme",
+            "Preemption",
+            "All of these"
+          ],
+          "correct_option_id": 3,
+          "explanation": "All strategies resolve deadlock in concurrency control."
+        },
+        {
+          "question": "42. An index on multiple columns is called?",
+          "options": [
+            "Secondary index",
+            "Primary index",
+            "Composite index",
+            "Hashed index"
+          ],
+          "correct_option_id": 2,
+          "explanation": "Composite index uses two or more columns."
+        },
+        {
+          "question": "43. Clustered index stores?",
+          "options": [
+            "Sorted records in table itself",
+            "Separate file",
+            "Linked list",
+            "B+ tree only"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Clustered index organizes records in table in order of key."
+        },
+        {
+          "question": "44. Which SQL command defines integrity constraints?",
+          "options": ["DML", "DCL", "DDL", "TCL"],
+          "correct_option_id": 2,
+          "explanation": "DDL (Data Definition Language) defines integrity constraints."
+        },
+        {
+          "question": "45. Super key is?",
+          "options": [
+            "Set of attributes uniquely identifying tuple",
+            "Minimal identifying set",
+            "Foreign key",
+            "Candidate key"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Super key uniquely identifies a tuple; candidate keys are minimal super keys."
+        },
+        {
+          "question": "46. Candidate key is?",
+          "options": [
+            "Super key with no redundant attributes",
+            "Primary key always",
+            "Foreign key",
+            "Composite key only"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Candidate keys are minimal super keys."
+        },
+        {
+          "question": "47. In SQL, NULL represents?",
+          "options": ["Zero", "Empty string", "Unknown/missing value", "False"],
+          "correct_option_id": 2,
+          "explanation": "NULL in SQL means unknown or missing, not zero."
+        },
+        {
+          "question": "48. Cartesian product in relational algebra is?",
+          "options": ["× operator", "∪ operator", "π operator", "σ operator"],
+          "correct_option_id": 0,
+          "explanation": "× represents Cartesian product."
+        },
+        {
+          "question": "49. Which key uniquely identifies a tuple in a relation?",
+          "options": [
+            "Foreign key",
+            "Primary key",
+            "Candidate key",
+            "Super key"
+          ],
+          "correct_option_id": 1,
+          "explanation": "Primary key is designated to uniquely identify tuples."
+        },
+        {
+          "question": "50. Trigger in SQL is?",
+          "options": [
+            "Procedure invoked by event",
+            "Constraint",
+            "Index",
+            "Deadlock"
+          ],
+          "correct_option_id": 0,
+          "explanation": "Triggers are stored procedures automatically run on events."
+        }
+      ]
+    }
+  ]
+}

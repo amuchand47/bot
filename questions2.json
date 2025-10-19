@@ -1,0 +1,753 @@
+[
+  {
+    "question": "1. Which search strategy explores all nodes at a given depth before moving to the next?",
+    "options": ["Depth-first search", "Breadth-first search", "Hill climbing", "A* search"],
+    "answer": 1
+  },
+  {
+    "question": "2. Depth-first search uses which data structure?",
+    "options": ["Queue", "Stack", "Priority Queue", "Tree"],
+    "answer": 1
+  },
+  {
+    "question": "3. Hill-climbing algorithm is an example of?",
+    "options": ["Blind search", "Heuristic search", "Random search", "Optimal search"],
+    "answer": 1
+  },
+  {
+    "question": "4. In AI, the problem space consists of?",
+    "options": ["State space", "Operators", "Goal state", "All of these"],
+    "answer": 3
+  },
+  {
+    "question": "5. A* search algorithm uses?",
+    "options": ["Heuristic function only", "Actual cost g(n) and heuristic h(n)", "Randomness", "No cost function"],
+    "answer": 1
+  },
+  {
+    "question": "6. In predicate logic, variables are bound by?",
+    "options": ["Constants", "Quantifiers", "Functions", "Operators"],
+    "answer": 1
+  },
+  {
+    "question": "7. Which inference method derives conclusions from given rules and facts?",
+    "options": ["Forward chaining", "Backward chaining", "Both", "None"],
+    "answer": 2
+  },
+  {
+    "question": "8. Backward chaining starts from?",
+    "options": ["Data", "Goal", "Facts", "Knowledge base"],
+    "answer": 1
+  },
+  {
+    "question": "9. A frame in AI represents?",
+    "options": ["Procedural knowledge", "Semantic data structure", "Heuristic rule", "Logic function"],
+    "answer": 1
+  },
+  {
+    "question": "10. Bayesian networks are used for?",
+    "options": ["Deterministic reasoning", "Probabilistic reasoning", "Logical representation", "Planning"],
+    "answer": 1
+  },
+  {
+    "question": "11. The term 'machine learning' was coined by?",
+    "options": ["Alan Turing", "Arthur Samuel", "John McCarthy", "Marvin Minsky"],
+    "answer": 1
+  },
+  {
+    "question": "12. Which algorithm is supervised learning?",
+    "options": ["K-means clustering", "Linear regression", "Apriori", "Expectation-Maximization"],
+    "answer": 1
+  },
+  {
+    "question": "13. Knowledge base in an expert system is refined by?",
+    "options": ["Inference engine", "Knowledge engineer", "Consulted user", "Scripting"],
+    "answer": 1
+  },
+  {
+    "question": "14. In planning, STRIPS represents?",
+    "options": ["A database language", "A planning language for actions and effects", "A reasoning model", "An architecture model"],
+    "answer": 1
+  },
+  {
+    "question": "15. Which search algorithm is guaranteed to find the shortest solution path?",
+    "options": ["DFS", "BFS", "Hill climbing", "Best-first search"],
+    "answer": 1
+  },
+  {
+    "question": "16. Neural networks adjust weights using?",
+    "options": ["Forward propagation", "Backward propagation", "Clustering", "Dynamic programming"],
+    "answer": 1
+  },
+  {
+    "question": "17. In reinforcement learning, the agent learns through?",
+    "options": ["Examples", "Rewards or punishments", "Supervision", "Nothing"],
+    "answer": 1
+  },
+  {
+    "question": "18. Turing test is used to check?",
+    "options": ["Computer correctness", "Machine intelligence", "Speed of execution", "Fault tolerance"],
+    "answer": 1
+  },
+  {
+    "question": "19. Components of an expert system are?",
+    "options": ["Knowledge base and inference engine", "RAM and ROM", "UI and database", "Compiler and interpreter"],
+    "answer": 0
+  },
+  {
+    "question": "20. Heuristics in search algorithms are used to?",
+    "options": ["Increase accuracy", "Speed up search by estimating cost", "Add randomness", "Simplify grammar"],
+    "answer": 1
+  },
+  {
+    "question": "21. E-commerce stands for?",
+    "options": ["Electronic computing", "Electronic communication", "Electronic commerce", "Easy commerce"],
+    "answer": 2
+  },
+  {
+    "question": "22. B2C in e-commerce means?",
+    "options": ["Business to Customer", "Business to Company", "Buyer to Company", "Bank to Customer"],
+    "answer": 0
+  },
+  {
+    "question": "23. EDI is used for?",
+    "options": ["Editing images", "Transferring structured business documents electronically", "Encrypting data", "Digital payments"],
+    "answer": 1
+  },
+  {
+    "question": "24. Firewall protects?",
+    "options": ["Database speed", "Network security", "Disk space", "Memory cache"],
+    "answer": 1
+  },
+  {
+    "question": "25. Smart cards contain?",
+    "options": ["Magnetic code only", "Embedded microchips", "Optical stripes", "Printed QR"],
+    "answer": 1
+  },
+  {
+    "question": "26. SSL/TLS protocol provides?",
+    "options": ["Data encryption and authentication", "File transfer", "Email distribution", "Compression only"],
+    "answer": 0
+  },
+  {
+    "question": "27. Digital token in e-payment represents?",
+    "options": ["Virtual currency or value holder", "Session ID", "User password", "Firewall key"],
+    "answer": 0
+  },
+  {
+    "question": "28. Corporate data warehouse stores?",
+    "options": ["Operational transactions", "Historical integrated data for analysis", "Temporary logs", "Customer conversations"],
+    "answer": 1
+  },
+  {
+    "question": "29. Which is NOT a limitation of online payment?",
+    "options": ["Risk of fraud", "Immediate settlement", "Security requirements", "Infrastructure cost"],
+    "answer": 1
+  },
+  {
+    "question": "30. Digital library mainly deals with?",
+    "options": ["Printed books", "Electronic collections accessible online", "Audio tapes only", "CD storage only"],
+    "answer": 1
+  },
+  {
+    "question": "31. In an e-commerce framework, payment and security form?",
+    "options": ["Infrastructure layer", "Service layer", "Application layer", "Middle layer"],
+    "answer": 1
+  },
+  {
+    "question": "32. The most widely used secure communication protocol on the Internet is?",
+    "options": ["HTTP", "HTTPS", "FTP", "SNMP"],
+    "answer": 1
+  },
+  {
+    "question": "33. Internet acts as?",
+    "options": ["Infrastructure for e-commerce", "Single server", "Private gateway", "None"],
+    "answer": 0
+  },
+  {
+    "question": "34. Electronic cash prevents double spending by using?",
+    "options": ["Hash functions", "Encryption and digital signatures", "Cookies", "Compression"],
+    "answer": 1
+  },
+  {
+    "question": "35. Which technology is essential for secure online transactions?",
+    "options": ["Firewall", "SSL certificate", "Cookies", "Router"],
+    "answer": 1
+  },
+  {
+    "question": "36. Multimedia refers to combination of?",
+    "options": ["Text, graphics, audio, video, animation", "Text only", "Code only", "Hardware devices only"],
+    "answer": 0
+  },
+  {
+    "question": "37. MIDI stands for?",
+    "options": ["Multiple Input Digital Interface", "Musical Instrument Digital Interface", "Modular Interactive Device Interface", "Multimedia Integrated Driver Interface"],
+    "answer": 1
+  },
+  {
+    "question": "38. MP3 compression reduces?",
+    "options": ["Sound quality to zero", "File size using lossy technique", "Bandwidth of audio", "Signal clarity improvement"],
+    "answer": 1
+  },
+  {
+    "question": "39. The frame rate of full-motion video is about?",
+    "options": ["5-fps", "15-fps", "24-30 fps", "60-120 fps"],
+    "answer": 2
+  },
+  {
+    "question": "40. The hardware device that converts analog sound to digital is?",
+    "options": ["Graphics card", "SCANNER", "Sound card (ADC)", "Video adapter"],
+    "answer": 2
+  },
+  {
+    "question": "41. GIF format mainly supports?",
+    "options": ["Full-color photography", "Limited palette with animation", "Vector graphics", "Audio files"],
+    "answer": 1
+  },
+  {
+    "question": "42. The term DTP in multimedia stands for?",
+    "options": ["Digital Transfer Protocol", "Desktop Publishing", "Dynamic Text Page", "Document Tracking Process"],
+    "answer": 1
+  },
+  {
+    "question": "43. Animation is created by?",
+    "options": ["Single frame", "Displaying sequence of frames", "Sound editing", "Random strokes"],
+    "answer": 1
+  },
+  {
+    "question": "44. Video compression uses?",
+    "options": ["Temporal and spatial redundancy reduction", "Audio filters", "Syntax analysis", "Digital signatures"],
+    "answer": 0
+  },
+  {
+    "question": "45. In multimedia project design, the storyboarding stage defines?",
+    "options": ["Architecture", "Visual sequence and flow", "Database schema", "Coding logic"],
+    "answer": 1
+  },
+  {
+    "question": "46. Multimedia authoring tools are used for?",
+    "options": ["Connecting hardware", "Integrating media elements and interactivity", "Testing networks", "Encrypting music"],
+    "answer": 1
+  },
+  {
+    "question": "47. Virtual reality is considered?",
+    "options": ["A subset of multimedia", "A replacement for text", "2-D animation", "Database visualization only"],
+    "answer": 0
+  },
+  {
+    "question": "48. The future trend in multimedia involves?",
+    "options": ["Decreasing interaction", "Immersive 3-D and AR/VR content", "Eliminating audio", "Paper‑based files"],
+    "answer": 1
+  },
+  {
+    "question": "49. The key component of multimedia system software is?",
+    "options": ["Clock circuitry", "Multimedia player/editor with codec support", "BIOS", "Printer drivers"],
+    "answer": 1
+  },
+  {
+    "question": "50. Multimedia finds extensive use in?",
+    "options": ["Education and training", "Games", "Advertising", "All of these"],
+    "answer": 3
+  },
+
+  {
+    "question": "51. The kernel of an operating system is responsible for?",
+    "options": ["User interface", "Hardware control and resource management", "Desktop icons", "Applications only"],
+    "answer": 1
+  },
+  {
+    "question": "52. System calls provide?",
+    "options": ["User-level functions", "Interface between process and OS", "Error messages", "Cache memory"],
+    "answer": 1
+  },
+  {
+    "question": "53. The process scheduler maintains?",
+    "options": ["I/O queues", "Ready and waiting queues", "Interrupt list", "Device table"],
+    "answer": 1
+  },
+  {
+    "question": "54. Shortest Job First algorithm may cause?",
+    "options": ["Thrashing", "Starvation of long jobs", "Deadlocks", "Preemption"],
+    "answer": 1
+  },
+  {
+    "question": "55. Semaphore operations are generally?",
+    "options": ["Wait and Signal", "Test and Set", "Sleep and Wake", "Lock and Unlock"],
+    "answer": 0
+  },
+  {
+    "question": "56. The Banker's algorithm determines?",
+    "options": ["Safe state for allocation", "Priority scheduling", "Paging order", "Deadlock detection only"],
+    "answer": 0
+  },
+  {
+    "question": "57. In paging, the address generated by CPU is known as?",
+    "options": ["Physical address", "Virtual address", "Logical address", "Both b and c"],
+    "answer": 3
+  },
+  {
+    "question": "58. A page replacement algorithm should minimize?",
+    "options": ["Page hits", "Page faults", "Interrupts", "Registers"],
+    "answer": 1
+  },
+  {
+    "question": "59. File allocation method using linked list is best for?",
+    "options": ["Sequential access", "Random access", "Direct access", "None"],
+    "answer": 0
+  },
+  {
+    "question": "60. Which OS concept ensures that data of one process is not affected by another?",
+    "options": ["Protection", "Multiplexing", "Multiprocessing", "Spooling"],
+    "answer": 0
+  },
+  {
+    "question": "61. The internal level of a DBMS describes?",
+    "options": ["Physical storage structure", "User view", "Conceptual schema", "Global view"],
+    "answer": 0
+  },
+  {
+    "question": "62. A join that includes all tuples from both relations is?",
+    "options": ["Inner join", "Natural join", "Full outer join", "Cross product"],
+    "answer": 2
+  },
+  {
+    "question": "63. 4NF removes?",
+    "options": ["Partial dependency", "Transitive dependency", "Multi-valued dependency", "Join dependency"],
+    "answer": 2
+  },
+  {
+    "question": "64. Cascading rollback may occur in?",
+    "options": ["Distributed DBMS", "Concurrent transactions without proper locking", "Single user system", "Sequential logs"],
+    "answer": 1
+  },
+  {
+    "question": "65. A trigger in SQL is?",
+    "options": ["A procedure invoked automatically on event", "Constraint check", "Loop", "Transaction"],
+    "answer": 0
+  },
+  {
+    "question": "66. Which of these is a connectionless service?",
+    "options": ["TCP", "UDP", "SMTP", "SSH"],
+    "answer": 1
+  },
+  {
+    "question": "67. Data link layer framing separates?",
+    "options": ["Packets", "Frames", "Segments", "Datagrams"],
+    "answer": 1
+  },
+  {
+    "question": "68. ARP is used to map?",
+    "options": ["IP address to MAC address", "MAC to IP", "Port to process", "Subnet to router"],
+    "answer": 0
+  },
+  {
+    "question": "69. The maximum length of IPv4 header is?",
+    "options": ["20 bytes", "32 bytes", "60 bytes", "64 bytes"],
+    "answer": 2
+  },
+  {
+    "question": "70. Dynamic routing protocols include?",
+    "options": ["RIP and OSPF", "ICMP and ARP", "HTTP and SMTP", "SNMP and FTP"],
+    "answer": 0
+  },
+  {
+    "question": "71. The first phase in Software Development Life Cycle is?",
+    "options": ["Design", "Feasibility study and requirement analysis", "Coding", "Testing"],
+    "answer": 1
+  },
+  {
+    "question": "72. Spiral model emphasizes?",
+    "options": ["Risk analysis and iterative development", "Strict sequences", "Rapid prototyping only", "No feedback"],
+    "answer": 0
+  },
+  {
+    "question": "73. Function Point metric measures?",
+    "options": ["Lines of code", "User functionality size", "Execution time", "Speed of processor"],
+    "answer": 1
+  },
+  {
+    "question": "74. Regression testing ensures?",
+    "options": ["Bugs removed do not reappear", "Performance optimization", "UI redesign", "Code formatting"],
+    "answer": 0
+  },
+  {
+    "question": "75. In OOP, inheritance promotes?",
+    "options": ["Data duplication", "Code reuse", "Encapsulation only", "Polymorphism"],
+    "answer": 1
+  },
+  {
+    "question": "76. Multiple inheritance allows a class to?",
+    "options": ["Inherit from one class only", "Inherit from more than one base class", "Have only interfaces", "Be final"],
+    "answer": 1
+  },
+  {
+    "question": "77. Destructor is invoked when?",
+    "options": ["Object created", "Object goes out of scope or deleted", "Program starts", "Constructor runs"],
+    "answer": 1
+  },
+  {
+    "question": "78. try-catch blocks are used for?",
+    "options": ["Event handling", "Exception handling", "Threading", "File operations only"],
+    "answer": 1
+  },
+  {
+    "question": "79. HTML5 provides semantics through tags like?",
+    "options": ["<div>", "<section>", "<font>", "<big>"],
+    "answer": 1
+  },
+  {
+    "question": "80. The 'id' selector in CSS is defined with?",
+    "options": ["#", ".", "*", "!"],
+    "answer": 0
+  },
+  {
+    "question": "81. jQuery simplifies?",
+    "options": ["SQL queries", "JavaScript DOM manipulation", "Server setup", "Browser installation"],
+    "answer": 1
+  },
+  {
+    "question": "82. PHP is executed on?",
+    "options": ["Client browser", "Web server", "Both", "Compiler"],
+    "answer": 1
+  },
+  {
+    "question": "83. HTTP status code 404 means?",
+    "options": ["OK", "Bad request", "Not found", "Internal error"],
+    "answer": 2
+  },
+  {
+    "question": "84. Regular expressions describe?",
+    "options": ["Context-free", "Regular languages", "Recursive", "Unrestricted"],
+    "answer": 1
+  },
+  {
+    "question": "85. A minimal DFA has?",
+    "options": ["No unreachable states and no equivalent states", "More transitions", "No start state", "Infinite states"],
+    "answer": 0
+  },
+  {
+    "question": "86. CNF for a grammar stands for?",
+    "options": ["Context Normal Form", "Chomsky Normal Form", "Canonical Nonterminal Form", "Context Free Node Form"],
+    "answer": 1
+  },
+  {
+    "question": "87. Recursive enumerable languages are accepted by?",
+    "options": ["FA", "PDA", "Turing machine", "CFG"],
+    "answer": 2
+  },
+  {
+    "question": "88. The IoT protocol designed for low power devices is?",
+    "options": ["HTTP", "MQTT", "TCP", "FTP"],
+    "answer": 1
+  },
+  {
+    "question": "89. Zigbee is mainly used for?",
+    "options": ["High-speed WAN", "Short range low power communication", "Optical networks", "Hard drives"],
+    "answer": 1
+  },
+  {
+    "question": "90. Modbus is a protocol used in?",
+    "options": ["Web surfing", "Industrial automation", "Email systems", "AI search"],
+    "answer": 1
+  },
+  {
+    "question": "91. IoT middleware serves as?",
+    "options": ["Direct sensor unit", "Intermediate layer connecting devices and applications", "Cloud storage", "Operating system"],
+    "answer": 1
+  },
+  {
+    "question": "92. Cloud computing provides IoT with?",
+    "options": ["Energy control", "On-demand scalability and storage", "Manual maintenance", "Local-only access"],
+    "answer": 1
+  },
+  {
+    "question": "93. MQTT stands for?",
+    "options": ["Message Queue Telemetry Transport", "Machine Query Transfer Type", "Modular Queue Transfer Tool", "None"],
+    "answer": 0
+  },
+  {
+    "question": "94. RFID technology uses?",
+    "options": ["Optical reflection", "Radio waves", "Ultrasound", "Infrared only"],
+    "answer": 1
+  },
+  {
+    "question": "95. Two types of IoT security are?",
+    "options": ["Hardware and Software security", "Offline and Online", "Static and Dynamic", "Cloud and Edge"],
+    "answer": 0
+  },
+  {
+    "question": "96. In web servers, session management is achieved using?",
+    "options": ["Cookies or session IDs", "Firewalls", "Routers", "Switches"],
+    "answer": 0
+  },
+  {
+    "question": "97. The TCP three-way handshake steps are?",
+    "options": ["SYN, SYN-ACK, ACK", "ACK, SYN, RESET", "OPEN, DATA, CLOSE", "REQ, RES, FIN"],
+    "answer": 0
+  },
+  {
+    "question": "98. ICMP is mainly used for?",
+    "options": ["Error reporting and diagnostics", "File transfer", "Email", "Web browsing"],
+    "answer": 0
+  },
+  {
+    "question": "99. Software quality attributes include?",
+    "options": ["Reliability, maintainability, efficiency", "Syntax and indentation", "Hardware voltage", "Marketing data"],
+    "answer": 0
+  },
+  {
+    "question": "100. The main purpose of IoT security and privacy mechanisms is?",
+    "options": ["Power saving", "Protection of data and devices from attacks", "Increasing traffic", "Disable sensors"],
+    "answer": 1
+  },
+  {
+    "question": "101. The base of a hexadecimal number system is?",
+    "options": ["2", "8", "10", "16"],
+    "answer": 3
+  },
+  {
+    "question": "102. (1011)₂ equals to which decimal number?",
+    "options": ["11", "12", "13", "14"],
+    "answer": 0
+  },
+  {
+    "question": "103. Binary equivalent of (23)₁₀ is?",
+    "options": ["10111", "11000", "11011", "10110"],
+    "answer": 0
+  },
+  {
+    "question": "104. The octal representation of binary 110010 is?",
+    "options": ["62", "31", "72", "56"],
+    "answer": 0
+  },
+  {
+    "question": "105. Gray code for decimal 4 (in 3 bits) is?",
+    "options": ["100", "110", "011", "101"],
+    "answer": 1
+  },
+  {
+    "question": "106. ASCII code uses how many bits?",
+    "options": ["7", "8", "9", "16"],
+    "answer": 0
+  },
+  {
+    "question": "107. Excess-3 code for BCD 0101 is?",
+    "options": ["1000", "0010", "1010", "1100"],
+    "answer": 0
+  },
+  {
+    "question": "108. 2's complement of 1001₂ is?",
+    "options": ["0111", "1011", "1111", "1000"],
+    "answer": 1
+  },
+  {
+    "question": "109. Which Boolean operation is commutative?",
+    "options": ["AND", "OR", "Both AND and OR", "NOT"],
+    "answer": 2
+  },
+  {
+    "question": "110. According to De-Morgan's law, (AB)' = ?",
+    "options": ["A'+ B'", "A'.B'", "AB", "A'B'"],
+    "answer": 1
+  },
+  {
+    "question": "111. A OR gate followed by a NOT gate forms which logic gate?",
+    "options": ["NOR", "XNOR", "NAND", "AND"],
+    "answer": 0
+  },
+  {
+    "question": "112. NAND gate is called?",
+    "options": ["Universal gate", "Fundamental gate", "Exclusive gate", "None"],
+    "answer": 0
+  },
+  {
+    "question": "113. In SOP form, product terms are combined using?",
+    "options": ["OR operation", "AND operation", "NOT operation", "XOR"],
+    "answer": 0
+  },
+  {
+    "question": "114. K-map uses principle of?",
+    "options": ["Graph theory", "Adjacency", "Matrix algebra", "Recursion"],
+    "answer": 1
+  },
+  {
+    "question": "115. A half-adder performs?",
+    "options": ["Two-bit addition without carry input", "Subtraction", "Three-bit addition", "Logical OR"],
+    "answer": 0
+  },
+  {
+    "question": "116. Full adder has how many inputs?",
+    "options": ["2", "3", "4", "1"],
+    "answer": 1
+  },
+  {
+    "question": "117. Encoder converts?",
+    "options": ["Binary to decimal", "Decimal to binary code", "Analog to digital", "Digital to analog"],
+    "answer": 1
+  },
+  {
+    "question": "118. Decoder activates?",
+    "options": ["Only one output line for each input combination", "All output lines", "Half of outputs", "Random lines"],
+    "answer": 0
+  },
+  {
+    "question": "119. Comparator is used for?",
+    "options": ["Comparing two binary numbers", "Generating parity", "Shifting data", "Counting pulses"],
+    "answer": 0
+  },
+  {
+    "question": "120. Which memory is volatile?",
+    "options": ["ROM", "EPROM", "RAM", "EEPROM"],
+    "answer": 2
+  },
+  {
+    "question": "121. EEPROM stands for?",
+    "options": ["Electrically Erasable Programmable ROM", "Enhanced Erasable PROM", "Electronic Erase RAM", "Extended Error Program ROM"],
+    "answer": 0
+  },
+  {
+    "question": "122. A sequential circuit contains?",
+    "options": ["Combinational logic only", "Memory element", "Adder", "Decoder"],
+    "answer": 1
+  },
+  {
+    "question": "123. A D flip-flop transfers input to output?",
+    "options": ["Immediately", "At clock transition", "Randomly", "After reset"],
+    "answer": 1
+  },
+  {
+    "question": "124. JK flip-flop with J=K=1 does what?",
+    "options": ["Set", "Reset", "Toggle", "Hold"],
+    "answer": 2
+  },
+  {
+    "question": "125. In counter design, a MOD‑n counter has how many states?",
+    "options": ["n-1", "n", "2n", "n²"],
+    "answer": 1
+  },
+  {
+    "question": "126. An n-bit register can store?",
+    "options": ["n bits", "n² bits", "2n bits", "n/2 bits"],
+    "answer": 0
+  },
+  {
+    "question": "127. ADC stands for?",
+    "options": ["Analog to Digital Converter", "Access Delay Control", "Automatic Data Converter", "Analog Delay Circuit"],
+    "answer": 0
+  },
+  {
+    "question": "128. In TTL logic family, output levels are?",
+    "options": ["0-1 V logic", "0 V (low) and 5 V (high)", "±10 V", "3.3 V only"],
+    "answer": 1
+  },
+  {
+    "question": "129. CMOS technology is known for?",
+    "options": ["High power consumption", "Low power and high noise immunity", "High speed only", "Analog processing"],
+    "answer": 1
+  },
+  {
+    "question": "130. A parity bit is used for?",
+    "options": ["Flow control", "Error detection", "Routing", "Counting"],
+    "answer": 1
+  },
+  {
+    "question": "131. Hamming code can correct?",
+    "options": ["Single-bit errors", "Double-bit errors", "Burst errors", "No errors"],
+    "answer": 0
+  },
+  {
+    "question": "132. The addressing mode where operand part of instruction gives value itself is?",
+    "options": ["Immediate", "Register", "Indirect", "Indexed"],
+    "answer": 0
+  },
+  {
+    "question": "133. DRAM stores data using?",
+    "options": ["Flip-flops", "Capacitors", "Registers", "Diodes"],
+    "answer": 1
+  },
+  {
+    "question": "134. 8085 can address how many memory locations?",
+    "options": ["1024", "64K", "32K", "256K"],
+    "answer": 1
+  },
+  {
+    "question": "135. ALU performs?",
+    "options": ["Arithmetic and Logical operations", "Address translation", "Memory refresh", "Interfacing"],
+    "answer": 0
+  },
+  {
+    "question": "136. Fan-in of a logic gate means?",
+    "options": ["Number of inputs to gate", "Number of outputs", "Speed factor", "Temperature factor"],
+    "answer": 0
+  },
+  {
+    "question": "137. Array indices in C language start from?",
+    "options": ["0", "1", "-1", "Depends on compiler"],
+    "answer": 0
+  },
+  {
+    "question": "138. Recursion stops when?",
+    "options": ["Stack overflow", "Base condition true", "Loop ends", "Compiler limit reached"],
+    "answer": 1
+  },
+  {
+    "question": "139. Linked list is efficient in?",
+    "options": ["Random access", "Insertion and deletion", "Sorting", "Searching"],
+    "answer": 1
+  },
+  {
+    "question": "140. Stack follows?",
+    "options": ["FIFO", "LIFO", "LILO", "FILO only"],
+    "answer": 1
+  },
+  {
+    "question": "141. Queue insertion and removal happen at?",
+    "options": ["Same end", "Front only", "Rear and front ends", "Random position"],
+    "answer": 2
+  },
+  {
+    "question": "142. Hashing helps in?",
+    "options": ["Sorting", "Fast searching", "Compression", "Graph traversal"],
+    "answer": 1
+  },
+  {
+    "question": "143. Merge Sort is based on which principle?",
+    "options": ["Dynamic programming", "Divide and Conquer", "Greedy", "Iterative refinement"],
+    "answer": 1
+  },
+  {
+    "question": "144. Time complexity of Bubble Sort in worst case is?",
+    "options": ["O(n)", "O(nlogn)", "O(n²)", "O(logn)"],
+    "answer": 2
+  },
+  {
+    "question": "145. AVL tree maintains balance using?",
+    "options": ["Height difference ≤ 1", "Sibling order", "Rotation count", "Heap property"],
+    "answer": 0
+  },
+  {
+    "question": "146. Huffman coding technique is used for?",
+    "options": ["Encryption", "Data compression", "Sorting", "Searching"],
+    "answer": 1
+  },
+  {
+    "question": "147. Graph traversal using a queue is known as?",
+    "options": ["DFS", "BFS", "Backtracking", "Prim's search"],
+    "answer": 1
+  },
+  {
+    "question": "148. Big-O notation represents?",
+    "options": ["Exact count", "Upper bound of growth rate", "Lower bound", "Average case"],
+    "answer": 1
+  },
+  {
+    "question": "149. Recurrence T(n)=T(n/2)+c corresponds to?",
+    "options": ["Binary search", "Merge sort", "Matrix multiply", "Quick sort"],
+    "answer": 0
+  },
+  {
+    "question": "150. NP-complete problems are?",
+    "options": ["Solvable in polynomial time", "As hard as any in NP", "Trivial", "Undecidable"],
+    "answer": 1
+  }
+]

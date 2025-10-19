@@ -1,0 +1,504 @@
+[
+  {
+    "question": "1. The binary equivalent of decimal 25 is?",
+    "options": ["11001", "10101", "11100", "10011"],
+    "answer": 0
+  },
+  {
+    "question": "2. The base of octal number system is?",
+    "options": ["2", "8", "10", "16"],
+    "answer": 1
+  },
+  {
+    "question": "3. 1’s complement of 1010 is?",
+    "options": ["1010", "0101", "1001", "1111"],
+    "answer": 1
+  },
+  {
+    "question": "4. 2’s complement of 0101 is?",
+    "options": ["1010", "0110", "1111", "1000"],
+    "answer": 1
+  },
+  {
+    "question": "5. Binary 1111 equals decimal?",
+    "options": ["14", "15", "16", "17"],
+    "answer": 1
+  },
+  {
+    "question": "6. Hexadecimal number system has how many symbols?",
+    "options": ["8", "10", "12", "16"],
+    "answer": 3
+  },
+  {
+    "question": "7. ASCII code uses how many bits?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "question": "8. EBCDIC code uses?",
+    "options": ["6 bits", "7 bits", "8 bits", "9 bits"],
+    "answer": 2
+  },
+  {
+    "question": "9. Decimal 255 in hexadecimal is?",
+    "options": ["EE", "F0", "FF", "100"],
+    "answer": 2
+  },
+  {
+    "question": "10. Gray code for binary 1010 is?",
+    "options": ["1111", "1001", "1100", "1011"],
+    "answer": 1
+  },
+  {
+    "question": "11. BCD for decimal 59 is?",
+    "options": ["0101 1001", "0110 0001", "0101 0101", "1001 0101"],
+    "answer": 0
+  },
+  {
+    "question": "12. In Boolean algebra, A + A'B = ?",
+    "options": ["A + B", "A·B", "B'", "A' + B"],
+    "answer": 0
+  },
+  {
+    "question": "13. Which law states A + AB = A?",
+    "options": ["Distributive", "Absorption", "Complement", "Consensus"],
+    "answer": 1
+  },
+  {
+    "question": "14. Dual of A + 0 = A is?",
+    "options": ["A·1 = A", "A·0 = A", "A + 1 = A", "A = A"],
+    "answer": 0
+  },
+  {
+    "question": "15. (A·B)’ according to De Morgan’s law equals?",
+    "options": ["A’·B’", "A’ + B’", "AB", "A + B"],
+    "answer": 1
+  },
+  {
+    "question": "16. The universal gates are?",
+    "options": ["AND and OR", "NAND and NOR", "XOR and XNOR", "NOT and OR"],
+    "answer": 1
+  },
+  {
+    "question": "17. XOR gate outputs 1 when?",
+    "options": ["Both inputs same", "Inputs different", "Both 1", "None"],
+    "answer": 1
+  },
+  {
+    "question": "18. Number of cells in 4‑variable K‑map?",
+    "options": ["8", "12", "16", "20"],
+    "answer": 2
+  },
+  {
+    "question": "19. Simplify A + A'B.",
+    "options": ["A + B", "A·B", "B", "A' + B"],
+    "answer": 0
+  },
+  {
+    "question": "20. A half adder circuit adds?",
+    "options": ["Two bits", "Three bits", "Four bits", "One bit"],
+    "answer": 0
+  },
+  {
+    "question": "21. The output of NOR gate is 1 when?",
+    "options": ["Both inputs 0", "Any input 1", "Both 1", "Inputs unequal"],
+    "answer": 0
+  },
+  {
+    "question": "22. Decoder converts?",
+    "options": ["Binary input to one active output", "Decimal to binary", "Binary to octal", "Binary to hexadecimal"],
+    "answer": 0
+  },
+  {
+    "question": "23. Function of a multiplexer is to?",
+    "options": ["Select one input from many", "Decode binary numbers", "Encode signals", "Count pulses"],
+    "answer": 0
+  },
+  {
+    "question": "24. Comparator compares?",
+    "options": ["Analog signals", "Two binary numbers", "Memory cells", "Registers"],
+    "answer": 1
+  },
+  {
+    "question": "25. Parity generator helps in?",
+    "options": ["Code conversion", "Error detection", "Signal amplification", "Decoding"],
+    "answer": 1
+  },
+  {
+    "question": "26. RAM stands for?",
+    "options": ["Read And Modify", "Random Access Memory", "Ready Application Memory", "Remote Access Module"],
+    "answer": 1
+  },
+  {
+    "question": "27. ROM stores?",
+    "options": ["Volatile data", "Permanent data", "Temporary data", "Cache only"],
+    "answer": 1
+  },
+  {
+    "question": "28. Which memory is programmable and erasable with UV light?",
+    "options": ["EPROM", "EEPROM", "SRAM", "DRAM"],
+    "answer": 0
+  },
+  {
+    "question": "29. EEPROM can be erased using?",
+    "options": ["UV light", "Electric signals", "Magnetic field", "Mechanical switch"],
+    "answer": 1
+  },
+  {
+    "question": "30. PLD stands for?",
+    "options": ["Programmable Logic Device", "Programmable Logic Disk", "Primary Logic Device", "Programmable Linear Device"],
+    "answer": 0
+  },
+  {
+    "question": "31. SR flip‑flop has how many inputs?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "question": "32. JK flip‑flop avoids?",
+    "options": ["Race around condition", "Propagation delay", "Setup time", "Power loss"],
+    "answer": 0
+  },
+  {
+    "question": "33. D flip‑flop is known as?",
+    "options": ["Data or Delay flip‑flop", "Difference flip‑flop", "Doubled flip‑flop", "Digital flip‑flop"],
+    "answer": 0
+  },
+  {
+    "question": "34. T flip‑flop toggles when?",
+    "options": ["T = 0", "T = 1", "Trigger = 0", "Trigger = 2"],
+    "answer": 1
+  },
+  {
+    "question": "35. A register stores?",
+    "options": ["Single bit", "Group of bits", "Only instructions", "Program counter"],
+    "answer": 1
+  },
+  {
+    "question": "36. The output of a mod‑10 counter repeats after?",
+    "options": ["8 states", "9 states", "10 states", "12 states"],
+    "answer": 2
+  },
+  {
+    "question": "37. State diagrams represent?",
+    "options": ["Sequential circuit behavior", "Combinational logic", "Microprocessor pins", "Software flow chart"],
+    "answer": 0
+  },
+  {
+    "question": "38. Digital‑to‑analog converter stands for?",
+    "options": ["DAC", "ADC", "PLA", "DCA"],
+    "answer": 0
+  },
+  {
+    "question": "39. TTL logic family uses which transistor type?",
+    "options": ["MOSFET", "BJT", "JFET", "CMOS"],
+    "answer": 1
+  },
+  {
+    "question": "40. CMOS offers?",
+    "options": ["Low power consumption", "High power", "Low noise immunity", "Analog design"],
+    "answer": 0
+  },
+  {
+    "question": "41. Parity bit detects?",
+    "options": ["Single‑bit error", "Double‑bit error", "All errors", "No errors"],
+    "answer": 0
+  },
+  {
+    "question": "42. Hamming code corrects up to?",
+    "options": ["0 bit", "1 bit", "2 bits", "3 bits"],
+    "answer": 1
+  },
+  {
+    "question": "43. In microprocessor addressing, immediate mode uses?",
+    "options": ["Constant operand value in instruction", "Register address", "Memory address", "Indirect address"],
+    "answer": 0
+  },
+  {
+    "question": "44. DRAM requires?",
+    "options": ["Flip‑flops", "Refresh cycles", "No clock", "EPROM cells"],
+    "answer": 1
+  },
+  {
+    "question": "45. In a 16‑bit address bus, total addressable memory locations are?",
+    "options": ["64 K", "16 K", "32 K", "128 K"],
+    "answer": 0
+  },
+  {
+    "question": "46. Microcontroller differs from microprocessor by having?",
+    "options": ["No memory", "Built‑in memory and I/O ports", "Only ALU", "Higher clock only"],
+    "answer": 1
+  },
+  {
+    "question": "47. Algorithm complexity measures?",
+    "options": ["Hardware resources", "Time and space requirements", "Program length", "Variables"],
+    "answer": 1
+  },
+  {
+    "question": "48. Binary search requires?",
+    "options": ["Sorted list", "Unsorted list", "Queue", "Linked list only"],
+    "answer": 0
+  },
+  {
+    "question": "49. The best case of linear search occurs when?",
+    "options": ["Item found at end", "Item found at beginning", "Item not found", "Middle position"],
+    "answer": 1
+  },
+  {
+    "question": "50. Bubble sort has worst‑case complexity of?",
+    "options": ["O(n)", "O(n log n)", "O(n²)", "O(log n)"],
+    "answer": 2
+  },
+
+  {
+    "question": "51. Merge sort follows which algorithmic paradigm?",
+    "options": ["Greedy", "Divide and Conquer", "Dynamic Programming", "Backtracking"],
+    "answer": 1
+  },
+  {
+    "question": "52. Quick sort selects a pivot to?",
+    "options": ["Divide array and sort recursively", "Merge lists", "Swap only last element", "Build a heap"],
+    "answer": 0
+  },
+  {
+    "question": "53. Big‑O measures?",
+    "options": ["Average complexity", "Upper bound of growth rate", "Exact time", "Best case"],
+    "answer": 1
+  },
+  {
+    "question": "54. The complexity of binary search is?",
+    "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "55. Insertion sort is efficient for?",
+    "options": ["Large data sets", "Small or nearly sorted arrays", "Linked lists only", "Random data"],
+    "answer": 1
+  },
+  {
+    "question": "56. Stack overflow occurs when?",
+    "options": ["Stack empty", "Stack full and push attempted", "Pop from empty stack", "Index negative"],
+    "answer": 1
+  },
+  {
+    "question": "57. Queue follows which discipline?",
+    "options": ["LIFO", "FIFO", "Priority", "Circular"],
+    "answer": 1
+  },
+  {
+    "question": "58. Circular queue helps in?",
+    "options": ["Efficient memory utilization", "Sorting", "Searching", "Linked traversal"],
+    "answer": 0
+  },
+  {
+    "question": "59. Hash table handles collisions using?",
+    "options": ["Binary search", "Re‑hashing or chaining", "Sorting", "Indexing"],
+    "answer": 1
+  },
+  {
+    "question": "60. Recursion uses which data structure internally?",
+    "options": ["Queue", "Stack", "Array", "Graph"],
+    "answer": 1
+  },
+  {
+    "question": "61. A binary tree with n nodes has how many edges?",
+    "options": ["n", "n‑1", "n+1", "2n"],
+    "answer": 1
+  },
+  {
+    "question": "62. In a binary search tree, inorder traversal produces?",
+    "options": ["Preorder sequence", "Postorder sequence", "Sorted order", "Reverse order"],
+    "answer": 2
+  },
+  {
+    "question": "63. Height of an AVL tree with single node is?",
+    "options": ["0", "1", "2", "Undefined"],
+    "answer": 0
+  },
+  {
+    "question": "64. B‑tree is mainly used in?",
+    "options": ["Compilers", "Databases and file systems", "Network routing", "Image processing"],
+    "answer": 1
+  },
+  {
+    "question": "65. Huffman coding is a type of?",
+    "options": ["Encryption", "Lossless compression", "Lossy compression", "Sorting"],
+    "answer": 1
+  },
+  {
+    "question": "66. Graph traversal using stack is?",
+    "options": ["BFS", "DFS", "Topological sort", "Prim’s"],
+    "answer": 1
+  },
+  {
+    "question": "67. Dijkstra’s algorithm finds?",
+    "options": ["Shortest paths from a source", "Minimum spanning tree", "Topological order", "Strong components"],
+    "answer": 0
+  },
+  {
+    "question": "68. Kruskal’s algorithm is based on?",
+    "options": ["Dynamic programming", "Greedy approach", "Divide & Conquer", "Backtracking"],
+    "answer": 1
+  },
+  {
+    "question": "69. A finite automaton accepts which type of language?",
+    "options": ["Regular", "Context‑free", "Context‑sensitive", "Recursive"],
+    "answer": 0
+  },
+  {
+    "question": "70. An NP‑complete problem is both?",
+    "options": ["In P and NP", "NP‑hard and in NP", "Undecidable", "Trivial"],
+    "answer": 1
+  },
+  {
+    "question": "71. CPU stands for?",
+    "options": ["Central Processing Unit", "Compute Power Unit", "Control Processing Utility", "Core Program Unit"],
+    "answer": 0
+  },
+  {
+    "question": "72. ALU performs?",
+    "options": ["Arithmetic and logical operations", "Only addition", "Memory management", "Input control"],
+    "answer": 0
+  },
+  {
+    "question": "73. Control unit in CPU coordinates?",
+    "options": ["ALU operations", "Input/Output", "All CPU activities", "Memory refresh"],
+    "answer": 2
+  },
+  {
+    "question": "74. Addressing mode using value in register as operand address is?",
+    "options": ["Immediate", "Register indirect", "Direct", "Indexed"],
+    "answer": 1
+  },
+  {
+    "question": "75. Cache memory works on the principle of?",
+    "options": ["Program counter", "Locality of reference", "Paging", "Interrupt"],
+    "answer": 1
+  },
+  {
+    "question": "76. SRAM uses?",
+    "options": ["Capacitor storage", "Flip‑flops", "EEPROM cells", "Disks"],
+    "answer": 1
+  },
+  {
+    "question": "77. The pipeline improves?",
+    "options": ["Latency", "Throughput", "Power", "Memory size"],
+    "answer": 1
+  },
+  {
+    "question": "78. In microprocessor, instruction MOV A,B does?",
+    "options": ["Moves data from B to A", "A to B", "Adds A and B", "None"],
+    "answer": 0
+  },
+  {
+    "question": "79. Interrupt is?",
+    "options": ["External signal altering program flow", "Loop", "Conditional jump", "Cache signal"],
+    "answer": 0
+  },
+  {
+    "question": "80. Parallel adders speed up addition by using?",
+    "options": ["Carry look‑ahead logic", "Serial shifts", "Cascading counters", "Parity bits"],
+    "answer": 0
+  },
+  {
+    "question": "81. Error detection is achieved by?",
+    "options": ["Parity bits", "Registers", "Flip‑flops", "Bus"],
+    "answer": 0
+  },
+  {
+    "question": "82. Checksum technique is used in?",
+    "options": ["Disk formatting", "Data transmission error checking", "Binary addition", "File encryption"],
+    "answer": 1
+  },
+  {
+    "question": "83. ASCII code range is?",
+    "options": ["0–63", "0–127", "0–255", "0–1023"],
+    "answer": 1
+  },
+  {
+    "question": "84. In 8085 microprocessor, the flag register has?",
+    "options": ["8 bits", "10 bits", "5 bits used", "6 bits used"],
+    "answer": 2
+  },
+  {
+    "question": "85. The instruction set of 8085 contains?",
+    "options": ["49", "74", "246", "256"],
+    "answer": 3
+  },
+  {
+    "question": "86. The stack pointer points to?",
+    "options": ["Top of stack", "Bottom of stack", "Base address of memory", "Program counter"],
+    "answer": 0
+  },
+  {
+    "question": "87. Array traversal has time complexity?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "answer": 1
+  },
+  {
+    "question": "88. Sparse matrix stores only?",
+    "options": ["Zero values", "Non‑zero elements", "Negative numbers", "All entries"],
+    "answer": 1
+  },
+  {
+    "question": "89. Backtracking is used in?",
+    "options": ["Sorting", "Constraint satisfaction and puzzles", "Arithmetic", "Memory refresh"],
+    "answer": 1
+  },
+  {
+    "question": "90. Polynomial stored using linked list makes?",
+    "options": ["Evaluation easy", "Insertion & deletion efficient", "Search easy", "Sorting automatic"],
+    "answer": 1
+  },
+  {
+    "question": "91. Postfix expression avoids?",
+    "options": ["Parentheses", "Operator", "Operand", "Stack"],
+    "answer": 0
+  },
+  {
+    "question": "92. To evaluate postfix expression we use?",
+    "options": ["Queue", "Stack", "Tree", "Array"],
+    "answer": 1
+  },
+  {
+    "question": "93. Priority queue can be implemented using?",
+    "options": ["Stack", "Linked list", "Heap", "Array"],
+    "answer": 2
+  },
+  {
+    "question": "94. Binary heap is used in?",
+    "options": ["Merge sort", "Heap sort", "Quick sort", "Counting sort"],
+    "answer": 1
+  },
+  {
+    "question": "95. Counting sort works well when?",
+    "options": ["Input numbers small range", "Numbers large range", "Strings sorting", "Floating data"],
+    "answer": 0
+  },
+  {
+    "question": "96. DFS traversal in tree is similar to?",
+    "options": ["Stack behavior", "Queue behavior", "Random", "Hash"],
+    "answer": 0
+  },
+  {
+    "question": "97. BFS traversal uses which data structure?",
+    "options": ["Stack", "Queue", "Heap", "Deque"],
+    "answer": 1
+  },
+  {
+    "question": "98. Breadth of a binary tree is?",
+    "options": ["Maximum number of nodes at any level", "Height", "Depth", "Size"],
+    "answer": 0
+  },
+  {
+    "question": "99. Time complexity of inserting into balanced BST is?",
+    "options": ["O(log n)", "O(n)", "O(1)", "O(n log n)"],
+    "answer": 0
+  },
+  {
+    "question": "100. Dynamic programming solves problems by?",
+    "options": ["Overlapping subproblems", "Random attempts", "Greedy steps", "Divide only"],
+    "answer": 0
+  }
+
+]

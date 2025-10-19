@@ -1,0 +1,754 @@
+[
+  {
+    "question": "1. The binary system uses base?",
+    "options": ["2", "8", "10", "16"],
+    "answer": 0
+  },
+  {
+    "question": "2. Which device is both input and output?",
+    "options": ["Monitor", "Printer", "Touch screen", "Scanner"],
+    "answer": 2
+  },
+  {
+    "question": "3. The full form of ICT is?",
+    "options": ["Information and Communication Technology", "International Computer Training", "Internet Communication Technique", "Integrated Computing Theory"],
+    "answer": 0
+  },
+  {
+    "question": "4. The brain of the computer is?",
+    "options": ["Memory", "ALU", "CPU", "Monitor"],
+    "answer": 2
+  },
+  {
+    "question": "5. One kilobyte equals?",
+    "options": ["100 bytes", "512 bytes", "1024 bytes", "1000 bytes"],
+    "answer": 2
+  },
+  {
+    "question": "6. The 1’s complement of 1101 is?",
+    "options": ["0010", "0001", "1010", "0011"],
+    "answer": 0
+  },
+  {
+    "question": "7. In MS‑Word, Ctrl + S is used to?",
+    "options": ["Save document", "Open file", "Undo action", "Print file"],
+    "answer": 0
+  },
+  {
+    "question": "8. Which memory is permanent in nature?",
+    "options": ["RAM", "ROM", "Cache", "Register"],
+    "answer": 1
+  },
+  {
+    "question": "9. The smallest unit of information is?",
+    "options": ["Byte", "Bit", "Nibble", "Word"],
+    "answer": 1
+  },
+  {
+    "question": "10. HTML is used to design?",
+    "options": ["Desktop apps", "Web pages", "Database", "Operating system"],
+    "answer": 1
+  },
+  {
+    "question": "11. The main function of an operating system is?",
+    "options": ["Arithmetic computation", "Resource management", "Data transmission", "Web hosting"],
+    "answer": 1
+  },
+  {
+    "question": "12. Primary key in database provides?",
+    "options": ["Sort order", "Uniqueness of records", "Foreign reference", "Duplication of tuples"],
+    "answer": 1
+  },
+  {
+    "question": "13. Which network topology is most fault‑tolerant?",
+    "options": ["Ring", "Star", "Bus", "Mesh"],
+    "answer": 3
+  },
+  {
+    "question": "14. Router operates at which OSI layer?",
+    "options": ["Data link", "Network", "Transport", "Session"],
+    "answer": 1
+  },
+  {
+    "question": "15. The shortcut key to paste copied text is?",
+    "options": ["Ctrl + C", "Ctrl + X", "Ctrl + V", "Ctrl + Z"],
+    "answer": 2
+  },
+  {
+    "question": "16. C language was developed by?",
+    "options": ["James Gosling", "Dennis Ritchie", "Tim Berners‑Lee", "Bjarne Stroustrup"],
+    "answer": 1
+  },
+  {
+    "question": "17. In teaching, formative evaluation is done?",
+    "options": ["At the end of course", "During the course for feedback", "For certification", "For ranking students"],
+    "answer": 1
+  },
+  {
+    "question": "18. Bloom’s taxonomy level ‘analysis’ involves?",
+    "options": ["Remembering facts", "Breaking information into parts", "Applying formulas", "Creating new work"],
+    "answer": 1
+  },
+  {
+    "question": "19. In Structured Programming, control constructs are?",
+    "options": ["Sequence, selection, iteration", "Goto, label, break", "Array, function, pointer", "If, for, while only"],
+    "answer": 0
+  },
+  {
+    "question": "20. A stack works on which principle?",
+    "options": ["FIFO", "LIFO", "Random", "Priority"],
+    "answer": 1
+  },
+  {
+    "question": "21. The term algorithm means?",
+    "options": ["Program code", "Step‑by‑step procedure to solve problem", "Flowchart", "Looping structure"],
+    "answer": 1
+  },
+  {
+    "question": "22. In OOP, Encapsulation means?",
+    "options": ["Binding data and functions in one unit", "Using multiple inheritance", "Code reuse only", "None"],
+    "answer": 0
+  },
+  {
+    "question": "23. A variable declared inside a function in C has scope?",
+    "options": ["Global", "File", "Local", "Dynamic"],
+    "answer": 2
+  },
+  {
+    "question": "24. The complexity of binary search for ‘n’ elements is?",
+    "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "25. Which SQL statement is used to extract data from database?",
+    "options": ["GET", "SELECT", "READ", "EXTRACT"],
+    "answer": 1
+  },
+  {
+    "question": "26. Firewall in network security acts as?",
+    "options": ["A packet scanner and filter", "Database engine", "Mail client", "Protocol converter"],
+    "answer": 0
+  },
+  {
+    "question": "27. IoT stands for?",
+    "options": ["Input‑output technology", "Internet of Things", "Internal operation tool", "Integrated object topology"],
+    "answer": 1
+  },
+  {
+    "question": "28. DNS translates?",
+    "options": ["Domain names to IP addresses", "IP addresses to MAC", "URL to port", "Email to name"],
+    "answer": 0
+  },
+  {
+    "question": "29. Artificial Intelligence aims to?",
+    "options": ["Make machines think and learn like humans", "Only automate typing", "Create hardware chips", "Store large data"],
+    "answer": 0
+  },
+  {
+    "question": "30. A compiler converts?",
+    "options": ["Source code to object code", "Binary to text", "Code to HTML", "Assembly to hex only"],
+    "answer": 0
+  },
+  {
+    "question": "31. RAM means?",
+    "options": ["Read Access Memory", "Random Access Memory", "Rapid Access Module", "Run Active Memory"],
+    "answer": 1
+  },
+  {
+    "question": "32. Open‑source software means?",
+    "options": ["Free internet use only", "Source code available for modification", "Licensed to one user", "Closed binary form"],
+    "answer": 1
+  },
+  {
+    "question": "33. The smallest full‑featured language of HTML family for web layout is?",
+    "options": ["XML", "HTML5", "CSS", "SGML"],
+    "answer": 1
+  },
+  {
+    "question": "34. Bluetooth works in frequency range of?",
+    "options": ["2.4 GHz ISM band", "5 GHz", "900 MHz", "1 GHz"],
+    "answer": 0
+  },
+  {
+    "question": "35. Gateway operates at which OSI layers?",
+    "options": ["Network and above", "Physical only", "Data‑link", "None"],
+    "answer": 0
+  },
+  {
+    "question": "36. In PowerPoint, transition refers to?",
+    "options": ["Effect between slides", "Text animation", "Slide design", "Background image"],
+    "answer": 0
+  },
+  {
+    "question": "37. Word processor feature to find and replace is located in?",
+    "options": ["Insert menu", "Edit menu", "View menu", "Format menu"],
+    "answer": 1
+  },
+  {
+    "question": "38. In Excel, formula starts with?",
+    "options": ["#", "=", "+", "$"],
+    "answer": 1
+  },
+  {
+    "question": "39. The best method to teach computer programming to school students is?",
+    "options": ["Lecture only", "Hands‑on learning with examples", "Reading theory books", "Group discussion only"],
+    "answer": 1
+  },
+  {
+    "question": "40. The most authentic open educational resource repository is?",
+    "options": ["Wikipedia", "SWAYAM", "Facebook", "Reddit"],
+    "answer": 1
+  },
+  {
+    "question": "41. ICT integration in teaching improves?",
+    "options": ["Student engagement and interactivity", "Only cost", "Teacher stress", "Exam difficulty"],
+    "answer": 0
+  },
+  {
+    "question": "42. In online classes, synchronous learning means?",
+    "options": ["Students learn anytime", "Real‑time live interaction", "Recorded lectures", "Self‑paced modules"],
+    "answer": 1
+  },
+  {
+    "question": "43. Constructivist teaching emphasizes?",
+    "options": ["Learner building own knowledge", "Teacher delivering facts", "Drill practice", "Memorization"],
+    "answer": 0
+  },
+  {
+    "question": "44. The most effective presentation software component for visual learning is?",
+    "options": ["Text only", "Charts, audio and video", "Links", "Plain slides"],
+    "answer": 1
+  },
+  {
+    "question": "45. Cloud storage examples are?",
+    "options": ["Google Drive, Dropbox", "DVD, CD", "USB, SSD", "BIOS chip"],
+    "answer": 0
+  },
+  {
+    "question": "46. The expansion of URL is?",
+    "options": ["Uniform Resource Locator", "Universal Record Link", "Unique Reference Line", "Uniform Routing List"],
+    "answer": 0
+  },
+  {
+    "question": "47. The pedagogy focused on ‘learning by doing’ was promoted by?",
+    "options": ["Jean Piaget", "John Dewey", "Skinner", "Bruner"],
+    "answer": 1
+  },
+  {
+    "question": "48. During demonstrations, teachers primarily use?",
+    "options": ["Project method", "Lecture method", "Demonstrative method", "Drill method"],
+    "answer": 2
+  },
+  {
+    "question": "49. In spreadsheet, absolute reference is represented as?",
+    "options": ["A1", "$A$1", "#A#1", "A_1"],
+    "answer": 1
+  },
+  {
+    "question": "50. Digital classroom assessment tools include?",
+    "options": ["Google Forms, Kahoot!, Quizizz", "WordPad only", "Notepad only", "Manual exams only"],
+    "answer": 0
+  },
+
+  {
+    "question": "51. The hexadecimal representation of binary 1101110 is?",
+    "options": ["6E", "76", "7E", "5E"],
+    "answer": 0
+  },
+  {
+    "question": "52. Which unit of computer carries out calculations and logical operations?",
+    "options": ["Control Unit", "Memory Unit", "ALU", "Decoder"],
+    "answer": 2
+  },
+  {
+    "question": "53. An example of secondary memory is?",
+    "options": ["RAM", "ROM", "CD-ROM", "Cache"],
+    "answer": 2
+  },
+  {
+    "question": "54. Which logic gate is called the 'universal gate'?",
+    "options": ["AND", "OR", "NAND", "XOR"],
+    "answer": 2
+  },
+  {
+    "question": "55. The process of starting a computer is called?",
+    "options": ["Shut down", "Booting", "Compiling", "Executing"],
+    "answer": 1
+  },
+  {
+    "question": "56. Operating system acts as?",
+    "options": ["User software", "Interface between user and hardware", "Hardware device", "Programming language"],
+    "answer": 1
+  },
+  {
+    "question": "57. Multiprogramming increases?",
+    "options": ["CPU utilization", "Memory waste", "I/O speed", "Code size"],
+    "answer": 0
+  },
+  {
+    "question": "58. Deadlock can be avoided by?",
+    "options": ["Hold and wait", "Circular wait", "Resources ordering", "Mutual exclusion"],
+    "answer": 2
+  },
+  {
+    "question": "59. The ready queue contains processes that are?",
+    "options": ["Blocked", "Running", "Ready for CPU execution", "Terminated"],
+    "answer": 2
+  },
+  {
+    "question": "60. Virtual memory provides an illusion of?",
+    "options": ["Multiple CPUs", "Larger main memory", "Faster cache", "Hard disk"],
+    "answer": 1
+  },
+  {
+    "question": "61. A table in database is also known as?",
+    "options": ["Tuple", "Relation", "Attribute", "View"],
+    "answer": 1
+  },
+  {
+    "question": "62. Which command removes a table from database?",
+    "options": ["DELETE", "DROP", "CLEAR", "REMOVE"],
+    "answer": 1
+  },
+  {
+    "question": "63. 3NF removes?",
+    "options": ["Partial dependency", "Transitive dependency", "Derived attribute", "Multivalued dependency"],
+    "answer": 1
+  },
+  {
+    "question": "64. Which SQL clause groups rows?",
+    "options": ["ORDER BY", "GROUP BY", "HAVING", "WHERE"],
+    "answer": 1
+  },
+  {
+    "question": "65. Foreign key is used for?",
+    "options": ["Referential integrity", "Entity integrity", "Domain constraint", "Trigger"],
+    "answer": 0
+  },
+  {
+    "question": "66. Data transmission in both directions but one at a time is?",
+    "options": ["Simplex", "Half duplex", "Full duplex", "Multiplex"],
+    "answer": 1
+  },
+  {
+    "question": "67. In OSI model, routing is performed at which layer?",
+    "options": ["Data‑link", "Network", "Transport", "Session"],
+    "answer": 1
+  },
+  {
+    "question": "68. IP address 127.0.0.1 refers to?",
+    "options": ["Gateway", "Host", "Loopback", "Broadcast"],
+    "answer": 2
+  },
+  {
+    "question": "69. Protocol used to send emails is?",
+    "options": ["SMTP", "POP3", "IMAP", "FTP"],
+    "answer": 0
+  },
+  {
+    "question": "70. HTTP operates on default port?",
+    "options": ["20", "23", "80", "110"],
+    "answer": 2
+  },
+  {
+    "question": "71. LAN stands for?",
+    "options": ["Local Access Network", "Local Area Network", "Long Area Network", "Limited Area Node"],
+    "answer": 1
+  },
+  {
+    "question": "72. In OOP, inheritance is used for?",
+    "options": ["Code reusability", "Data hiding", "Abstraction", "Compilation"],
+    "answer": 0
+  },
+  {
+    "question": "73. Encapsulation provides?",
+    "options": ["Binding of data and methods", "Multiple inheritance", "Polymorphism", "Operator overloading"],
+    "answer": 0
+  },
+  {
+    "question": "74. A constructor is used to?",
+    "options": ["Destroy objects", "Initialize objects", "Handle exceptions", "Convert types"],
+    "answer": 1
+  },
+  {
+    "question": "75. HTML stands for?",
+    "options": ["Hyper Text Markup Language", "High Transfer Machine Language", "Hyper Transfer Management Language", "Home Tool Markup Language"],
+    "answer": 0
+  },
+  {
+    "question": "76. CSS is used for?",
+    "options": ["Styling web pages", "Database query", "Server‑side scripting", "Encryption"],
+    "answer": 0
+  },
+  {
+    "question": "77. JavaScript runs on?",
+    "options": ["Server", "Browser client side", "Compiler", "Database"],
+    "answer": 1
+  },
+  {
+    "question": "78. XML stands for?",
+    "options": ["Extra Markup Language", "Extensible Markup Language", "Executable Meta Language", "Extended Machine Logic"],
+    "answer": 1
+  },
+  {
+    "question": "79. AI stands for?",
+    "options": ["Automated Interaction", "Artificial Intelligence", "Advanced Interface", "Arithmetic Integration"],
+    "answer": 1
+  },
+  {
+    "question": "80. Machine learning enables computers to?",
+    "options": ["Learn from data and improve", "Perform I/O only", "Compute arithmetic quickly", "Forget previous data"],
+    "answer": 0
+  },
+  {
+    "question": "81. Inference process in expert systems uses?",
+    "options": ["Knowledge base and rules", "Database only", "Neural model", "Search tree only"],
+    "answer": 0
+  },
+  {
+    "question": "82. A teacher evaluating students by continuous small tests uses?",
+    "options": ["Summative evaluation", "Formative evaluation", "Diagnostic test", "Interview"],
+    "answer": 1
+  },
+  {
+    "question": "83. Constructivist approach stresses?",
+    "options": ["Learner builds own understanding", "Teacher writes notes", "Memorization", "Drill practice"],
+    "answer": 0
+  },
+  {
+    "question": "84. In Bloom’s taxonomy, applying knowledge belongs to which level?",
+    "options": ["Remember", "Apply", "Analyze", "Create"],
+    "answer": 1
+  },
+  {
+    "question": "85. Pedagogy means?",
+    "options": ["Method and practice of teaching", "Subject content", "Examination", "Evaluation result"],
+    "answer": 0
+  },
+  {
+    "question": "86. ICT integration helps teachers to?",
+    "options": ["Increase engagement and interactivity", "Replace physical class", "Avoid teaching", "Add workload only"],
+    "answer": 0
+  },
+  {
+    "question": "87. Cloud storage examples include?",
+    "options": ["Google Drive", "Hard disk", "CD‑ROM", "Register memory"],
+    "answer": 0
+  },
+  {
+    "question": "88. Online meetings use which type of communication?",
+    "options": ["Asynchronous", "Synchronous", "Parallel", "Serial"],
+    "answer": 1
+  },
+  {
+    "question": "89. Network security goal ‘Confidentiality’ ensures?",
+    "options": ["Only authorized users access data", "Data available always", "No losses", "Instant response"],
+    "answer": 0
+  },
+  {
+    "question": "90. Database transaction rollback is performed to?",
+    "options": ["Undo uncommitted changes", "Redo operations", "Restart DBMS", "Repair hardware"],
+    "answer": 0
+  },
+  {
+    "question": "91. Compiler converts source code into?",
+    "options": ["Machine code", "Assembly", "Byte code only", "HTML"],
+    "answer": 0
+  },
+  {
+    "question": "92. Flowchart uses which symbol for decision?",
+    "options": ["Rectangle", "Diamond", "Parallelogram", "Circle"],
+    "answer": 1
+  },
+  {
+    "question": "93. The best method to teach algorithms is?",
+    "options": ["Flowchart and pseudo‑code", "Reading theory only", "Copying code", "Listening lecture only"],
+    "answer": 0
+  },
+  {
+    "question": "94. Multimedia lessons combine?",
+    "options": ["Text, images, audio and video", "Text only", "Audio only", "Graphics only"],
+    "answer": 0
+  },
+  {
+    "question": "95. URL stands for?",
+    "options": ["Uniform Resource Locator", "Universal Reference Link", "Unified Routing Line", "Unique Record Locator"],
+    "answer": 0
+  },
+  {
+    "question": "96. e‑Learning platforms examples are?",
+    "options": ["SWAYAM, NPTEL", "MS‑Word, Excel", "Windows OS", "Printers"],
+    "answer": 0
+  },
+  {
+    "question": "97. Computer viruses can be prevented using?",
+    "options": ["Antivirus software", "Device drivers", "Debuggers", "Compilers"],
+    "answer": 0
+  },
+  {
+    "question": "98. In Word processor, shortcut for undo is?",
+    "options": ["Ctrl + A", "Ctrl + Z", "Ctrl + Y", "Ctrl + X"],
+    "answer": 1
+  },
+  {
+    "question": "99. In Excel, the formula to add cells A1 to A5 is?",
+    "options": ["=SUM(A1:A5)", "=ADD(A1:A5)", "=TOTAL(A1:A5)", "=A1+A5"],
+    "answer": 0
+  },
+  {
+    "question": "100. The main objective of evaluation in teaching–learning process is?",
+    "options": ["Assess learner progress and improve teaching", "Assign grades only", "Compare teachers", "Complete syllabus"],
+    "answer": 0
+  },
+
+  {
+    "question": "101. In binary arithmetic, 1101 + 1010 equals?",
+    "options": ["10111", "10101", "10011", "11111"],
+    "answer": 0
+  },
+  {
+    "question": "102. Boolean equation A·(B + C) equals?",
+    "options": ["AB + AC", "A + BC", "A + B + C", "None"],
+    "answer": 0
+  },
+  {
+    "question": "103. Truth table shows?",
+    "options": ["Input-output relation of logic function", "Memory size", "CPU register order", "Bus width"],
+    "answer": 0
+  },
+  {
+    "question": "104. The symbol ( + ) in Boolean algebra indicates?",
+    "options": ["AND", "OR", "NOT", "XOR"],
+    "answer": 1
+  },
+  {
+    "question": "105. Memory that can be erased by UV light is?",
+    "options": ["EPROM", "EEPROM", "RAM", "ROM"],
+    "answer": 0
+  },
+  {
+    "question": "106. Flip‑flop is a basic element of?",
+    "options": ["Sequential circuits", "Combinational circuits", "Adders", "Registers only"],
+    "answer": 0
+  },
+  {
+    "question": "107. Counter is a sequential circuit used for?",
+    "options": ["Arithmetic operations", "Counting pulses", "Amplification", "Decoding"],
+    "answer": 1
+  },
+  {
+    "question": "108. In microprocessor, program counter holds?",
+    "options": ["Opcode", "Address of next instruction", "Operands", "Flag bits"],
+    "answer": 1
+  },
+  {
+    "question": "109. The function of ALU is to?",
+    "options": ["Perform arithmetic and logical operations", "Store data", "Control input devices", "Decode instructions"],
+    "answer": 0
+  },
+  {
+    "question": "110. Address location capacity of 16‑bit address bus is?",
+    "options": ["32 K", "64 K", "128 K", "256 K"],
+    "answer": 1
+  },
+  {
+    "question": "111. Operating system allocates CPU using?",
+    "options": ["Scheduling algorithms", "Paging", "Mapping", "Indexing"],
+    "answer": 0
+  },
+  {
+    "question": "112. Round Robin scheduling is preferred in?",
+    "options": ["Real‑time", "Time‑sharing systems", "Batch", "Distributed"],
+    "answer": 1
+  },
+  {
+    "question": "113. Context switch occurs when?",
+    "options": ["Process changes state", "File closed", "Stack empty", "Cache miss"],
+    "answer": 0
+  },
+  {
+    "question": "114. A directory structure that looks like tree is used in?",
+    "options": ["File systems", "Memory allocation", "CPU scheduling", "Networks"],
+    "answer": 0
+  },
+  {
+    "question": "115. Deadlock detection algorithms use?",
+    "options": ["Resource allocation graphs", "Paging table", "PCB list", "Scheduling queue"],
+    "answer": 0
+  },
+  {
+    "question": "116. The DBMS component responsible for query execution is?",
+    "options": ["Query processor", "DDL compiler", "Data dictionary", "Transaction manager"],
+    "answer": 0
+  },
+  {
+    "question": "117. In relational algebra, selection is represented by?",
+    "options": ["π", "σ", "×", "ρ"],
+    "answer": 1
+  },
+  {
+    "question": "118. Relationships between tables are established through?",
+    "options": ["Primary and foreign keys", "Indexes", "Views", "Triggers"],
+    "answer": 0
+  },
+  {
+    "question": "119. 1NF eliminates?",
+    "options": ["Multivalued attributes", "Partial dependency", "Transitive dependency", "Redundant rows"],
+    "answer": 0
+  },
+  {
+    "question": "120. A transaction that reads uncommitted data faces?",
+    "options": ["Dirty read", "Lost update", "Phantom", "Deadlock"],
+    "answer": 0
+  },
+  {
+    "question": "121. Network topology with a single backbone cable is?",
+    "options": ["Star", "Bus", "Ring", "Mesh"],
+    "answer": 1
+  },
+  {
+    "question": "122. The most common medium for LAN is?",
+    "options": ["Coaxial or twisted‑pair cable", "Fiber only", "Wireless only", "Satellite"],
+    "answer": 0
+  },
+  {
+    "question": "123. Which protocol provides reliable data transfer?",
+    "options": ["TCP", "UDP", "IP", "ARP"],
+    "answer": 0
+  },
+  {
+    "question": "124. The default subnet mask of class C IP is?",
+    "options": ["255.0.0.0", "255.255.0.0", "255.255.255.0", "255.255.255.255"],
+    "answer": 2
+  },
+  {
+    "question": "125. When data is transmitted in both directions simultaneously, mode is?",
+    "options": ["Simplex", "Half‑duplex", "Full‑duplex", "Serial"],
+    "answer": 2
+  },
+  {
+    "question": "126. SMTP, POP3, and IMAP belong to which layer?",
+    "options": ["Network", "Transport", "Application", "Data link"],
+    "answer": 2
+  },
+  {
+    "question": "127. DNS is used to translate?",
+    "options": ["Domain names to IP addresses", "MAC to IP", "Protocol to port", "User to password"],
+    "answer": 0
+  },
+  {
+    "question": "128. Firewall filters packets based on?",
+    "options": ["Headers and policies", "Content compression", "DNS mapping", "Encryption keys"],
+    "answer": 0
+  },
+  {
+    "question": "129. OSI model has how many layers?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "question": "130. A spanning tree avoids?",
+    "options": ["Routing loops in network", "Delays", "Errors", "Congestion"],
+    "answer": 0
+  },
+  {
+    "question": "131. Greedy algorithms select?",
+    "options": ["Local optimal solution at each step", "Global solution directly", "Recursive calls", "Random solution"],
+    "answer": 0
+  },
+  {
+    "question": "132. Binary search tree has property that?",
+    "options": ["Left < root < right for all nodes", "Root < left < right", "Random order", "None"],
+    "answer": 0
+  },
+  {
+    "question": "133. The height of complete binary tree with n nodes is about?",
+    "options": ["log₂ n", "n log n", "√n", "n"],
+    "answer": 0
+  },
+  {
+    "question": "134. Average case complexity of QuickSort is?",
+    "options": ["O(n)", "O(n log n)", "O(n²)", "O(log n)"],
+    "answer": 1
+  },
+  {
+    "question": "135. In Dijkstra algorithm, shortest path tree is built using?",
+    "options": ["Greedy approach", "Dynamic programming", "Divide‑and‑conquer", "Backtracking"],
+    "answer": 0
+  },
+  {
+    "question": "136. Regular expression (a+b)*a represents strings?",
+    "options": ["Ending with a", "Starting with a", "Containing single a", "Only b"],
+    "answer": 0
+  },
+  {
+    "question": "137. PDA incorporates which additional component over FA?",
+    "options": ["Stack", "Queue", "List", "Tape"],
+    "answer": 0
+  },
+  {
+    "question": "138. 2‑Phase commit in database ensures?",
+    "options": ["Atomic distributed transaction", "Faster index", "Security", "Logging only"],
+    "answer": 0
+  },
+  {
+    "question": "139. CPU scheduling criteria include?",
+    "options": ["Throughput and turnaround time", "Storage", "Paging", "Algorithm name"],
+    "answer": 0
+  },
+  {
+    "question": "140. Semaphores can cause?",
+    "options": ["Deadlock or starvation if misused", "Paging error", "Interrupt delay", "Context switching"],
+    "answer": 0
+  },
+  {
+    "question": "141. AI problem‑solving technique BFS uses?",
+    "options": ["Queue", "Stack", "Tree recursion", "None"],
+    "answer": 0
+  },
+  {
+    "question": "142. Knowledge representation in AI can be achieved by?",
+    "options": ["Predicate logic", "Compiler design", "Data redundancy", "Binary codes only"],
+    "answer": 0
+  },
+  {
+    "question": "143. An expert system typically contains?",
+    "options": ["Knowledge base and inference engine", "Compiler and linker", "Database server", "Networking module"],
+    "answer": 0
+  },
+  {
+    "question": "144. IoT architecture mainly relies on?",
+    "options": ["Sensors, network, and cloud", "Printers and scanners", "Artificial neural nets only", "Manual control"],
+    "answer": 0
+  },
+  {
+    "question": "145. MQTT protocol is preferred because it?",
+    "options": ["Requires low bandwidth and power", "Needs encryption only", "Uses HTTP always", "Is wired"],
+    "answer": 0
+  },
+  {
+    "question": "146. ICT‑based assessments can provide?",
+    "options": ["Instant feedback and analytics", "Manual grading", "Less motivation", "Delayed results"],
+    "answer": 0
+  },
+  {
+    "question": "147. In blended learning, classroom teaching is combined with?",
+    "options": ["Online digital content", "Games only", "Examinations", "Physical books only"],
+    "answer": 0
+  },
+  {
+    "question": "148. The computer laboratory safety rule prohibits?",
+    "options": ["Eating and drinking near equipment", "Using antivirus", "Reporting faults", "Switching on monitors"],
+    "answer": 0
+  },
+  {
+    "question": "149. In spreadsheets, a chart is used to?",
+    "options": ["Represent data graphically", "Store values only", "Add comments", "Freeze panes"],
+    "answer": 0
+  },
+  {
+    "question": "150. The effectiveness of ICT in education depends mainly on?",
+    "options": ["Teacher’s competency and pedagogy", "Hardware quantity", "Screen size", "Internet speed alone"],
+    "answer": 0
+  }
+]

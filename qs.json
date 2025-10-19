@@ -1,0 +1,753 @@
+[
+  {
+    "question": "1. Which data structure supports select(k) and rank(x) in O(log n) time with proper augmentation?",
+    "options": ["Skip list", "Treap", "Augmented balanced BST (order‑statistics tree)", "Disjoint set"],
+    "answer": 2
+  },
+  {
+    "question": "2. Which shortest path algorithm handles negative edges but no negative cycles?",
+    "options": ["Dijkstra", "Bellman–Ford", "A*", "Prim"],
+    "answer": 1
+  },
+  {
+    "question": "3. Kahn’s algorithm is used to compute?",
+    "options": ["Minimum spanning tree", "Strongly connected components", "Topological order in a DAG", "Transitive closure"],
+    "answer": 2
+  },
+  {
+    "question": "4. Which operation is amortized O(α(n)) in Disjoint Set Union (Union‑Find)?",
+    "options": ["Union with union‑by‑rank + path compression", "Find without path compression", "Build sets", "Delete set"],
+    "answer": 0
+  },
+  {
+    "question": "5. Which string algorithm precomputes a prefix function to achieve O(n) matching?",
+    "options": ["Boyer–Moore", "Z‑algorithm", "KMP", "Rabin–Karp"],
+    "answer": 2
+  },
+  {
+    "question": "6. Johnson’s algorithm computes all‑pairs shortest paths efficiently by combining?",
+    "options": ["Dijkstra + reweighting via Bellman–Ford", "Floyd–Warshall + DP", "Prim + Kruskal", "Binary lifting"],
+    "answer": 0
+  },
+  {
+    "question": "7. The diameter of a tree can be found in O(n) by?",
+    "options": ["Two BFS/DFS passes", "Single Dijkstra run", "Topological sort", "Tarjan’s SCC"],
+    "answer": 0
+  },
+  {
+    "question": "8. A Fenwick tree (Binary Indexed Tree) supports?",
+    "options": ["Range min query", "Point update & prefix sum in O(log n)", "Order statistics", "Path queries"],
+    "answer": 1
+  },
+  {
+    "question": "9. The time complexity of Tarjan’s algorithm for SCCs is?",
+    "options": ["O(V+E)", "O(V log V)", "O(E log V)", "O(VE)"],
+    "answer": 0
+  },
+  {
+    "question": "10. In a randomized treap, the heap key is usually the node’s?",
+    "options": ["Value", "Priority chosen at random", "Subtree size", "Depth"],
+    "answer": 1
+  },
+  {
+    "question": "11. Snapshot isolation prevents which anomaly by design?",
+    "options": ["Dirty reads", "Write skew", "Lost updates", "Phantoms"],
+    "answer": 2
+  },
+  {
+    "question": "12. In ER modeling, a weak entity must have?",
+    "options": ["Its own primary key", "Partial key and total participation in identifying relationship", "No attributes", "Surrogate key only"],
+    "answer": 1
+  },
+  {
+    "question": "13. A decomposition R → R1, R2 is lossless iff for the common attributes X = R1 ∩ R2:",
+    "options": ["X → R1 or X → R2 holds (in F+)", "X is a superkey in the schema", "X is empty", "X is prime"],
+    "answer": 0
+  },
+  {
+    "question": "14. Minimal cover of a set of FDs requires?",
+    "options": ["Right reduction only", "Left reduction & single attribute on RHS & redundancy elimination", "Transitive reduction only", "Key computation"],
+    "answer": 1
+  },
+  {
+    "question": "15. In B+ trees, point queries and range scans are fast because data pointers are in?",
+    "options": ["Root", "Leaves linked in order", "Internal nodes", "Overflow pages only"],
+    "answer": 1
+  },
+  {
+    "question": "16. Which index can satisfy a query without accessing the base table?",
+    "options": ["Clustered index", "Covering index", "Hash index", "Bitmap"],
+    "answer": 1
+  },
+  {
+    "question": "17. Under 2‑phase locking, deadlocks can still occur; which policy avoids them by timestamps?",
+    "options": ["Strict 2PL", "Wound‑wait / wait‑die", "Graph‑based locking", "Optimistic CC"],
+    "answer": 1
+  },
+  {
+    "question": "18. A schedule is conflict‑serializable iff the precedence graph is?",
+    "options": ["A tree", "A DAG (acyclic)", "Complete graph", "Strongly connected"],
+    "answer": 1
+  },
+  {
+    "question": "19. Two‑phase commit (2PC) ensures atomicity across sites; the coordinator’s commit point is after?",
+    "options": ["Prepare request", "All participants vote YES", "Any participant votes NO", "Timeout expiry"],
+    "answer": 1
+  },
+  {
+    "question": "20. In SQL three‑valued logic, the result of (NULL = 5) is?",
+    "options": ["TRUE", "FALSE", "UNKNOWN", "ERROR"],
+    "answer": 2
+  },
+  {
+    "question": "21. In OS, the effective access time with TLB hit ratio h is:",
+    "options": ["(T_TLB + T_Mem)", "h*(T_TLB+T_Mem) + (1−h)*(T_TLB+2*T_Mem)", "T_TLB + h*T_Mem", "h*T_Mem + (1−h)*T_TLB"],
+    "answer": 1
+  },
+  {
+    "question": "22. An inverted page table stores entries per?",
+    "options": ["Virtual page", "Physical frame", "Process", "Segment"],
+    "answer": 1
+  },
+  {
+    "question": "23. Multi‑level feedback queue (MLFQ) improves interactive response by?",
+    "options": ["Favoring I/O bound tasks via priority boosting and demotion of CPU hogs", "Always FCFS", "Shortest remaining time", "Static priorities only"],
+    "answer": 0
+  },
+  {
+    "question": "24. EDF (Earliest Deadline First) scheduling on a uniprocessor is?",
+    "options": ["Optimal for preemptive periodic tasks under utilization ≤ 1", "Non‑preemptive only", "Worse than RM", "Not used in real‑time"],
+    "answer": 0
+  },
+  {
+    "question": "25. Copy‑on‑write is primarily used during?",
+    "options": ["Thread context switch", "fork() to defer page copies until modification", "exec()", "Interrupts"],
+    "answer": 1
+  },
+  {
+    "question": "26. Which replacement policy approximates LRU using a reference bit?",
+    "options": ["FIFO", "Clock (Second chance)", "Optimal", "LFU"],
+    "answer": 1
+  },
+  {
+    "question": "27. Journaling filesystems provide crash consistency by?",
+    "options": ["Write‑behind caching", "Logging metadata updates before applying to main FS", "Write caching only", "Forced synchronous writes only"],
+    "answer": 1
+  },
+  {
+    "question": "28. A microkernel runs most services in?",
+    "options": ["Kernel space", "User space as servers", "Firmware", "Hypervisor"],
+    "answer": 1
+  },
+  {
+    "question": "29. In Linux, futexes are used to implement?",
+    "options": ["Spin only locks", "User‑space fast locking with kernel help on contention", "Semaphore only", "Signals"],
+    "answer": 1
+  },
+  {
+    "question": "30. The working‑set model attempts to reduce thrashing by?",
+    "options": ["Prefetching everything", "Measuring the recent set of pages a process actively needs", "Disabling paging", "Killing processes"],
+    "answer": 1
+  },
+  {
+    "question": "31. Which protocol maps names to IP addresses?",
+    "options": ["ARP", "ICMP", "DNS", "DHCP"],
+    "answer": 2
+  },
+  {
+    "question": "32. TCP Reno’s fast retransmit is triggered by?",
+    "options": ["RST", "FIN", "Three duplicate ACKs", "Timeout only"],
+    "answer": 2
+  },
+  {
+    "question": "33. The path vector protocol used between ASes on the Internet is?",
+    "options": ["RIP", "OSPF", "BGP", "IS‑IS"],
+    "answer": 2
+  },
+  {
+    "question": "34. In IPv6, broadcast is removed and replaced with?",
+    "options": ["Anycast & multicast", "ARP", "Proxy ARP", "Broadcast storms"],
+    "answer": 0
+  },
+  {
+    "question": "35. 802.1Q is used for?",
+    "options": ["VLAN tagging", "Spanning Tree", "QoS scheduling", "Channel bonding"],
+    "answer": 0
+  },
+  {
+    "question": "36. TCP slow start increases cwnd?",
+    "options": ["Linearly by 1 MSS per RTT", "Exponentially by doubling each RTT", "Randomly", "Based on MSS/4"],
+    "answer": 1
+  },
+  {
+    "question": "37. STP (Spanning Tree Protocol) prevents?",
+    "options": ["Routing loops", "Layer‑2 loops and broadcast storms", "DNS poisoning", "MAC spoofing"],
+    "answer": 1
+  },
+  {
+    "question": "38. ICMP is primarily used for?",
+    "options": ["Error reporting and diagnostics", "Transport encryption", "Name service", "Flow control"],
+    "answer": 0
+  },
+  {
+    "question": "39. DHCP mainly provides?",
+    "options": ["NAT", "Dynamic IP configuration to hosts", "Routing", "DNSSEC"],
+    "answer": 1
+  },
+  {
+    "question": "40. TLS provides confidentiality using?",
+    "options": ["CRC", "Symmetric ciphers negotiated in the handshake", "ARP", "ICMP"],
+    "answer": 1
+  },
+  {
+    "question": "41. In Software Engineering, cyclomatic complexity V(G) equals?",
+    "options": ["E − N + 2P", "N − E + 1", "E + N − P", "2E − N"],
+    "answer": 0
+  },
+  {
+    "question": "42. A design exhibiting high cohesion and low coupling is considered?",
+    "options": ["Poor", "Good", "Irrelevant", "Only performance‑oriented"],
+    "answer": 1
+  },
+  {
+    "question": "43. Which UML diagram captures object interactions over time?",
+    "options": ["Class diagram", "Sequence diagram", "Use‑case diagram", "Component diagram"],
+    "answer": 1
+  },
+  {
+    "question": "44. Equivalence partitioning and boundary value analysis are?",
+    "options": ["White‑box techniques", "Black‑box test design techniques", "Mutation testing", "Static analysis methods"],
+    "answer": 1
+  },
+  {
+    "question": "45. A code smell indicates?",
+    "options": ["Syntax error", "Maintainability issue suggesting refactoring", "Security vulnerability only", "Performance bug only"],
+    "answer": 1
+  },
+  {
+    "question": "46. In Scrum, the product backlog is owned by?",
+    "options": ["Scrum Master", "Product Owner", "Developers", "Stakeholders"],
+    "answer": 1
+  },
+  {
+    "question": "47. McCabe complexity helps determine?",
+    "options": ["Test cases for path coverage", "UI usability", "Memory leak risk", "Network throughput"],
+    "answer": 0
+  },
+  {
+    "question": "48. Continuous Integration (CI) primarily aims to?",
+    "options": ["Compile code faster", "Integrate code changes frequently with automated builds/tests", "Replace QA", "Deploy to production only"],
+    "answer": 1
+  },
+  {
+    "question": "49. The SOLID principle that says ‘depend on abstractions, not concretions’ is?",
+    "options": ["Single responsibility", "Liskov substitution", "Interface segregation", "Dependency inversion"],
+    "answer": 3
+  },
+  {
+    "question": "50. Mutation testing evaluates tests by?",
+    "options": ["Counting warnings", "Checking if tests detect small injected code changes", "Static linting", "Measuring branch counts"],
+    "answer": 1
+  },
+  {
+    "question": "51. In a splay tree, recently accessed elements become?",
+    "options": ["Leaves", "Near the root by splaying", "Removed", "Black nodes"],
+    "answer": 1
+  },
+  {
+    "question": "52. Which data structure supports range minimum query with O(1) query and O(n log n) preprocessing?",
+    "options": ["Segment tree", "Sparse table", "Fenwick tree", "Treap"],
+    "answer": 1
+  },
+  {
+    "question": "53. The expected height of a skip list with n elements is?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(√n)"],
+    "answer": 1
+  },
+  {
+    "question": "54. For an n×n matrix, Floyd–Warshall runs in?",
+    "options": ["O(n^2)", "O(n^3)", "O(n log n)", "O(n^2 log n)"],
+    "answer": 1
+  },
+  {
+    "question": "55. In Rabin–Karp, the rolling hash helps achieve average?",
+    "options": ["O(n+m)", "O(n+m) expected with good hashing", "O(nm)", "O(1)"],
+    "answer": 1
+  },
+  {
+    "question": "56. A left‑leaning red‑black tree is a variation to simplify?",
+    "options": ["Rotations and color flips", "Insertions only", "Deletions only", "Path compression"],
+    "answer": 0
+  },
+  {
+    "question": "57. In SQL, UNION ALL differs from UNION by?",
+    "options": ["Preserving duplicates", "Reordering rows", "Ignoring NULLs", "Forcing sort by default"],
+    "answer": 0
+  },
+  {
+    "question": "58. A theta‑join is a join with?",
+    "options": ["Equality only", "Inequalities or general predicates", "No condition", "Subqueries only"],
+    "answer": 1
+  },
+  {
+    "question": "59. The division operator in relational algebra is useful for queries like?",
+    "options": ["Find suppliers who supply every part in a set", "Join two tables", "Project columns", "Difference of sets"],
+    "answer": 0
+  },
+  {
+    "question": "60. A covering index can satisfy a SELECT if?",
+    "options": ["All needed columns are in the index", "Only WHERE columns are indexed", "Only ORDER BY columns are indexed", "Clustered only"],
+    "answer": 0
+  },
+  {
+    "question": "61. Multiversion Concurrency Control (MVCC) typically provides?",
+    "options": ["Readers block writers", "Readers do not block writers via version snapshots", "Single version serialization", "No isolation"],
+    "answer": 1
+  },
+  {
+    "question": "62. In ARIES, REDO is done using?",
+    "options": ["Undo log", "Logical logging only", "Physiological logging and repeating history", "Checkpoints only"],
+    "answer": 2
+  },
+  {
+    "question": "63. A hashed file organization is best for?",
+    "options": ["Range queries", "Equality lookups", "Sort‑merge join", "Window functions"],
+    "answer": 1
+  },
+  {
+    "question": "64. Shared locks conflict with?",
+    "options": ["Shared", "Update", "Intent shared", "None"],
+    "answer": 1
+  },
+  {
+    "question": "65. A page table for 48‑bit virtual address with 4KB pages and 8‑byte PTE would have maximum entries?",
+    "options": ["2^20", "2^24", "2^36", "2^40"],
+    "answer": 1
+  },
+  {
+    "question": "66. With demand paging, increasing page size typically?",
+    "options": ["Increases internal fragmentation, reduces page table size", "Decreases internal fragmentation", "No effect", "Eliminates TLB misses"],
+    "answer": 0
+  },
+  {
+    "question": "67. A hard real‑time system must?",
+    "options": ["Meet deadlines always", "Meet most deadlines", "Minimize jitter only", "Ignore deadlines"],
+    "answer": 0
+  },
+  {
+    "question": "68. NUMA systems optimize memory access by?",
+    "options": ["Uniform latency", "Locality—faster access to local node memory", "Shared caches only", "TLB shootdown avoidance"],
+    "answer": 1
+  },
+  {
+    "question": "69. With CSMA/CA, collisions are reduced by?",
+    "options": ["Binary exponential backoff & RTS/CTS", "Token passing", "Carrier sense only", "Polling"],
+    "answer": 0
+  },
+  {
+    "question": "70. Path MTU discovery prevents?",
+    "options": ["Fragmentation by choosing appropriate packet size", "Routing loops", "ARP spoofing", "TLS downgrade"],
+    "answer": 0
+  },
+  {
+    "question": "71. HTTP/2 improves over HTTP/1.1 primarily via?",
+    "options": ["UDP transport", "Header compression & multiplexing over one TCP connection", "New verbs", "No cookies"],
+    "answer": 1
+  },
+  {
+    "question": "72. SACK (Selective Acknowledgment) in TCP helps by?",
+    "options": ["Acknowledging only cumulative data", "Informing sender about non‑contiguous received blocks", "Resetting cwnd", "Disabling fast recovery"],
+    "answer": 1
+  },
+  {
+    "question": "73. VLANs logically segment a LAN at which layer?",
+    "options": ["Layer‑1", "Layer‑2", "Layer‑3", "Layer‑4"],
+    "answer": 1
+  },
+  {
+    "question": "74. QoS classification & marking often use?",
+    "options": ["DSCP in IP header", "TTL field", "MAC address", "ICMP type"],
+    "answer": 0
+  },
+  {
+    "question": "75. In requirements engineering, validation ensures?",
+    "options": ["We built the product right", "We built the right product (matches user needs)", "We built the fastest product", "We built the cheapest product"],
+    "answer": 1
+  },
+  {
+    "question": "76. Configuration management includes?",
+    "options": ["Version control, build, and change management", "Only testing", "Only documentation", "Only deployment"],
+    "answer": 0
+  },
+  {
+    "question": "77. Coupling that should be minimized is?",
+    "options": ["Data coupling", "Content coupling", "Message coupling", "Stamp coupling"],
+    "answer": 1
+  },
+  {
+    "question": "78. A layered architectural style promotes?",
+    "options": ["Tight coupling", "Separation of concerns via tiers", "Circular dependencies", "No interfaces"],
+    "answer": 1
+  },
+  {
+    "question": "79. Branch coverage requires?",
+    "options": ["Every statement executed", "Every branch (true/false) outcome exercised", "All paths executed", "All conditions combined"],
+    "answer": 1
+  },
+  {
+    "question": "80. Refactoring aims to?",
+    "options": ["Change behavior", "Improve internal structure without changing behavior", "Add features", "Remove tests"],
+    "answer": 1
+  },
+  {
+    "question": "81. In an order‑statistics tree, the rank of a node is computed using?",
+    "options": ["Parent pointers only", "Subtree sizes along the path", "Heights", "Colors"],
+    "answer": 1
+  },
+  {
+    "question": "82. The LIS (Longest Increasing Subsequence) can be solved in O(n log n) using?",
+    "options": ["Segment tree", "Patience sorting with binary search", "DP with O(n^2)", "Fenwick tree only"],
+    "answer": 1
+  },
+  {
+    "question": "83. For two strings, the edit distance with unit costs is computed by?",
+    "options": ["Greedy scanning", "Dynamic programming on an m×n table", "Divide & conquer", "Rolling hash"],
+    "answer": 1
+  },
+  {
+    "question": "84. The meet‑in‑the‑middle technique reduces time by?",
+    "options": ["Squaring complexity", "Splitting problem into halves and combining results", "Greedy heuristic", "Randomization only"],
+    "answer": 1
+  },
+  {
+    "question": "85. The precedence graph cycle indicates?",
+    "options": ["Conflict‑serializable", "Not conflict‑serializable", "Strict schedule", "View‑equivalent to serial"],
+    "answer": 1
+  },
+  {
+    "question": "86. A relation in BCNF always implies?",
+    "options": ["3NF", "1NF only", "Not 3NF", "4NF"],
+    "answer": 0
+  },
+  {
+    "question": "87. ARIES repeats history during REDO to?",
+    "options": ["Skip committed updates", "Return to exact state at crash time before UNDO uncommitted", "Ignore CLRs", "Force checkpoints only"],
+    "answer": 1
+  },
+  {
+    "question": "88. In demand paging, the effective memory access time increases primarily due to?",
+    "options": ["CPU frequency", "Page fault service time", "Cache associativity", "Disk queue length only"],
+    "answer": 1
+  },
+  {
+    "question": "89. Priority inversion can be mitigated by?",
+    "options": ["No locks", "Priority inheritance protocol", "Disabling interrupts", "Busy waiting"],
+    "answer": 1
+  },
+  {
+    "question": "90. A router performing NAT commonly uses?",
+    "options": ["Static 1:1 only", "Port address translation (PAT)", "ARP proxy only", "Route redistribution"],
+    "answer": 1
+  },
+  {
+    "question": "91. TCP MSS option sets?",
+    "options": ["Max segment size to avoid fragmentation", "Minimum window size", "Max sockets", "Max retries"],
+    "answer": 0
+  },
+  {
+    "question": "92. With CIDR, route aggregation reduces?",
+    "options": ["RTT", "Routing table size", "MTU", "MSS"],
+    "answer": 1
+  },
+  {
+    "question": "93. Test‑driven development (TDD) cycle is?",
+    "options": ["Refactor‑Write‑Fail", "Fail‑Write‑Pass‑Refactor", "Write‑Pass‑Refactor", "Pass‑Refactor‑Write"],
+    "answer": 1
+  },
+  {
+    "question": "94. Liskov Substitution Principle implies subclasses must be?",
+    "options": ["Binary compatible", "Replaceable without breaking correctness of client expectations", "More efficient", "Stateless"],
+    "answer": 1
+  },
+  {
+    "question": "95. A use‑case diagram captures?",
+    "options": ["Runtime interactions", "User goals and system interactions", "Deployment topology", "Class relationships"],
+    "answer": 1
+  },
+  {
+    "question": "96. Statement coverage ensures?",
+    "options": ["Every line of code is executed at least once", "Every branch is taken", "All paths covered", "All conditions combined"],
+    "answer": 0
+  },
+  {
+    "question": "97. A blue‑green deployment strategy allows?",
+    "options": ["No rollback", "Zero‑downtime release by switching traffic between identical stacks", "Only on‑prem releases", "Hotfix only"],
+    "answer": 1
+  },
+  {
+    "question": "98. A microservices architecture typically communicates via?",
+    "options": ["In‑process calls", "Lightweight protocols like REST/gRPC with bounded contexts", "Shared memory", "Monolithic bus"],
+    "answer": 1
+  },
+  {
+    "question": "99. The main risk in eventual consistency systems is?",
+    "options": ["Permanent divergence", "Temporary stale reads until convergence", "No writes allowed", "No sharding"],
+    "answer": 1
+  },
+  {
+    "question": "100. In code reviews, a useful metric is defect density, typically measured as?",
+    "options": ["Defects per KLOC", "Bugs per sprint", "Commits per day", "Tests per file"],
+    "answer": 0
+  },
+
+   {
+    "question": "101. The capital city of France is:",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": 2
+  },
+  {
+    "question": "102. Water boils at what temperature on the Celsius scale?",
+    "options": ["90°C", "100°C", "110°C", "120°C"],
+    "answer": 1
+  },
+  {
+    "question": "103. Who wrote the play 'Romeo and Juliet'?",
+    "options": ["William Wordsworth", "William Shakespeare", "John Keats", "Jane Austen"],
+    "answer": 1
+  },
+  {
+    "question": "104. The process by which plants make their food is called:",
+    "options": ["Respiration", "Photosynthesis", "Transpiration", "Fermentation"],
+    "answer": 1
+  },
+  {
+    "question": "105. The largest planet in our solar system is:",
+    "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+    "answer": 2
+  },
+  {
+    "question": "106. The chemical symbol for gold is:",
+    "options": ["Ag", "Au", "Gd", "Go"],
+    "answer": 1
+  },
+  {
+    "question": "107. Who is known as the Father of the Nation in India?",
+    "options": ["Jawaharlal Nehru", "Subhas Chandra Bose", "Mahatma Gandhi", "Sardar Patel"],
+    "answer": 2
+  },
+  {
+    "question": "108. The Pythagorean theorem is applicable to which shape?",
+    "options": ["Circle", "Triangle", "Rectangle", "Square"],
+    "answer": 1
+  },
+  {
+    "question": "109. Which gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+    "answer": 2
+  },
+  {
+    "question": "110. The currency of Japan is:",
+    "options": ["Yuan", "Yen", "Won", "Ringgit"],
+    "answer": 1
+  },
+  {
+    "question": "111. The Great Wall of China was primarily built to protect against:",
+    "options": ["Floods", "Wild animals", "Invasions", "Earthquakes"],
+    "answer": 2
+  },
+  {
+    "question": "112. The SI unit of force is:",
+    "options": ["Joule", "Newton", "Pascal", "Watt"],
+    "answer": 1
+  },
+  {
+    "question": "113. The author of 'Discovery of India' is:",
+    "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Rabindranath Tagore", "APJ Abdul Kalam"],
+    "answer": 1
+  },
+  {
+    "question": "114. The largest continent by area is:",
+    "options": ["Africa", "Asia", "Europe", "North America"],
+    "answer": 1
+  },
+  {
+    "question": "115. The hardest natural substance on Earth is:",
+    "options": ["Gold", "Iron", "Diamond", "Silver"],
+    "answer": 2
+  },
+  {
+    "question": "116. The first President of the United States was:",
+    "options": ["Abraham Lincoln", "George Washington", "Thomas Jefferson", "John Adams"],
+    "answer": 1
+  },
+  {
+    "question": "117. The process of cell division in somatic cells is called:",
+    "options": ["Meiosis", "Mitosis", "Fission", "Fusion"],
+    "answer": 1
+  },
+  {
+    "question": "118. The largest ocean in the world is:",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "answer": 3
+  },
+  {
+    "question": "119. The main source of energy for the Earth is:",
+    "options": ["The Moon", "The Sun", "The Stars", "The Wind"],
+    "answer": 1
+  },
+  {
+    "question": "120. The study of earthquakes is called:",
+    "options": ["Meteorology", "Seismology", "Geology", "Ecology"],
+    "answer": 1
+  },
+  {
+    "question": "121. The smallest prime number is:",
+    "options": ["0", "1", "2", "3"],
+    "answer": 2
+  },
+  {
+    "question": "122. The longest river in the world is:",
+    "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+    "answer": 1
+  },
+  {
+    "question": "123. The first woman to win a Nobel Prize was:",
+    "options": ["Marie Curie", "Mother Teresa", "Indira Gandhi", "Rosalind Franklin"],
+    "answer": 0
+  },
+  {
+    "question": "124. The boiling point of water at sea level is:",
+    "options": ["90°C", "95°C", "100°C", "105°C"],
+    "answer": 2
+  },
+  {
+    "question": "125. The largest desert in the world is:",
+    "options": ["Sahara", "Gobi", "Kalahari", "Arabian"],
+    "answer": 0
+  },
+  {
+    "question": "126. The inventor of the telephone was:",
+    "options": ["Thomas Edison", "Alexander Graham Bell", "Nikola Tesla", "Isaac Newton"],
+    "answer": 1
+  },
+  {
+    "question": "127. The main language spoken in Brazil is:",
+    "options": ["Spanish", "Portuguese", "French", "English"],
+    "answer": 1
+  },
+  {
+    "question": "128. The chemical formula for water is:",
+    "options": ["CO2", "H2O", "O2", "NaCl"],
+    "answer": 1
+  },
+  {
+    "question": "129. The largest mammal in the world is:",
+    "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+    "answer": 1
+  },
+  {
+    "question": "130. The first Indian to win an individual Olympic gold medal is:",
+    "options": ["Abhinav Bindra", "Milkha Singh", "P.T. Usha", "Leander Paes"],
+    "answer": 0
+  },
+  {
+    "question": "131. The freezing point of water is:",
+    "options": ["0°C", "32°C", "100°C", "273°C"],
+    "answer": 0
+  },
+  {
+    "question": "132. The largest bone in the human body is:",
+    "options": ["Femur", "Tibia", "Humerus", "Fibula"],
+    "answer": 0
+  },
+  {
+    "question": "133. The national flower of India is:",
+    "options": ["Rose", "Lotus", "Sunflower", "Jasmine"],
+    "answer": 1
+  },
+  {
+    "question": "134. The process of converting solid directly to gas is called:",
+    "options": ["Condensation", "Sublimation", "Evaporation", "Melting"],
+    "answer": 1
+  },
+  {
+    "question": "135. The largest island in the world is:",
+    "options": ["Greenland", "Australia", "Borneo", "Madagascar"],
+    "answer": 0
+  },
+  {
+    "question": "136. The first man to walk on the moon was:",
+    "options": ["Yuri Gagarin", "Buzz Aldrin", "Neil Armstrong", "Michael Collins"],
+    "answer": 2
+  },
+  {
+    "question": "137. The main gas found in the air we breathe is:",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+    "answer": 1
+  },
+  {
+    "question": "138. The largest organ in the human body is:",
+    "options": ["Heart", "Liver", "Skin", "Lung"],
+    "answer": 2
+  },
+  {
+    "question": "139. The author of 'Gitanjali' is:",
+    "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Sarojini Naidu", "R.K. Narayan"],
+    "answer": 0
+  },
+  {
+    "question": "140. The number of players in a football team is:",
+    "options": ["9", "10", "11", "12"],
+    "answer": 2
+  },
+  {
+    "question": "141. The largest state in India by area is:",
+    "options": ["Maharashtra", "Uttar Pradesh", "Rajasthan", "Madhya Pradesh"],
+    "answer": 2
+  },
+  {
+    "question": "142. The process of plants losing water vapor is called:",
+    "options": ["Photosynthesis", "Transpiration", "Respiration", "Germination"],
+    "answer": 1
+  },
+  {
+    "question": "143. The smallest continent by area is:",
+    "options": ["Europe", "Australia", "Antarctica", "South America"],
+    "answer": 1
+  },
+  {
+    "question": "144. The first Indian woman in space was:",
+    "options": ["Sunita Williams", "Kalpana Chawla", "Indira Gandhi", "Kiran Bedi"],
+    "answer": 1
+  },
+  {
+    "question": "145. The main ingredient in glass is:",
+    "options": ["Sand", "Clay", "Limestone", "Gypsum"],
+    "answer": 0
+  },
+  {
+    "question": "146. The largest volcano in the world is:",
+    "options": ["Mount Fuji", "Mauna Loa", "Mount Etna", "Mount Kilimanjaro"],
+    "answer": 1
+  },
+  {
+    "question": "147. The first Asian Games were held in:",
+    "options": ["Beijing", "Tokyo", "New Delhi", "Bangkok"],
+    "answer": 2
+  },
+  {
+    "question": "148. The study of the universe is called:",
+    "options": ["Geology", "Astronomy", "Biology", "Ecology"],
+    "answer": 1
+  },
+  {
+    "question": "149. The largest freshwater lake in the world is:",
+    "options": ["Lake Victoria", "Lake Superior", "Lake Baikal", "Lake Tanganyika"],
+    "answer": 1
+  },
+  {
+    "question": "150. The first computer programmer was:",
+    "options": ["Charles Babbage", "Ada Lovelace", "Alan Turing", "Bill Gates"],
+    "answer": 1
+  }
+]

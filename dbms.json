@@ -1,0 +1,302 @@
+[
+  {
+    "question": "1. In an ER model, what does a diamond shape represent?",
+    "options": ["Entity", "Attribute", "Relationship", "Tuple"],
+    "correct_option_id": 2,
+    "explanation": "Diamonds in ER diagrams denote relationships among entities."
+  },
+  {
+    "question": "2. In an ER model, primary key attributes are usually shown as?",
+    "options": ["Oval", "Underline", "Dashed", "Double oval"],
+    "correct_option_id": 1,
+    "explanation": "Primary key attributes are underlined in ER diagrams."
+  },
+  {
+    "question": "3. Which is a weak entity?",
+    "options": ["Entity without sufficient attributes to form a key", "Entity with composite key", "Entity with primary key", "Entity with redundant data"],
+    "correct_option_id": 0,
+    "explanation": "Weak entities are identified by relationships and lack a full primary key."
+  },
+  {
+    "question": "4. In relational algebra, which operation corresponds to SQL SELECT condition?",
+    "options": ["Projection", "Selection", "Join", "Rename"],
+    "correct_option_id": 1,
+    "explanation": "Selection in relational algebra corresponds to WHERE filtering condition."
+  },
+  {
+    "question": "5. In relational algebra, π represents?",
+    "options": ["Selection", "Projection", "Cartesian Product", "Union"],
+    "correct_option_id": 1,
+    "explanation": "π is projection operator, selecting attributes (columns)."
+  },
+  {
+    "question": "6. Which operator in relational algebra combines tuples from two relations?",
+    "options": ["Join", "Projection", "Selection", "Rename"],
+    "correct_option_id": 0,
+    "explanation": "Join combines related tuples from two relations."
+  },
+  {
+    "question": "7. Tuple relational calculus is?",
+    "options": ["Procedural", "Declarative", "Functional", "Physical"],
+    "correct_option_id": 1,
+    "explanation": "Tuple calculus is declarative, specifying what to retrieve not how."
+  },
+  {
+    "question": "8. Which of the following is not part of SQL DML?",
+    "options": ["SELECT", "INSERT", "UPDATE", "CREATE"],
+    "correct_option_id": 3,
+    "explanation": "CREATE is DDL not DML."
+  },
+  {
+    "question": "9. What does SQL DISTINCT keyword do?",
+    "options": ["Eliminates duplicate rows", "Eliminates nulls", "Sorts rows", "None"],
+    "correct_option_id": 0,
+    "explanation": "DISTINCT removes duplicates in query results."
+  },
+  {
+    "question": "10. Which SQL clause is used to group rows sharing a property?",
+    "options": ["HAVING", "GROUP BY", "ORDER BY", "DISTINCT"],
+    "correct_option_id": 1,
+    "explanation": "GROUP BY groups rows based on attribute values."
+  },
+  {
+    "question": "11. HAVING clause in SQL is used with?",
+    "options": ["Aggregate functions", "Single rows", "DDL", "Constraints"],
+    "correct_option_id": 0,
+    "explanation": "HAVING filters groups created by GROUP BY with aggregate functions."
+  },
+  {
+    "question": "12. Referential integrity ensures?",
+    "options": ["Primary key is unique", "Foreign key matches primary key", "Attributes not null", "Data normalization"],
+    "correct_option_id": 1,
+    "explanation": "Foreign key values must exist in referenced primary key."
+  },
+  {
+    "question": "13. Which is not an integrity constraint?",
+    "options": ["Entity integrity", "Referential integrity", "Domain constraint", "Spanning constraint"],
+    "correct_option_id": 3,
+    "explanation": "Entity, referential, and domain are standard integrity constraints."
+  },
+  {
+    "question": "14. Which normal form removes repeating groups?",
+    "options": ["1NF", "2NF", "3NF", "BCNF"],
+    "correct_option_id": 0,
+    "explanation": "First Normal Form eliminates multi-valued attributes/repeating groups."
+  },
+  {
+    "question": "15. Which normal form removes partial dependency?",
+    "options": ["1NF", "2NF", "3NF", "BCNF"],
+    "correct_option_id": 1,
+    "explanation": "Second Normal Form removes partial dependency on candidate key."
+  },
+  {
+    "question": "16. Which normal form removes transitive dependency?",
+    "options": ["1NF", "2NF", "3NF", "BCNF"],
+    "correct_option_id": 2,
+    "explanation": "Third Normal Form eliminates transitive dependencies."
+  },
+  {
+    "question": "17. Which is stricter than 3NF?",
+    "options": ["2NF", "BCNF", "1NF", "4NF"],
+    "correct_option_id": 1,
+    "explanation": "Boyce–Codd Normal Form is stricter than 3NF."
+  },
+  {
+    "question": "18. Which normal form handles multi-valued dependencies?",
+    "options": ["1NF", "4NF", "3NF", "BCNF"],
+    "correct_option_id": 1,
+    "explanation": "Fourth Normal Form removes multi-valued dependencies."
+  },
+  {
+    "question": "19. Which file organization method stores records in sequential order on key?",
+    "options": ["Sequential", "Heap", "Hashed", "Clustered index"],
+    "correct_option_id": 0,
+    "explanation": "Sequential files are ordered by key."
+  },
+  {
+    "question": "20. Heap file organization means?",
+    "options": ["Sorted order", "Unordered records", "Hashed organization", "Clustered"],
+    "correct_option_id": 1,
+    "explanation": "Heap stores records in arbitrary order."
+  },
+  {
+    "question": "21. Which index type is balanced and supports range queries efficiently?",
+    "options": ["Hash index", "Binary tree", "B+ tree", "Linked list"],
+    "correct_option_id": 2,
+    "explanation": "B+ tree indexes are balanced and good for range scans."
+  },
+  {
+    "question": "22. In B+ tree, actual records are stored in?",
+    "options": ["Internal nodes", "Root", "Leaf nodes", "Index blocks"],
+    "correct_option_id": 2,
+    "explanation": "B+ tree stores data pointers in leaf nodes."
+  },
+  {
+    "question": "23. B+ tree differs from B tree because?",
+    "options": ["B+ tree stores keys only in leaves", "B+ tree has no root", "B+ tree disallows duplicates", "B+ tree is unbalanced"],
+    "correct_option_id": 0,
+    "explanation": "B+ tree stores all keys in leaf nodes with linked leaves."
+  },
+  {
+    "question": "24. Hash indexing is efficient for?",
+    "options": ["Range search", "Equality search", "Sorting", "Joins"],
+    "correct_option_id": 1,
+    "explanation": "Hash index is efficient for equality lookups not range queries."
+  },
+  {
+    "question": "25. What does SQL CREATE INDEX do?",
+    "options": ["Creates a table", "Creates an index structure", "Creates a view", "Creates a trigger"],
+    "correct_option_id": 1,
+    "explanation": "CREATE INDEX command builds an index to speed up search."
+  },
+  {
+    "question": "26. In transaction properties, 'Atomicity' means?",
+    "options": ["All or nothing execution", "Consistency maintained", "Isolation from others", "Durable after commit"],
+    "correct_option_id": 0,
+    "explanation": "Atomicity ensures either entire transaction occurs or none."
+  },
+  {
+    "question": "27. 'Consistency' property ensures?",
+    "options": ["Constraints preserved", "Transactions atomic", "Changes durable", "Isolation enforced"],
+    "correct_option_id": 0,
+    "explanation": "DB moves from one valid state to another."
+  },
+  {
+    "question": "28. Isolation in ACID enforces?",
+    "options": ["Concurrent transactions do not interfere", "Changes save permanently", "Rollback happens", "None"],
+    "correct_option_id": 0,
+    "explanation": "Isolation ensures transactions appear serialized."
+  },
+  {
+    "question": "29. Durability in ACID ensures?",
+    "options": ["No concurrency issues", "Committed changes persist", "Data integrity maintained", "Rollback possible"],
+    "correct_option_id": 1,
+    "explanation": "Durability ensures committed data survives failures."
+  },
+  {
+    "question": "30. Transaction logging is used for?",
+    "options": ["Performance", "Recoverability", "Indexing", "Query optimization"],
+    "correct_option_id": 1,
+    "explanation": "Logs allow recovery after failures."
+  },
+  {
+    "question": "31. Dirty read occurs when?",
+    "options": ["Transaction reads uncommitted data", "Multiple transactions read", "Repeatable reads happen", "Data lost"],
+    "correct_option_id": 0,
+    "explanation": "Dirty read means transaction reads another's uncommitted write."
+  },
+  {
+    "question": "32. Lost update problem occurs when?",
+    "options": ["Two transactions overwrite each other's results", "Deadlock", "Rollback fails", "Phantom rows returned"],
+    "correct_option_id": 0,
+    "explanation": "Two concurrent updates overwrite leaving one lost."
+  },
+  {
+    "question": "33. Which concurrency control avoids lost updates?",
+    "options": ["Two-phase locking", "Timestamp ordering", "Optimistic concurrency", "All of these"],
+    "correct_option_id": 3,
+    "explanation": "All standard concurrency controls prevent lost updates."
+  },
+  {
+    "question": "34. Two-phase locking ensures?",
+    "options": ["Deadlock free", "Serializability", "Faster performance", "No logging needed"],
+    "correct_option_id": 1,
+    "explanation": "2PL guarantees serializability but may cause deadlocks."
+  },
+  {
+    "question": "35. Which is not a SQL isolation level?",
+    "options": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Read Unlimited"],
+    "correct_option_id": 3,
+    "explanation": "SQL defines Read Uncommitted, Committed, Repeatable Read, Serializable."
+  },
+  {
+    "question": "36. Phantom problem occurs when?",
+    "options": ["New rows appear in repeatable query", "Dirty reads happen", "Update lost", "Deadlock occurs"],
+    "correct_option_id": 0,
+    "explanation": "Phantoms occur when new rows satisfy predicate in repeatable queries."
+  },
+  {
+    "question": "37. Which schedule is conflict-serializable?",
+    "options": ["Equivalent to some serial schedule", "Deadlock free", "All operations interleaved", "Non-serializable"],
+    "correct_option_id": 0,
+    "explanation": "A conflict-serializable schedule is equivalent to some serial order."
+  },
+  {
+    "question": "38. A schedule that may not preserve transaction order but final state is correct is?",
+    "options": ["View serializable", "Conflict serializable", "Deadlock free", "Lost update"],
+    "correct_option_id": 0,
+    "explanation": "View serializable schedule gives same result even if different order."
+  },
+  {
+    "question": "39. Shadow paging is a technique for?",
+    "options": ["Concurrency", "Recovery", "Indexing", "Normalization"],
+    "correct_option_id": 1,
+    "explanation": "Shadow paging is for recovery without logs."
+  },
+  {
+    "question": "40. Which locking may cause deadlock?",
+    "options": ["Exclusive only", "Shared and exclusive", "Read only", "None"],
+    "correct_option_id": 1,
+    "explanation": "Shared + Exclusive locks may deadlock if not ordered."
+  },
+  {
+    "question": "41. Deadlock in transactions can be resolved by?",
+    "options": ["Wait-die scheme", "Wound-wait scheme", "Preemption", "All of these"],
+    "correct_option_id": 3,
+    "explanation": "All strategies resolve deadlock in concurrency control."
+  },
+  {
+    "question": "42. An index on multiple columns is called?",
+    "options": ["Secondary index", "Primary index", "Composite index", "Hashed index"],
+    "correct_option_id": 2,
+    "explanation": "Composite index uses two or more columns."
+  },
+  {
+    "question": "43. Clustered index stores?",
+    "options": ["Sorted records in table itself", "Separate file", "Linked list", "B+ tree only"],
+    "correct_option_id": 0,
+    "explanation": "Clustered index organizes records in table in order of key."
+  },
+  {
+    "question": "44. Which SQL command defines integrity constraints?",
+    "options": ["DML", "DCL", "DDL", "TCL"],
+    "correct_option_id": 2,
+    "explanation": "DDL (Data Definition Language) defines integrity constraints."
+  },
+  {
+    "question": "45. Super key is?",
+    "options": ["Set of attributes uniquely identifying tuple", "Minimal identifying set", "Foreign key", "Candidate key"],
+    "correct_option_id": 0,
+    "explanation": "Super key uniquely identifies a tuple; candidate keys are minimal super keys."
+  },
+  {
+    "question": "46. Candidate key is?",
+    "options": ["Super key with no redundant attributes", "Primary key always", "Foreign key", "Composite key only"],
+    "correct_option_id": 0,
+    "explanation": "Candidate keys are minimal super keys."
+  },
+  {
+    "question": "47. In SQL, NULL represents?",
+    "options": ["Zero", "Empty string", "Unknown/missing value", "False"],
+    "correct_option_id": 2,
+    "explanation": "NULL in SQL means unknown or missing, not zero."
+  },
+  {
+    "question": "48. Cartesian product in relational algebra is?",
+    "options": ["× operator", "∪ operator", "π operator", "σ operator"],
+    "correct_option_id": 0,
+    "explanation": "× represents Cartesian product."
+  },
+  {
+    "question": "49. Which key uniquely identifies a tuple in a relation?",
+    "options": ["Foreign key", "Primary key", "Candidate key", "Super key"],
+    "correct_option_id": 1,
+    "explanation": "Primary key is designated to uniquely identify tuples."
+  },
+  {
+    "question": "50. Trigger in SQL is?",
+    "options": ["Procedure invoked by event", "Constraint", "Index", "Deadlock"],
+    "correct_option_id": 0,
+    "explanation": "Triggers are stored procedures automatically run on events."
+  }
+]
